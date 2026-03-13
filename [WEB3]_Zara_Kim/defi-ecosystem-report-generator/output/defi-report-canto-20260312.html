@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DeFi Ecosystem Report — Canto</title>
+  <style>
+:root{--bg:#0a0a0f;--card:#12121a;--border:#1e1e2e;--green:#00d4a0;--red:#ff4d6d;
+--orange:#ff8c42;--blue:#4d9eff;--text:#e8e8f0;--muted:#8888a8;--purple:#9d4eff;--teal:#00b4d4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:24px 16px}
+.report{max-width:900px;margin:0 auto}
+.report-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.chain-badge{background:var(--blue);color:#fff;padding:4px 12px;border-radius:4px;font-weight:700;font-size:18px;margin-right:10px}
+.report-label{color:var(--muted);font-size:14px}
+.gen-time{color:var(--muted);font-size:12px}
+h2{font-size:16px;font-weight:600;margin-bottom:16px;color:var(--text)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px}
+.card-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
+.card-value{font-size:22px;font-weight:700;margin-bottom:4px}
+.card-sub{font-size:12px;color:var(--muted)}
+.positive{color:var(--green)}.negative{color:var(--red)}.neutral{color:var(--text)}
+section{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:20px;margin-bottom:20px}
+.chart-wrap{position:relative;margin-top:8px}
+.tvl-chart{width:100%;height:auto;display:block}
+.grid-line{stroke:var(--border);stroke-width:1}
+.chart-area{fill:rgba(77,158,255,.1)}
+.chart-line{fill:none;stroke:var(--blue);stroke-width:2}
+.chart-dot{fill:var(--muted)}.chart-dot-end{fill:var(--green)}
+.y-labels{display:flex;flex-direction:column;justify-content:space-between;position:absolute;right:0;top:0;bottom:0;font-size:11px;color:var(--muted);text-align:right;padding:4px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;padding:8px 10px;color:var(--muted);font-weight:500;border-bottom:1px solid var(--border)}
+td{padding:8px 10px;border-bottom:1px solid #16161f}
+.rank{color:var(--muted);width:32px}.tvl-val{font-weight:600}
+.bar-wrap{display:flex;align-items:center;gap:8px}
+.bar-bg{background:#1e1e2e;border-radius:3px;height:6px;flex:1;max-width:120px}
+.bar-fill{background:var(--blue);height:6px;border-radius:3px}
+.cat{padding:2px 8px;border-radius:3px;font-size:11px;font-weight:600}
+.cat-DEX{background:rgba(77,158,255,.2);color:var(--blue)}
+.cat-Lending{background:rgba(157,78,255,.2);color:var(--purple)}
+.cat-Bridge{background:rgba(255,140,66,.2);color:var(--orange)}
+.cat-Yield{background:rgba(0,212,160,.2);color:var(--green)}
+.cat-Staking{background:rgba(0,180,212,.2);color:var(--teal)}
+.cat-Derivatives{background:rgba(255,77,109,.2);color:var(--red)}
+.cat-Other{background:#1e1e2e;color:var(--muted)}
+.warning{background:rgba(255,77,109,.1);border:1px solid rgba(255,77,109,.3);border-radius:6px;padding:10px 14px;margin-top:14px;font-size:13px;color:var(--red)}
+.dex-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.signals{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.signal{background:rgba(77,158,255,.1);border:1px solid rgba(77,158,255,.3);color:var(--blue);padding:4px 12px;border-radius:20px;font-size:12px}
+.narrative{font-size:14px;line-height:1.7;color:var(--text)}
+footer{margin-top:24px;padding:16px;text-align:center;font-size:12px;color:var(--muted);border-top:1px solid var(--border)}
+footer a{color:var(--blue);text-decoration:none}
+@media(max-width:600px){.cards,.dex-cards{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body><main class="report"><header class="report-header">
+  <div><span class="chain-badge">Canto</span><span class="report-label">DeFi Ecosystem Report</span></div>
+  <time class="gen-time">Generated: 2026-03-12T08:56:20.660247Z UTC</time>
+</header>
+<section><h2>Chain Overview</h2><div class="cards">
+  <div class="card"><div class="card-label">Total Value Locked</div>
+    <div class="card-value">$3.56M</div>
+    <div class="card-sub">Rank #113 globally</div></div>
+  <div class="card"><div class="card-label">7-Day Change</div>
+    <div class="card-value neutral">-0.29%</div>
+    <div class="card-sub">Stable</div></div>
+  <div class="card"><div class="card-label">30-Day Change</div>
+    <div class="card-value neutral">+0.08%</div></div>
+  <div class="card"><div class="card-label">Active Protocols</div>
+    <div class="card-value">25</div>
+    <div class="card-sub">Developing ecosystem...</div></div>
+</div></section>
+<section><h2>TVL Trend (30 Days)</h2><div class="chart-wrap" style="padding-right:56px">
+<svg viewBox="0 0 800 180" class="tvl-chart" preserveAspectRatio="none">
+  <line x1="10" y1="50.0" x2="790" y2="50.0" class="grid-line"/>
+  <line x1="10" y1="90.0" x2="790" y2="90.0" class="grid-line"/>
+  <line x1="10" y1="130.0" x2="790" y2="130.0" class="grid-line"/>
+  <path d="M 10.0,36.7 L 36.9,14.7 L 63.8,38.2 L 90.7,28.9 L 117.6,23.4 L 144.5,28.0 L 171.4,23.9 L 198.3,26.3 L 225.2,33.8 L 252.1,30.8 L 279.0,34.0 L 305.9,32.2 L 332.8,170.0 L 359.7,44.6 L 386.6,33.8 L 413.4,10.0 L 440.3,21.6 L 467.2,30.8 L 494.1,44.6 L 521.0,33.2 L 547.9,30.7 L 574.8,33.8 L 601.7,12.1 L 628.6,17.2 L 655.5,23.4 L 682.4,166.3 L 709.3,168.2 L 736.2,165.5 L 763.1,32.8 L 790.0,27.6 L 790.0,180 L 10.0,180 Z" class="chart-area"/>
+  <path d="M 10.0,36.7 L 36.9,14.7 L 63.8,38.2 L 90.7,28.9 L 117.6,23.4 L 144.5,28.0 L 171.4,23.9 L 198.3,26.3 L 225.2,33.8 L 252.1,30.8 L 279.0,34.0 L 305.9,32.2 L 332.8,170.0 L 359.7,44.6 L 386.6,33.8 L 413.4,10.0 L 440.3,21.6 L 467.2,30.8 L 494.1,44.6 L 521.0,33.2 L 547.9,30.7 L 574.8,33.8 L 601.7,12.1 L 628.6,17.2 L 655.5,23.4 L 682.4,166.3 L 709.3,168.2 L 736.2,165.5 L 763.1,32.8 L 790.0,27.6" class="chart-line"/>
+  <circle cx="10.0" cy="36.7" r="4" class="chart-dot"/>
+  <circle cx="790.0" cy="27.6" r="4" class="chart-dot-end"/>
+  <text x="10.0" y="180" fill="#8888a8" font-size="11" text-anchor="middle">Feb 11</text>
+  <text x="790.0" y="180" fill="#8888a8" font-size="11" text-anchor="middle">Mar 12</text>
+</svg>
+<div class="y-labels" style="padding-right:4px">
+  <span>$3.6M</span><span>$3.5M</span><span>$3.5M</span>
+</div></div></section>
+<section><h2>Top Protocols by TVL</h2>
+<table><thead><tr><th>#</th><th>Protocol</th><th>TVL</th><th>Chain Share</th><th>Category</th></tr></thead>
+<tbody><tr><td class="rank">1</td><td><strong>Synapse</strong></td>
+  <td class="tvl-val">$1.89M</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:53.1%"></div></div><span>53.1%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">2</td><td><strong>Canto Lending</strong></td>
+  <td class="tvl-val">$1.45M</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:40.9%"></div></div><span>40.9%</span></div></td>
+  <td><span class="cat cat-Lending">Lending</span></td></tr><tr><td class="rank">3</td><td><strong>HiYield</strong></td>
+  <td class="tvl-val">$1.02M</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:28.8%"></div></div><span>28.8%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">4</td><td><strong>Canto Dex</strong></td>
+  <td class="tvl-val">$178.33K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:5.0%"></div></div><span>5.0%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">5</td><td><strong>Fortunafi</strong></td>
+  <td class="tvl-val">$77.50K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:2.2%"></div></div><span>2.2%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">6</td><td><strong>Beefy</strong></td>
+  <td class="tvl-val">$22.32K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:0.6%"></div></div><span>0.6%</span></div></td>
+  <td><span class="cat cat-Yield">Yield</span></td></tr><tr><td class="rank">7</td><td><strong>Forteswap</strong></td>
+  <td class="tvl-val">$21.07K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:0.6%"></div></div><span>0.6%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">8</td><td><strong>Vivacity Finance</strong></td>
+  <td class="tvl-val">$16.04K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:0.5%"></div></div><span>0.5%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">9</td><td><strong>Ambient</strong></td>
+  <td class="tvl-val">$10.21K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:0.3%"></div></div><span>0.3%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr><tr><td class="rank">10</td><td><strong>Velocimeter V2</strong></td>
+  <td class="tvl-val">$2.60K</td>
+  <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:0.1%"></div></div><span>0.1%</span></div></td>
+  <td><span class="cat cat-Other">Other</span></td></tr></tbody></table><div class="warning">⚠ Synapse controls 53.1% of chain TVL — HIGH concentration risk — single protocol dominates</div></section>
+<section><h2>DEX Trading Activity</h2><div class="dex-cards">
+  <div class="card"><div class="card-label">24h Volume</div><div class="card-value">$200.00</div></div>
+  <div class="card"><div class="card-label">7d Volume</div><div class="card-value">$2.08K</div></div>
+  <div class="card"><div class="card-label">Vol/TVL Ratio</div><div class="card-value">0.01%</div>
+    <div class="card-sub">Very low DEX activity ...</div></div>
+  <div class="card"><div class="card-label">Active DEXs</div><div class="card-value">0</div></div>
+</div>
+<table><thead><tr><th>DEX</th><th>24h Volume</th><th>Dominance</th></tr></thead>
+<tbody><tr><td colspan="3" style="color:var(--muted);text-align:center">No DEX activity tracked for this chain</td></tr></tbody></table></section>
+<section><h2>Ecosystem Summary</h2>
+<div class="narrative">Canto DeFi ecosystem has $3.56M TVL (global rank #113). 7-day trend: stable (-0.29%). Largest protocol: Synapse (Other), 53.1% chain dominance. HIGH concentration risk — single protocol dominates. DEX 24h volume: $200.00. Very low DEX activity — possible low user engagement.</div>
+<div class="signals"><span class="signal">Stable</span><span class="signal">HIGH concentration risk — single protocol dominates</span><span class="signal">Very low DEX activity — possible low user engagement</span><span class="signal">Developing ecosystem</span></div>
+</section>
+<footer>
+  Data sourced from <a href="https://defillama.com">DeFi Llama</a>.
+  Last updated: 2026-03-12T08:56:20.660247Z.
+  For informational purposes only. Not financial advice. Data may be delayed up to 30 minutes.
+</footer></main></body>
+</html>

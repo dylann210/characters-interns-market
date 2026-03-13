@@ -1,0 +1,31 @@
+{
+  "decision_title": "Cloud Provider Selection for New Product",
+  "decision_maker": "CTO",
+  "author": "CEO",
+  "date": "2026-03-10",
+  "deadline": "2026-04-01",
+  "criteria": ["Team readiness", "Cost", "Service coverage", "ML capability"],
+  "options": [
+    {"name": "A — AWS",   "scores": [5, 3, 5, 4], "composite": 4.2},
+    {"name": "B — GCP",   "scores": [2, 5, 4, 5], "composite": 3.4},
+    {"name": "C — Azure", "scores": [3, 3, 4, 3], "composite": 3.0}
+  ],
+  "recommendation": "A — AWS",
+  "recommendation_rationale": "Team familiarity eliminates ramp-up cost; velocity gain outweighs $3k/month premium over GCP at this stage.",
+  "key_arguments": [
+    "Zero ramp-up cost: Team already knows AWS — no training, no unfamiliar debugging, no sprint delays.",
+    "Broadest service coverage: AWS 200+ services vs GCP ~150. For a new product, AWS is more likely to have a native solution.",
+    "Azure eliminated early: Enterprise compliance features are only valuable with enterprise customers now.",
+    "GCP revisit trigger: If product adds heavy ML/AI workloads, GCP becomes worth the team upskill. Flag for Q4 review."
+  ],
+  "risks": [
+    {"risk": "AWS costs exceed $8k/month as product scales", "mitigation": "Set billing alerts at $9k; architect with cost-aware patterns from day 1"},
+    {"risk": "GCP ML advantage becomes critical mid-product", "mitigation": "Use AWS Bedrock/SageMaker as bridge; re-evaluate at 6-month mark"},
+    {"risk": "Team vendor lock-in makes future migration costly", "mitigation": "Abstract infra with Terraform from sprint 1"}
+  ],
+  "next_action": {
+    "owner": "CTO",
+    "action": "Confirm AWS account setup and cost alert configuration before sprint kick-off",
+    "deadline": "2026-04-01"
+  }
+}

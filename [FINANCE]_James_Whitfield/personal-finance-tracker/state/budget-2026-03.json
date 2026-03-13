@@ -1,0 +1,40 @@
+{
+  "period": "2026-03",
+  "currency": "USD",
+  "total_income": 5500,
+  "fixed_expenses_total": 1800,
+  "disposable_income": 3700,
+  "savings_allocated": 740,
+  "variable_budget": 2960,
+  "categories": {
+    "Food & Dining": {
+      "budget": 740,
+      "spent": 0
+    },
+    "Transport": {
+      "budget": 444,
+      "spent": 0
+    },
+    "Entertainment": {
+      "budget": 444,
+      "spent": 0
+    },
+    "Shopping": {
+      "budget": 444,
+      "spent": 0
+    },
+    "Health": {
+      "budget": 296,
+      "spent": 0
+    },
+    "Education": {
+      "budget": 296,
+      "spent": 0
+    },
+    "Miscellaneous": {
+      "budget": 296,
+      "spent": 0
+    }
+  },
+  "generated_at": "2026-03-01T00:00:00"
+}

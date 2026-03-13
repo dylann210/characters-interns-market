@@ -1,0 +1,56 @@
+{
+  "market": "Will Bitcoin exceed $150,000 before July 1, 2025?",
+  "resolution_date": "2025-07-01",
+  "resolution_criteria": "YES if BTC/USD spot price on any major exchange (Coinbase, Binance, Kraken) exceeds $150,000 at any 1-minute close before July 1 2025 00:00 UTC",
+  "current_market_price": 0.22,
+  "base_rate": "In the 3 completed post-halving bull cycles (2013, 2017, 2020), BTC reached 4x-10x ATH within 18 months of halving. Only 1 of 3 cycles saw a 3x from ~$100k-range ATH within 6 months (0/3 directly comparable). Reference class: crypto assets reaching 2x from near-ATH within 6 months = approx 15-20% base rate historically across major crypto.",
+  "bull_case": [
+    {
+      "argument": "ETF demand structurally accelerating — institutional buyers now have regulated access",
+      "evidence": "US spot BTC ETFs accumulated >$50B AUM in first year; BlackRock IBIT alone holds 500k+ BTC as of Feb 2025",
+      "source": "Bloomberg ETF data, BlackRock filings",
+      "strength": "strong"
+    },
+    {
+      "argument": "Sovereign wealth funds and nation-state accumulation adding unprecedented buy-side pressure",
+      "evidence": "Norway NBIM disclosed indirect BTC exposure; El Salvador and Bhutan continue stacking; US Strategic Bitcoin Reserve proposed in Congress",
+      "source": "Reuters, CoinDesk Jan 2025",
+      "strength": "moderate"
+    },
+    {
+      "argument": "Post-halving supply squeeze compounding with demand surge",
+      "evidence": "Daily miner issuance dropped to ~450 BTC/day after April 2024 halving; ETF inflows exceed new supply by 10:1 ratio in peak weeks",
+      "source": "Glassnode on-chain data",
+      "strength": "moderate"
+    }
+  ],
+  "bear_case": [
+    {
+      "argument": "Macro tightening — US 10Y yields elevated, reducing risk asset upside and liquidity",
+      "evidence": "US 10-year Treasury at 4.6% as of March 2025; Fed signaled fewer cuts than market expected in Dec 2024 dot plot",
+      "source": "Federal Reserve, US Treasury",
+      "strength": "strong"
+    },
+    {
+      "argument": "BTC has already rallied 160% from cycle low; short time window (4 months) makes further 50% gain from current $98k difficult",
+      "evidence": "In 2021, BTC took 7 months to go from $60k ATH to $69k (+15%); going from $100k to $150k (+50%) in 4 months has no historical precedent from comparable price level",
+      "source": "TradingView historical data",
+      "strength": "strong"
+    },
+    {
+      "argument": "Regulatory uncertainty — SEC/CFTC jurisdiction battles, stablecoin legislation stalling",
+      "evidence": "Congress failed to pass comprehensive crypto market structure bill in 2024; Bybit hack in Feb 2025 ($1.4B) triggered regulatory scrutiny of exchanges",
+      "source": "CoinDesk, Reuters Feb 2025",
+      "strength": "moderate"
+    }
+  ],
+  "key_uncertainties": [
+    "Fed rate cut timing in 2025 — each cut adds ~5-8% to BTC probability estimate",
+    "Whether ETF inflow pace sustains or reverses with equity market risk-off",
+    "US Strategic Bitcoin Reserve bill passage — binary event that could add 20-30% to price",
+    "Mt. Gox creditor selling pressure remaining — ~40k BTC still not distributed"
+  ],
+  "probability_estimate": 0.20,
+  "edge": -0.02,
+  "verdict": "SKIP — Estimated P(YES)=20% vs market 22%, edge: -2c below 3% threshold. Bull catalysts real but tight 4-month window and macro headwinds dominate. Re-evaluate if Fed cuts in May or Strategic Reserve bill advances."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "invoice_number": "INV-20260311-001",
+    "date": "2026-03-11",
+    "client": "TechStart Inc",
+    "total": 8000.00,
+    "currency": "USD",
+    "file": "output/invoice-INV-20260311-001.docx"
+  }
+]

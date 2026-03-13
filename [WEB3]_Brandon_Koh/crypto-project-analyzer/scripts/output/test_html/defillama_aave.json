@@ -1,0 +1,22 @@
+{
+  "slug": "aave",
+  "name": "Aave",
+  "category": "Lending",
+  "chains": [
+    "Ethereum",
+    "Polygon",
+    "Arbitrum"
+  ],
+  "tvl": 12500000000,
+  "tvl_prev_day": 12000000000,
+  "change_1d": 4.2,
+  "change_7d": 2.5,
+  "change_30d": -1.3,
+  "fees_24h": 500000,
+  "fees_7d": 3500000,
+  "fees_30d": 15000000,
+  "revenue_24h": 150000,
+  "revenue_7d": 1050000,
+  "fetched_at": "2026-03-12T07:00:00.000000+00:00Z",
+  "source": "defillama"
+}

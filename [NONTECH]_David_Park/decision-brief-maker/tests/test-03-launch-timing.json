@@ -1,0 +1,30 @@
+{
+  "decision_title": "Product Launch Timing",
+  "decision_maker": "CEO",
+  "date": "2026-03-10",
+  "criteria": ["Market timing", "Execution quality", "Risk profile", "Learning opportunity"],
+  "options": [
+    {"name": "A — Full Launch April",     "scores": [5, 2, 2, 1], "composite": 2.6},
+    {"name": "B — Full Launch June",      "scores": [2, 5, 5, 1], "composite": 3.1},
+    {"name": "C — Soft Apr / Full Jun",   "scores": [5, 4, 4, 5], "composite": 4.3}
+  ],
+  "recommendation": "C — Soft Apr / Full Jun",
+  "recommendation_rationale": "Secures market presence before competitor while giving marketing team 6 weeks to prepare a full campaign — avoids the false binary between speed and quality.",
+  "key_arguments": [
+    "Breaks the false binary: Option C decouples timing and readiness — soft launch in April plants the flag, full launch in June fires the full marketing engine.",
+    "Competitive cover at low cost: A soft launch establishes a live product URL and PR-able milestone — enough to neutralize competitor first-mover advantage.",
+    "Early signal de-risks June: 6 weeks of real user behavior before full launch = better messaging, sharper positioning, known bugs fixed.",
+    "Option A downside is asymmetric: A product launch is a one-time event; a botched first impression compounds negatively."
+  ],
+  "risks": [
+    {"risk": "Soft launch leaks to press before full campaign", "mitigation": "No-index page, invite-only access, NDA for beta users"},
+    {"risk": "Competitor launches full product in May, steals narrative", "mitigation": "Pre-draft press release; have CEO available for reactive media in May"},
+    {"risk": "Team stretched managing two launch events", "mitigation": "Assign separate DRI for soft vs. full launch; share assets where possible"},
+    {"risk": "Soft launch bugs damage brand before full launch", "mitigation": "Beta cohort = 20–50 trusted users only; no public signup form"}
+  ],
+  "next_action": {
+    "owner": "CEO",
+    "action": "Confirm Option C, assign Soft Launch DRI, set April soft-launch scope (user cap, features included)",
+    "deadline": "End of week"
+  }
+}

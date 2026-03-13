@@ -1,0 +1,5884 @@
+{
+  "slug": "aave-v3",
+  "name": "Aave V3",
+  "category": "Lending",
+  "chains": [
+    "Fantom",
+    "Binance",
+    "Optimism",
+    "Metis",
+    "Base",
+    "Soneium",
+    "Scroll",
+    "Linea",
+    "Sonic",
+    "xDai",
+    "Avalanche",
+    "Ethereum",
+    "Celo",
+    "Plasma",
+    "Mantle",
+    "Polygon",
+    "zkSync Era",
+    "Arbitrum",
+    "MegaETH",
+    "Harmony"
+  ],
+  "tvl": [
+    {
+      "date": 1647216000,
+      "totalLiquidityUSD": 6
+    },
+    {
+      "date": 1647302400,
+      "totalLiquidityUSD": 7
+    },
+    {
+      "date": 1647388800,
+      "totalLiquidityUSD": 11
+    },
+    {
+      "date": 1647475200,
+      "totalLiquidityUSD": 7676242
+    },
+    {
+      "date": 1647561600,
+      "totalLiquidityUSD": 14138880
+    },
+    {
+      "date": 1647648000,
+      "totalLiquidityUSD": 17219607
+    },
+    {
+      "date": 1647734400,
+      "totalLiquidityUSD": 17909752
+    },
+    {
+      "date": 1647820800,
+      "totalLiquidityUSD": 18020965
+    },
+    {
+      "date": 1647907200,
+      "totalLiquidityUSD": 19296208
+    },
+    {
+      "date": 1647993600,
+      "totalLiquidityUSD": 21754188
+    },
+    {
+      "date": 1648080000,
+      "totalLiquidityUSD": 23964493
+    },
+    {
+      "date": 1648166400,
+      "totalLiquidityUSD": 26337393
+    },
+    {
+      "date": 1648252800,
+      "totalLiquidityUSD": 28746770
+    },
+    {
+      "date": 1648339200,
+      "totalLiquidityUSD": 29063880
+    },
+    {
+      "date": 1648425600,
+      "totalLiquidityUSD": 32111436
+    },
+    {
+      "date": 1648512000,
+      "totalLiquidityUSD": 34634459
+    },
+    {
+      "date": 1648598400,
+      "totalLiquidityUSD": 37297082
+    },
+    {
+      "date": 1648684800,
+      "totalLiquidityUSD": 39611911
+    },
+    {
+      "date": 1648771200,
+      "totalLiquidityUSD": 41797769
+    },
+    {
+      "date": 1648857600,
+      "totalLiquidityUSD": 46669912
+    },
+    {
+      "date": 1648944000,
+      "totalLiquidityUSD": 47690486
+    },
+    {
+      "date": 1649030400,
+      "totalLiquidityUSD": 50105080
+    },
+    {
+      "date": 1649116800,
+      "totalLiquidityUSD": 49905416
+    },
+    {
+      "date": 1649203200,
+      "totalLiquidityUSD": 49376591
+    },
+    {
+      "date": 1649289600,
+      "totalLiquidityUSD": 46724365
+    },
+    {
+      "date": 1649376000,
+      "totalLiquidityUSD": 50543850
+    },
+    {
+      "date": 1649462400,
+      "totalLiquidityUSD": 49940781
+    },
+    {
+      "date": 1649548800,
+      "totalLiquidityUSD": 54818930
+    },
+    {
+      "date": 1649635200,
+      "totalLiquidityUSD": 56444280
+    },
+    {
+      "date": 1649721600,
+      "totalLiquidityUSD": 53341545
+    },
+    {
+      "date": 1649808000,
+      "totalLiquidityUSD": 56051307
+    },
+    {
+      "date": 1649894400,
+      "totalLiquidityUSD": 58394763
+    },
+    {
+      "date": 1649980800,
+      "totalLiquidityUSD": 59977194
+    },
+    {
+      "date": 1650067200,
+      "totalLiquidityUSD": 62027990
+    },
+    {
+      "date": 1650153600,
+      "totalLiquidityUSD": 62819048
+    },
+    {
+      "date": 1650240000,
+      "totalLiquidityUSD": 64092500
+    },
+    {
+      "date": 1650326400,
+      "totalLiquidityUSD": 67035233
+    },
+    {
+      "date": 1650412800,
+      "totalLiquidityUSD": 121437458
+    },
+    {
+      "date": 1650499200,
+      "totalLiquidityUSD": 1060658871
+    },
+    {
+      "date": 1650585600,
+      "totalLiquidityUSD": 1196011958
+    },
+    {
+      "date": 1650672000,
+      "totalLiquidityUSD": 1264089369
+    },
+    {
+      "date": 1650758400,
+      "totalLiquidityUSD": 1300123102
+    },
+    {
+      "date": 1650844800,
+      "totalLiquidityUSD": 1340514088
+    },
+    {
+      "date": 1650931200,
+      "totalLiquidityUSD": 1446805874
+    },
+    {
+      "date": 1651017600,
+      "totalLiquidityUSD": 1385260787
+    },
+    {
+      "date": 1651104000,
+      "totalLiquidityUSD": 1394171026
+    },
+    {
+      "date": 1651190400,
+      "totalLiquidityUSD": 1392395848
+    },
+    {
+      "date": 1651276800,
+      "totalLiquidityUSD": 1396680374
+    },
+    {
+      "date": 1651363200,
+      "totalLiquidityUSD": 1366877860
+    },
+    {
+      "date": 1651449600,
+      "totalLiquidityUSD": 1409368739
+    },
+    {
+      "date": 1651536000,
+      "totalLiquidityUSD": 1420048293
+    },
+    {
+      "date": 1651622400,
+      "totalLiquidityUSD": 1410996441
+    },
+    {
+      "date": 1651708800,
+      "totalLiquidityUSD": 1480276885
+    },
+    {
+      "date": 1651795200,
+      "totalLiquidityUSD": 1412819267
+    },
+    {
+      "date": 1651881600,
+      "totalLiquidityUSD": 1382508583
+    },
+    {
+      "date": 1651968000,
+      "totalLiquidityUSD": 1357398724
+    },
+    {
+      "date": 1652054400,
+      "totalLiquidityUSD": 1326044950
+    },
+    {
+      "date": 1652140800,
+      "totalLiquidityUSD": 1205071533
+    },
+    {
+      "date": 1652227200,
+      "totalLiquidityUSD": 1275011045
+    },
+    {
+      "date": 1652313600,
+      "totalLiquidityUSD": 1102272953
+    },
+    {
+      "date": 1652400000,
+      "totalLiquidityUSD": 903993610
+    },
+    {
+      "date": 1652486400,
+      "totalLiquidityUSD": 911061107
+    },
+    {
+      "date": 1652572800,
+      "totalLiquidityUSD": 963997957
+    },
+    {
+      "date": 1652659200,
+      "totalLiquidityUSD": 998091741
+    },
+    {
+      "date": 1652745600,
+      "totalLiquidityUSD": 960806134
+    },
+    {
+      "date": 1652832000,
+      "totalLiquidityUSD": 1011859340
+    },
+    {
+      "date": 1652918400,
+      "totalLiquidityUSD": 1003281204
+    },
+    {
+      "date": 1653004800,
+      "totalLiquidityUSD": 1042698333
+    },
+    {
+      "date": 1653091200,
+      "totalLiquidityUSD": 1069737386
+    },
+    {
+      "date": 1653177600,
+      "totalLiquidityUSD": 1074880380
+    },
+    {
+      "date": 1653264000,
+      "totalLiquidityUSD": 1107765368
+    },
+    {
+      "date": 1653350400,
+      "totalLiquidityUSD": 1079452151
+    },
+    {
+      "date": 1653436800,
+      "totalLiquidityUSD": 1087975705
+    },
+    {
+      "date": 1653523200,
+      "totalLiquidityUSD": 1088308944
+    },
+    {
+      "date": 1653609600,
+      "totalLiquidityUSD": 955413463
+    },
+    {
+      "date": 1653696000,
+      "totalLiquidityUSD": 952083826
+    },
+    {
+      "date": 1653782400,
+      "totalLiquidityUSD": 979238939
+    },
+    {
+      "date": 1653868800,
+      "totalLiquidityUSD": 996437012
+    },
+    {
+      "date": 1653955200,
+      "totalLiquidityUSD": 1071811573
+    },
+    {
+      "date": 1654041600,
+      "totalLiquidityUSD": 1125618467
+    },
+    {
+      "date": 1654128000,
+      "totalLiquidityUSD": 1163326246
+    },
+    {
+      "date": 1654214400,
+      "totalLiquidityUSD": 1282597886
+    },
+    {
+      "date": 1654300800,
+      "totalLiquidityUSD": 1345697206
+    },
+    {
+      "date": 1654387200,
+      "totalLiquidityUSD": 1387961816
+    },
+    {
+      "date": 1654473600,
+      "totalLiquidityUSD": 1404162165
+    },
+    {
+      "date": 1654560000,
+      "totalLiquidityUSD": 1487142842
+    },
+    {
+      "date": 1654646400,
+      "totalLiquidityUSD": 1489676215
+    },
+    {
+      "date": 1654732800,
+      "totalLiquidityUSD": 1487441518
+    },
+    {
+      "date": 1654819200,
+      "totalLiquidityUSD": 1507587148
+    },
+    {
+      "date": 1654905600,
+      "totalLiquidityUSD": 1428779663
+    },
+    {
+      "date": 1654992000,
+      "totalLiquidityUSD": 1387650871
+    },
+    {
+      "date": 1655078400,
+      "totalLiquidityUSD": 1326854439
+    },
+    {
+      "date": 1655164800,
+      "totalLiquidityUSD": 1022912271
+    },
+    {
+      "date": 1655251200,
+      "totalLiquidityUSD": 986246590
+    },
+    {
+      "date": 1655337600,
+      "totalLiquidityUSD": 963650669
+    },
+    {
+      "date": 1655424000,
+      "totalLiquidityUSD": 930616657
+    },
+    {
+      "date": 1655510400,
+      "totalLiquidityUSD": 955672170
+    },
+    {
+      "date": 1655596800,
+      "totalLiquidityUSD": 942034203
+    },
+    {
+      "date": 1655683200,
+      "totalLiquidityUSD": 977098399
+    },
+    {
+      "date": 1655769600,
+      "totalLiquidityUSD": 997014130
+    },
+    {
+      "date": 1655856000,
+      "totalLiquidityUSD": 1034502544
+    },
+    {
+      "date": 1655942400,
+      "totalLiquidityUSD": 1038679647
+    },
+    {
+      "date": 1656028800,
+      "totalLiquidityUSD": 1061146062
+    },
+    {
+      "date": 1656115200,
+      "totalLiquidityUSD": 1079853916
+    },
+    {
+      "date": 1656201600,
+      "totalLiquidityUSD": 1089132174
+    },
+    {
+      "date": 1656288000,
+      "totalLiquidityUSD": 1069379219
+    },
+    {
+      "date": 1656374400,
+      "totalLiquidityUSD": 1069652414
+    },
+    {
+      "date": 1656460800,
+      "totalLiquidityUSD": 1058215680
+    },
+    {
+      "date": 1656547200,
+      "totalLiquidityUSD": 1013867572
+    },
+    {
+      "date": 1656633600,
+      "totalLiquidityUSD": 1032767722
+    },
+    {
+      "date": 1656720000,
+      "totalLiquidityUSD": 1039649521
+    },
+    {
+      "date": 1656806400,
+      "totalLiquidityUSD": 1030928179
+    },
+    {
+      "date": 1656892800,
+      "totalLiquidityUSD": 1045656191
+    },
+    {
+      "date": 1656979200,
+      "totalLiquidityUSD": 1079517481
+    },
+    {
+      "date": 1657065600,
+      "totalLiquidityUSD": 1021469487
+    },
+    {
+      "date": 1657152000,
+      "totalLiquidityUSD": 1037258457
+    },
+    {
+      "date": 1657238400,
+      "totalLiquidityUSD": 1065677040
+    },
+    {
+      "date": 1657324800,
+      "totalLiquidityUSD": 1057757418
+    },
+    {
+      "date": 1657411200,
+      "totalLiquidityUSD": 1074352627
+    },
+    {
+      "date": 1657497600,
+      "totalLiquidityUSD": 1058897609
+    },
+    {
+      "date": 1657584000,
+      "totalLiquidityUSD": 1036286191
+    },
+    {
+      "date": 1657670400,
+      "totalLiquidityUSD": 1005128340
+    },
+    {
+      "date": 1657756800,
+      "totalLiquidityUSD": 1066136653
+    },
+    {
+      "date": 1657843200,
+      "totalLiquidityUSD": 1064944505
+    },
+    {
+      "date": 1657929600,
+      "totalLiquidityUSD": 1080292957
+    },
+    {
+      "date": 1658016000,
+      "totalLiquidityUSD": 1110119637
+    },
+    {
+      "date": 1658102400,
+      "totalLiquidityUSD": 1104251127
+    },
+    {
+      "date": 1658188800,
+      "totalLiquidityUSD": 1175973458
+    },
+    {
+      "date": 1658275200,
+      "totalLiquidityUSD": 1200522624
+    },
+    {
+      "date": 1658361600,
+      "totalLiquidityUSD": 1204161023
+    },
+    {
+      "date": 1658448000,
+      "totalLiquidityUSD": 1197596047
+    },
+    {
+      "date": 1658534400,
+      "totalLiquidityUSD": 1196294934
+    },
+    {
+      "date": 1658620800,
+      "totalLiquidityUSD": 1197251748
+    },
+    {
+      "date": 1658707200,
+      "totalLiquidityUSD": 1192487398
+    },
+    {
+      "date": 1658793600,
+      "totalLiquidityUSD": 1165284381
+    },
+    {
+      "date": 1658880000,
+      "totalLiquidityUSD": 1177774287
+    },
+    {
+      "date": 1658966400,
+      "totalLiquidityUSD": 1215996199
+    },
+    {
+      "date": 1659052800,
+      "totalLiquidityUSD": 1239388215
+    },
+    {
+      "date": 1659139200,
+      "totalLiquidityUSD": 1188282760
+    },
+    {
+      "date": 1659225600,
+      "totalLiquidityUSD": 1212634330
+    },
+    {
+      "date": 1659312000,
+      "totalLiquidityUSD": 1207556950
+    },
+    {
+      "date": 1659398400,
+      "totalLiquidityUSD": 1160647335
+    },
+    {
+      "date": 1659484800,
+      "totalLiquidityUSD": 1146929869
+    },
+    {
+      "date": 1659571200,
+      "totalLiquidityUSD": 1157289874
+    },
+    {
+      "date": 1659657600,
+      "totalLiquidityUSD": 1354632257
+    },
+    {
+      "date": 1659744000,
+      "totalLiquidityUSD": 1534670959
+    },
+    {
+      "date": 1659830400,
+      "totalLiquidityUSD": 1548976225
+    },
+    {
+      "date": 1659916800,
+      "totalLiquidityUSD": 1575160235
+    },
+    {
+      "date": 1660003200,
+      "totalLiquidityUSD": 1613632745
+    },
+    {
+      "date": 1660089600,
+      "totalLiquidityUSD": 1614086810
+    },
+    {
+      "date": 1660176000,
+      "totalLiquidityUSD": 1666192502
+    },
+    {
+      "date": 1660262400,
+      "totalLiquidityUSD": 1669214684
+    },
+    {
+      "date": 1660348800,
+      "totalLiquidityUSD": 1684513314
+    },
+    {
+      "date": 1660435200,
+      "totalLiquidityUSD": 1658467320
+    },
+    {
+      "date": 1660521600,
+      "totalLiquidityUSD": 1625223842
+    },
+    {
+      "date": 1660608000,
+      "totalLiquidityUSD": 1592757447
+    },
+    {
+      "date": 1660694400,
+      "totalLiquidityUSD": 1558248849
+    },
+    {
+      "date": 1660780800,
+      "totalLiquidityUSD": 1549339657
+    },
+    {
+      "date": 1660867200,
+      "totalLiquidityUSD": 1425635745
+    },
+    {
+      "date": 1660953600,
+      "totalLiquidityUSD": 1331132410
+    },
+    {
+      "date": 1661040000,
+      "totalLiquidityUSD": 1320186661
+    },
+    {
+      "date": 1661126400,
+      "totalLiquidityUSD": 1330804751
+    },
+    {
+      "date": 1661212800,
+      "totalLiquidityUSD": 1315822123
+    },
+    {
+      "date": 1661299200,
+      "totalLiquidityUSD": 1329523088
+    },
+    {
+      "date": 1661385600,
+      "totalLiquidityUSD": 1346054095
+    },
+    {
+      "date": 1661472000,
+      "totalLiquidityUSD": 1370750837
+    },
+    {
+      "date": 1661558400,
+      "totalLiquidityUSD": 1318522908
+    },
+    {
+      "date": 1661644800,
+      "totalLiquidityUSD": 1321107446
+    },
+    {
+      "date": 1661731200,
+      "totalLiquidityUSD": 1295564778
+    },
+    {
+      "date": 1661817600,
+      "totalLiquidityUSD": 1193707999
+    },
+    {
+      "date": 1661904000,
+      "totalLiquidityUSD": 1213412875
+    },
+    {
+      "date": 1661990400,
+      "totalLiquidityUSD": 1208775739
+    },
+    {
+      "date": 1662076800,
+      "totalLiquidityUSD": 1214551008
+    },
+    {
+      "date": 1662163200,
+      "totalLiquidityUSD": 1208558086
+    },
+    {
+      "date": 1662249600,
+      "totalLiquidityUSD": 1200228241
+    },
+    {
+      "date": 1662336000,
+      "totalLiquidityUSD": 1205356865
+    },
+    {
+      "date": 1662422400,
+      "totalLiquidityUSD": 1188469770
+    },
+    {
+      "date": 1662508800,
+      "totalLiquidityUSD": 1133067861
+    },
+    {
+      "date": 1662595200,
+      "totalLiquidityUSD": 1139559491
+    },
+    {
+      "date": 1662681600,
+      "totalLiquidityUSD": 1116873935
+    },
+    {
+      "date": 1662768000,
+      "totalLiquidityUSD": 1142127539
+    },
+    {
+      "date": 1662854400,
+      "totalLiquidityUSD": 1145014956
+    },
+    {
+      "date": 1662940800,
+      "totalLiquidityUSD": 1138347625
+    },
+    {
+      "date": 1663027200,
+      "totalLiquidityUSD": 1134243017
+    },
+    {
+      "date": 1663113600,
+      "totalLiquidityUSD": 1094681933
+    },
+    {
+      "date": 1663200000,
+      "totalLiquidityUSD": 1109190823
+    },
+    {
+      "date": 1663286400,
+      "totalLiquidityUSD": 1085329493
+    },
+    {
+      "date": 1663372800,
+      "totalLiquidityUSD": 1087478952
+    },
+    {
+      "date": 1663459200,
+      "totalLiquidityUSD": 1113440967
+    },
+    {
+      "date": 1663545600,
+      "totalLiquidityUSD": 1161610078
+    },
+    {
+      "date": 1663632000,
+      "totalLiquidityUSD": 1179111363
+    },
+    {
+      "date": 1663718400,
+      "totalLiquidityUSD": 1167124836
+    },
+    {
+      "date": 1663804800,
+      "totalLiquidityUSD": 1160954216
+    },
+    {
+      "date": 1663891200,
+      "totalLiquidityUSD": 1173332909
+    },
+    {
+      "date": 1663977600,
+      "totalLiquidityUSD": 1168859104
+    },
+    {
+      "date": 1664064000,
+      "totalLiquidityUSD": 1164775949
+    },
+    {
+      "date": 1664150400,
+      "totalLiquidityUSD": 1157908439
+    },
+    {
+      "date": 1664236800,
+      "totalLiquidityUSD": 1168539706
+    },
+    {
+      "date": 1664323200,
+      "totalLiquidityUSD": 1172840900
+    },
+    {
+      "date": 1664409600,
+      "totalLiquidityUSD": 1212754025
+    },
+    {
+      "date": 1664496000,
+      "totalLiquidityUSD": 1209673210
+    },
+    {
+      "date": 1664582400,
+      "totalLiquidityUSD": 1202751656
+    },
+    {
+      "date": 1664668800,
+      "totalLiquidityUSD": 1199974420
+    },
+    {
+      "date": 1664755200,
+      "totalLiquidityUSD": 1192922705
+    },
+    {
+      "date": 1664841600,
+      "totalLiquidityUSD": 1210057901
+    },
+    {
+      "date": 1664928000,
+      "totalLiquidityUSD": 1221799478
+    },
+    {
+      "date": 1665014400,
+      "totalLiquidityUSD": 1207200004
+    },
+    {
+      "date": 1665100800,
+      "totalLiquidityUSD": 1193381648
+    },
+    {
+      "date": 1665187200,
+      "totalLiquidityUSD": 1186646019
+    },
+    {
+      "date": 1665273600,
+      "totalLiquidityUSD": 1189680617
+    },
+    {
+      "date": 1665360000,
+      "totalLiquidityUSD": 1183784966
+    },
+    {
+      "date": 1665446400,
+      "totalLiquidityUSD": 1171040867
+    },
+    {
+      "date": 1665532800,
+      "totalLiquidityUSD": 1176223414
+    },
+    {
+      "date": 1665619200,
+      "totalLiquidityUSD": 1087295988
+    },
+    {
+      "date": 1665705600,
+      "totalLiquidityUSD": 1097042019
+    },
+    {
+      "date": 1665792000,
+      "totalLiquidityUSD": 1085661323
+    },
+    {
+      "date": 1665878400,
+      "totalLiquidityUSD": 1082521424
+    },
+    {
+      "date": 1665964800,
+      "totalLiquidityUSD": 1084415928
+    },
+    {
+      "date": 1666051200,
+      "totalLiquidityUSD": 1056947325
+    },
+    {
+      "date": 1666137600,
+      "totalLiquidityUSD": 1053061527
+    },
+    {
+      "date": 1666224000,
+      "totalLiquidityUSD": 1057152280
+    },
+    {
+      "date": 1666310400,
+      "totalLiquidityUSD": 1053038818
+    },
+    {
+      "date": 1666396800,
+      "totalLiquidityUSD": 1057168260
+    },
+    {
+      "date": 1666483200,
+      "totalLiquidityUSD": 1055443065
+    },
+    {
+      "date": 1666569600,
+      "totalLiquidityUSD": 1062541918
+    },
+    {
+      "date": 1666656000,
+      "totalLiquidityUSD": 1061295922
+    },
+    {
+      "date": 1666742400,
+      "totalLiquidityUSD": 1079894516
+    },
+    {
+      "date": 1666828800,
+      "totalLiquidityUSD": 1090545397
+    },
+    {
+      "date": 1666915200,
+      "totalLiquidityUSD": 1102619552
+    },
+    {
+      "date": 1667001600,
+      "totalLiquidityUSD": 1113852293
+    },
+    {
+      "date": 1667088000,
+      "totalLiquidityUSD": 1132177528
+    },
+    {
+      "date": 1667174400,
+      "totalLiquidityUSD": 1118190315
+    },
+    {
+      "date": 1667260800,
+      "totalLiquidityUSD": 1082337204
+    },
+    {
+      "date": 1667347200,
+      "totalLiquidityUSD": 1062383791
+    },
+    {
+      "date": 1667433600,
+      "totalLiquidityUSD": 1005771267
+    },
+    {
+      "date": 1667520000,
+      "totalLiquidityUSD": 943807619
+    },
+    {
+      "date": 1667606400,
+      "totalLiquidityUSD": 936634438
+    },
+    {
+      "date": 1667692800,
+      "totalLiquidityUSD": 923379145
+    },
+    {
+      "date": 1667779200,
+      "totalLiquidityUSD": 903799131
+    },
+    {
+      "date": 1667865600,
+      "totalLiquidityUSD": 901495642
+    },
+    {
+      "date": 1667952000,
+      "totalLiquidityUSD": 816389913
+    },
+    {
+      "date": 1668038400,
+      "totalLiquidityUSD": 725926259
+    },
+    {
+      "date": 1668124800,
+      "totalLiquidityUSD": 732304278
+    },
+    {
+      "date": 1668211200,
+      "totalLiquidityUSD": 721878680
+    },
+    {
+      "date": 1668297600,
+      "totalLiquidityUSD": 726323204
+    },
+    {
+      "date": 1668384000,
+      "totalLiquidityUSD": 706479960
+    },
+    {
+      "date": 1668470400,
+      "totalLiquidityUSD": 633405487
+    },
+    {
+      "date": 1668556800,
+      "totalLiquidityUSD": 632383727
+    },
+    {
+      "date": 1668643200,
+      "totalLiquidityUSD": 612955750
+    },
+    {
+      "date": 1668729600,
+      "totalLiquidityUSD": 603116391
+    },
+    {
+      "date": 1668816000,
+      "totalLiquidityUSD": 601445643
+    },
+    {
+      "date": 1668902400,
+      "totalLiquidityUSD": 598137561
+    },
+    {
+      "date": 1668988800,
+      "totalLiquidityUSD": 582906707
+    },
+    {
+      "date": 1669075200,
+      "totalLiquidityUSD": 522842646
+    },
+    {
+      "date": 1669161600,
+      "totalLiquidityUSD": 510266298
+    },
+    {
+      "date": 1669248000,
+      "totalLiquidityUSD": 506045358
+    },
+    {
+      "date": 1669334400,
+      "totalLiquidityUSD": 482077251
+    },
+    {
+      "date": 1669420800,
+      "totalLiquidityUSD": 469181069
+    },
+    {
+      "date": 1669507200,
+      "totalLiquidityUSD": 478915185
+    },
+    {
+      "date": 1669593600,
+      "totalLiquidityUSD": 475735865
+    },
+    {
+      "date": 1669680000,
+      "totalLiquidityUSD": 473655915
+    },
+    {
+      "date": 1669766400,
+      "totalLiquidityUSD": 489804045
+    },
+    {
+      "date": 1669852800,
+      "totalLiquidityUSD": 497191411
+    },
+    {
+      "date": 1669939200,
+      "totalLiquidityUSD": 495639111
+    },
+    {
+      "date": 1670025600,
+      "totalLiquidityUSD": 502081096
+    },
+    {
+      "date": 1670112000,
+      "totalLiquidityUSD": 500848854
+    },
+    {
+      "date": 1670198400,
+      "totalLiquidityUSD": 515080734
+    },
+    {
+      "date": 1670284800,
+      "totalLiquidityUSD": 520982726
+    },
+    {
+      "date": 1670371200,
+      "totalLiquidityUSD": 523107483
+    },
+    {
+      "date": 1670457600,
+      "totalLiquidityUSD": 504727655
+    },
+    {
+      "date": 1670544000,
+      "totalLiquidityUSD": 509595789
+    },
+    {
+      "date": 1670630400,
+      "totalLiquidityUSD": 509411764
+    },
+    {
+      "date": 1670716800,
+      "totalLiquidityUSD": 510001774
+    },
+    {
+      "date": 1670803200,
+      "totalLiquidityUSD": 502983427
+    },
+    {
+      "date": 1670889600,
+      "totalLiquidityUSD": 507831001
+    },
+    {
+      "date": 1670976000,
+      "totalLiquidityUSD": 500928515
+    },
+    {
+      "date": 1671062400,
+      "totalLiquidityUSD": 501063320
+    },
+    {
+      "date": 1671148800,
+      "totalLiquidityUSD": 496006213
+    },
+    {
+      "date": 1671235200,
+      "totalLiquidityUSD": 483349676
+    },
+    {
+      "date": 1671321600,
+      "totalLiquidityUSD": 480164807
+    },
+    {
+      "date": 1671408000,
+      "totalLiquidityUSD": 476226054
+    },
+    {
+      "date": 1671494400,
+      "totalLiquidityUSD": 473262584
+    },
+    {
+      "date": 1671580800,
+      "totalLiquidityUSD": 481378982
+    },
+    {
+      "date": 1671667200,
+      "totalLiquidityUSD": 475132207
+    },
+    {
+      "date": 1671753600,
+      "totalLiquidityUSD": 477884883
+    },
+    {
+      "date": 1671840000,
+      "totalLiquidityUSD": 481504520
+    },
+    {
+      "date": 1671926400,
+      "totalLiquidityUSD": 476865038
+    },
+    {
+      "date": 1672012800,
+      "totalLiquidityUSD": 475779255
+    },
+    {
+      "date": 1672099200,
+      "totalLiquidityUSD": 472226662
+    },
+    {
+      "date": 1672185600,
+      "totalLiquidityUSD": 466658997
+    },
+    {
+      "date": 1672272000,
+      "totalLiquidityUSD": 466258165
+    },
+    {
+      "date": 1672358400,
+      "totalLiquidityUSD": 454219975
+    },
+    {
+      "date": 1672444800,
+      "totalLiquidityUSD": 449971648
+    },
+    {
+      "date": 1672531200,
+      "totalLiquidityUSD": 440028549
+    },
+    {
+      "date": 1672617600,
+      "totalLiquidityUSD": 439942907
+    },
+    {
+      "date": 1672704000,
+      "totalLiquidityUSD": 442823160
+    },
+    {
+      "date": 1672790400,
+      "totalLiquidityUSD": 442838922
+    },
+    {
+      "date": 1672876800,
+      "totalLiquidityUSD": 446139202
+    },
+    {
+      "date": 1672963200,
+      "totalLiquidityUSD": 451230745
+    },
+    {
+      "date": 1673049600,
+      "totalLiquidityUSD": 453934855
+    },
+    {
+      "date": 1673136000,
+      "totalLiquidityUSD": 452859364
+    },
+    {
+      "date": 1673222400,
+      "totalLiquidityUSD": 456025621
+    },
+    {
+      "date": 1673308800,
+      "totalLiquidityUSD": 461323190
+    },
+    {
+      "date": 1673395200,
+      "totalLiquidityUSD": 463297931
+    },
+    {
+      "date": 1673481600,
+      "totalLiquidityUSD": 489367468
+    },
+    {
+      "date": 1673568000,
+      "totalLiquidityUSD": 488678015
+    },
+    {
+      "date": 1673654400,
+      "totalLiquidityUSD": 527509816
+    },
+    {
+      "date": 1673740800,
+      "totalLiquidityUSD": 527678711
+    },
+    {
+      "date": 1673827200,
+      "totalLiquidityUSD": 530156061
+    },
+    {
+      "date": 1673913600,
+      "totalLiquidityUSD": 531074260
+    },
+    {
+      "date": 1674000000,
+      "totalLiquidityUSD": 528774937
+    },
+    {
+      "date": 1674086400,
+      "totalLiquidityUSD": 514513588
+    },
+    {
+      "date": 1674172800,
+      "totalLiquidityUSD": 522753943
+    },
+    {
+      "date": 1674259200,
+      "totalLiquidityUSD": 544031901
+    },
+    {
+      "date": 1674345600,
+      "totalLiquidityUSD": 533799220
+    },
+    {
+      "date": 1674432000,
+      "totalLiquidityUSD": 529168717
+    },
+    {
+      "date": 1674518400,
+      "totalLiquidityUSD": 528156919
+    },
+    {
+      "date": 1674604800,
+      "totalLiquidityUSD": 513142439
+    },
+    {
+      "date": 1674691200,
+      "totalLiquidityUSD": 525909350
+    },
+    {
+      "date": 1674777600,
+      "totalLiquidityUSD": 528027938
+    },
+    {
+      "date": 1674864000,
+      "totalLiquidityUSD": 543960985
+    },
+    {
+      "date": 1674950400,
+      "totalLiquidityUSD": 543730377
+    },
+    {
+      "date": 1675036800,
+      "totalLiquidityUSD": 562253938
+    },
+    {
+      "date": 1675123200,
+      "totalLiquidityUSD": 556048744
+    },
+    {
+      "date": 1675209600,
+      "totalLiquidityUSD": 567809354
+    },
+    {
+      "date": 1675296000,
+      "totalLiquidityUSD": 587862116
+    },
+    {
+      "date": 1675382400,
+      "totalLiquidityUSD": 589607492
+    },
+    {
+      "date": 1675468800,
+      "totalLiquidityUSD": 611551696
+    },
+    {
+      "date": 1675555200,
+      "totalLiquidityUSD": 623699414
+    },
+    {
+      "date": 1675641600,
+      "totalLiquidityUSD": 637802305
+    },
+    {
+      "date": 1675728000,
+      "totalLiquidityUSD": 636405088
+    },
+    {
+      "date": 1675814400,
+      "totalLiquidityUSD": 655598487
+    },
+    {
+      "date": 1675900800,
+      "totalLiquidityUSD": 659064989
+    },
+    {
+      "date": 1675987200,
+      "totalLiquidityUSD": 633074858
+    },
+    {
+      "date": 1676073600,
+      "totalLiquidityUSD": 636494954
+    },
+    {
+      "date": 1676160000,
+      "totalLiquidityUSD": 650304081
+    },
+    {
+      "date": 1676246400,
+      "totalLiquidityUSD": 647365880
+    },
+    {
+      "date": 1676332800,
+      "totalLiquidityUSD": 661948295
+    },
+    {
+      "date": 1676419200,
+      "totalLiquidityUSD": 685669539
+    },
+    {
+      "date": 1676505600,
+      "totalLiquidityUSD": 735933516
+    },
+    {
+      "date": 1676592000,
+      "totalLiquidityUSD": 721914439
+    },
+    {
+      "date": 1676678400,
+      "totalLiquidityUSD": 748410232
+    },
+    {
+      "date": 1676764800,
+      "totalLiquidityUSD": 765996306
+    },
+    {
+      "date": 1676851200,
+      "totalLiquidityUSD": 762650352
+    },
+    {
+      "date": 1676937600,
+      "totalLiquidityUSD": 770377371
+    },
+    {
+      "date": 1677024000,
+      "totalLiquidityUSD": 762459553
+    },
+    {
+      "date": 1677110400,
+      "totalLiquidityUSD": 767866691
+    },
+    {
+      "date": 1677196800,
+      "totalLiquidityUSD": 763132941
+    },
+    {
+      "date": 1677283200,
+      "totalLiquidityUSD": 754089010
+    },
+    {
+      "date": 1677369600,
+      "totalLiquidityUSD": 752087608
+    },
+    {
+      "date": 1677456000,
+      "totalLiquidityUSD": 775958584
+    },
+    {
+      "date": 1677542400,
+      "totalLiquidityUSD": 774738100
+    },
+    {
+      "date": 1677628800,
+      "totalLiquidityUSD": 768843194
+    },
+    {
+      "date": 1677715200,
+      "totalLiquidityUSD": 784520194
+    },
+    {
+      "date": 1677801600,
+      "totalLiquidityUSD": 815749105
+    },
+    {
+      "date": 1677888000,
+      "totalLiquidityUSD": 814504775
+    },
+    {
+      "date": 1677974400,
+      "totalLiquidityUSD": 815775108
+    },
+    {
+      "date": 1678060800,
+      "totalLiquidityUSD": 822026324
+    },
+    {
+      "date": 1678147200,
+      "totalLiquidityUSD": 828868165
+    },
+    {
+      "date": 1678233600,
+      "totalLiquidityUSD": 861849462
+    },
+    {
+      "date": 1678320000,
+      "totalLiquidityUSD": 845993537
+    },
+    {
+      "date": 1678406400,
+      "totalLiquidityUSD": 803418027
+    },
+    {
+      "date": 1678492800,
+      "totalLiquidityUSD": 780938100
+    },
+    {
+      "date": 1678579200,
+      "totalLiquidityUSD": 833429773
+    },
+    {
+      "date": 1678665600,
+      "totalLiquidityUSD": 962650218
+    },
+    {
+      "date": 1678752000,
+      "totalLiquidityUSD": 963160386
+    },
+    {
+      "date": 1678838400,
+      "totalLiquidityUSD": 988650924
+    },
+    {
+      "date": 1678924800,
+      "totalLiquidityUSD": 956194052
+    },
+    {
+      "date": 1679011200,
+      "totalLiquidityUSD": 983398283
+    },
+    {
+      "date": 1679097600,
+      "totalLiquidityUSD": 1077147763
+    },
+    {
+      "date": 1679184000,
+      "totalLiquidityUSD": 1086478501
+    },
+    {
+      "date": 1679270400,
+      "totalLiquidityUSD": 1119140681
+    },
+    {
+      "date": 1679356800,
+      "totalLiquidityUSD": 1153876255
+    },
+    {
+      "date": 1679443200,
+      "totalLiquidityUSD": 1170069375
+    },
+    {
+      "date": 1679529600,
+      "totalLiquidityUSD": 1138797313
+    },
+    {
+      "date": 1679616000,
+      "totalLiquidityUSD": 1185006861
+    },
+    {
+      "date": 1679702400,
+      "totalLiquidityUSD": 1168185796
+    },
+    {
+      "date": 1679788800,
+      "totalLiquidityUSD": 1181813693
+    },
+    {
+      "date": 1679875200,
+      "totalLiquidityUSD": 1187445535
+    },
+    {
+      "date": 1679961600,
+      "totalLiquidityUSD": 1161619505
+    },
+    {
+      "date": 1680048000,
+      "totalLiquidityUSD": 1190933292
+    },
+    {
+      "date": 1680134400,
+      "totalLiquidityUSD": 1226280095
+    },
+    {
+      "date": 1680220800,
+      "totalLiquidityUSD": 1244185540
+    },
+    {
+      "date": 1680307200,
+      "totalLiquidityUSD": 1305947082
+    },
+    {
+      "date": 1680393600,
+      "totalLiquidityUSD": 1329553436
+    },
+    {
+      "date": 1680480000,
+      "totalLiquidityUSD": 1331173854
+    },
+    {
+      "date": 1680566400,
+      "totalLiquidityUSD": 1343700487
+    },
+    {
+      "date": 1680652800,
+      "totalLiquidityUSD": 1396255487
+    },
+    {
+      "date": 1680739200,
+      "totalLiquidityUSD": 1390475490
+    },
+    {
+      "date": 1680825600,
+      "totalLiquidityUSD": 1384977957
+    },
+    {
+      "date": 1680912000,
+      "totalLiquidityUSD": 1399156759
+    },
+    {
+      "date": 1680998400,
+      "totalLiquidityUSD": 1376204622
+    },
+    {
+      "date": 1681084800,
+      "totalLiquidityUSD": 1383276979
+    },
+    {
+      "date": 1681171200,
+      "totalLiquidityUSD": 1393129303
+    },
+    {
+      "date": 1681257600,
+      "totalLiquidityUSD": 1383171420
+    },
+    {
+      "date": 1681344000,
+      "totalLiquidityUSD": 1406105949
+    },
+    {
+      "date": 1681430400,
+      "totalLiquidityUSD": 1453859947
+    },
+    {
+      "date": 1681516800,
+      "totalLiquidityUSD": 1455529813
+    },
+    {
+      "date": 1681603200,
+      "totalLiquidityUSD": 1469040788
+    },
+    {
+      "date": 1681689600,
+      "totalLiquidityUSD": 1438986326
+    },
+    {
+      "date": 1681776000,
+      "totalLiquidityUSD": 1438431288
+    },
+    {
+      "date": 1681862400,
+      "totalLiquidityUSD": 1472287642
+    },
+    {
+      "date": 1681948800,
+      "totalLiquidityUSD": 1372440844
+    },
+    {
+      "date": 1682035200,
+      "totalLiquidityUSD": 1354319526
+    },
+    {
+      "date": 1682121600,
+      "totalLiquidityUSD": 1295146934
+    },
+    {
+      "date": 1682208000,
+      "totalLiquidityUSD": 1297386328
+    },
+    {
+      "date": 1682294400,
+      "totalLiquidityUSD": 1300507811
+    },
+    {
+      "date": 1682380800,
+      "totalLiquidityUSD": 1284444700
+    },
+    {
+      "date": 1682467200,
+      "totalLiquidityUSD": 1308769933
+    },
+    {
+      "date": 1682553600,
+      "totalLiquidityUSD": 1334092556
+    },
+    {
+      "date": 1682640000,
+      "totalLiquidityUSD": 1366765096
+    },
+    {
+      "date": 1682726400,
+      "totalLiquidityUSD": 1381344895
+    },
+    {
+      "date": 1682812800,
+      "totalLiquidityUSD": 1390901321
+    },
+    {
+      "date": 1682899200,
+      "totalLiquidityUSD": 1363897276
+    },
+    {
+      "date": 1682985600,
+      "totalLiquidityUSD": 1328426721
+    },
+    {
+      "date": 1683072000,
+      "totalLiquidityUSD": 1379594796
+    },
+    {
+      "date": 1683158400,
+      "totalLiquidityUSD": 1438574095
+    },
+    {
+      "date": 1683244800,
+      "totalLiquidityUSD": 1451759878
+    },
+    {
+      "date": 1683331200,
+      "totalLiquidityUSD": 1498215859
+    },
+    {
+      "date": 1683417600,
+      "totalLiquidityUSD": 1468649528
+    },
+    {
+      "date": 1683504000,
+      "totalLiquidityUSD": 1444771940
+    },
+    {
+      "date": 1683590400,
+      "totalLiquidityUSD": 1417101157
+    },
+    {
+      "date": 1683676800,
+      "totalLiquidityUSD": 1430251853
+    },
+    {
+      "date": 1683763200,
+      "totalLiquidityUSD": 1427307878
+    },
+    {
+      "date": 1683849600,
+      "totalLiquidityUSD": 1411234723
+    },
+    {
+      "date": 1683936000,
+      "totalLiquidityUSD": 1425491595
+    },
+    {
+      "date": 1684022400,
+      "totalLiquidityUSD": 1416974638
+    },
+    {
+      "date": 1684108800,
+      "totalLiquidityUSD": 1411128544
+    },
+    {
+      "date": 1684195200,
+      "totalLiquidityUSD": 1441350094
+    },
+    {
+      "date": 1684281600,
+      "totalLiquidityUSD": 1440970796
+    },
+    {
+      "date": 1684368000,
+      "totalLiquidityUSD": 1444055765
+    },
+    {
+      "date": 1684454400,
+      "totalLiquidityUSD": 1424725134
+    },
+    {
+      "date": 1684540800,
+      "totalLiquidityUSD": 1445531567
+    },
+    {
+      "date": 1684627200,
+      "totalLiquidityUSD": 1468625391
+    },
+    {
+      "date": 1684713600,
+      "totalLiquidityUSD": 1445521927
+    },
+    {
+      "date": 1684800000,
+      "totalLiquidityUSD": 1465357328
+    },
+    {
+      "date": 1684886400,
+      "totalLiquidityUSD": 1497724819
+    },
+    {
+      "date": 1684972800,
+      "totalLiquidityUSD": 1460535227
+    },
+    {
+      "date": 1685059200,
+      "totalLiquidityUSD": 1466798216
+    },
+    {
+      "date": 1685145600,
+      "totalLiquidityUSD": 1502074956
+    },
+    {
+      "date": 1685232000,
+      "totalLiquidityUSD": 1520761075
+    },
+    {
+      "date": 1685318400,
+      "totalLiquidityUSD": 1580926361
+    },
+    {
+      "date": 1685404800,
+      "totalLiquidityUSD": 1564159391
+    },
+    {
+      "date": 1685491200,
+      "totalLiquidityUSD": 1568418331
+    },
+    {
+      "date": 1685577600,
+      "totalLiquidityUSD": 1528510830
+    },
+    {
+      "date": 1685664000,
+      "totalLiquidityUSD": 1536529393
+    },
+    {
+      "date": 1685750400,
+      "totalLiquidityUSD": 1580366627
+    },
+    {
+      "date": 1685836800,
+      "totalLiquidityUSD": 1587821066
+    },
+    {
+      "date": 1685923200,
+      "totalLiquidityUSD": 1583576282
+    },
+    {
+      "date": 1686009600,
+      "totalLiquidityUSD": 1548510889
+    },
+    {
+      "date": 1686096000,
+      "totalLiquidityUSD": 1616029010
+    },
+    {
+      "date": 1686182400,
+      "totalLiquidityUSD": 1588495967
+    },
+    {
+      "date": 1686268800,
+      "totalLiquidityUSD": 1587068972
+    },
+    {
+      "date": 1686355200,
+      "totalLiquidityUSD": 1598121395
+    },
+    {
+      "date": 1686441600,
+      "totalLiquidityUSD": 1581651986
+    },
+    {
+      "date": 1686528000,
+      "totalLiquidityUSD": 1595193713
+    },
+    {
+      "date": 1686614400,
+      "totalLiquidityUSD": 1582836811
+    },
+    {
+      "date": 1686700800,
+      "totalLiquidityUSD": 1615150639
+    },
+    {
+      "date": 1686787200,
+      "totalLiquidityUSD": 1639142689
+    },
+    {
+      "date": 1686873600,
+      "totalLiquidityUSD": 1644162764
+    },
+    {
+      "date": 1686960000,
+      "totalLiquidityUSD": 1652954662
+    },
+    {
+      "date": 1687046400,
+      "totalLiquidityUSD": 1661977038
+    },
+    {
+      "date": 1687132800,
+      "totalLiquidityUSD": 1673910917
+    },
+    {
+      "date": 1687219200,
+      "totalLiquidityUSD": 1684648870
+    },
+    {
+      "date": 1687305600,
+      "totalLiquidityUSD": 1780928251
+    },
+    {
+      "date": 1687392000,
+      "totalLiquidityUSD": 1882623790
+    },
+    {
+      "date": 1687478400,
+      "totalLiquidityUSD": 1821023337
+    },
+    {
+      "date": 1687564800,
+      "totalLiquidityUSD": 1831563291
+    },
+    {
+      "date": 1687651200,
+      "totalLiquidityUSD": 1823446771
+    },
+    {
+      "date": 1687737600,
+      "totalLiquidityUSD": 1849419988
+    },
+    {
+      "date": 1687824000,
+      "totalLiquidityUSD": 1848184657
+    },
+    {
+      "date": 1687910400,
+      "totalLiquidityUSD": 1875159215
+    },
+    {
+      "date": 1687996800,
+      "totalLiquidityUSD": 1832730967
+    },
+    {
+      "date": 1688083200,
+      "totalLiquidityUSD": 1856316350
+    },
+    {
+      "date": 1688169600,
+      "totalLiquidityUSD": 1946329952
+    },
+    {
+      "date": 1688256000,
+      "totalLiquidityUSD": 1962570860
+    },
+    {
+      "date": 1688342400,
+      "totalLiquidityUSD": 2022081020
+    },
+    {
+      "date": 1688428800,
+      "totalLiquidityUSD": 2051782442
+    },
+    {
+      "date": 1688515200,
+      "totalLiquidityUSD": 2040146950
+    },
+    {
+      "date": 1688601600,
+      "totalLiquidityUSD": 1992052518
+    },
+    {
+      "date": 1688688000,
+      "totalLiquidityUSD": 1950810116
+    },
+    {
+      "date": 1688774400,
+      "totalLiquidityUSD": 1970022068
+    },
+    {
+      "date": 1688860800,
+      "totalLiquidityUSD": 1961285759
+    },
+    {
+      "date": 1688947200,
+      "totalLiquidityUSD": 1963107849
+    },
+    {
+      "date": 1689033600,
+      "totalLiquidityUSD": 1961333113
+    },
+    {
+      "date": 1689120000,
+      "totalLiquidityUSD": 1976439026
+    },
+    {
+      "date": 1689206400,
+      "totalLiquidityUSD": 1983615536
+    },
+    {
+      "date": 1689292800,
+      "totalLiquidityUSD": 2156445905
+    },
+    {
+      "date": 1689379200,
+      "totalLiquidityUSD": 2101427769
+    },
+    {
+      "date": 1689465600,
+      "totalLiquidityUSD": 2095090773
+    },
+    {
+      "date": 1689552000,
+      "totalLiquidityUSD": 2044517727
+    },
+    {
+      "date": 1689638400,
+      "totalLiquidityUSD": 2056867286
+    },
+    {
+      "date": 1689724800,
+      "totalLiquidityUSD": 2062456925
+    },
+    {
+      "date": 1689811200,
+      "totalLiquidityUSD": 2048749909
+    },
+    {
+      "date": 1689897600,
+      "totalLiquidityUSD": 2075834297
+    },
+    {
+      "date": 1689984000,
+      "totalLiquidityUSD": 2099514283
+    },
+    {
+      "date": 1690070400,
+      "totalLiquidityUSD": 2076887121
+    },
+    {
+      "date": 1690156800,
+      "totalLiquidityUSD": 2074993641
+    },
+    {
+      "date": 1690243200,
+      "totalLiquidityUSD": 2046619171
+    },
+    {
+      "date": 1690329600,
+      "totalLiquidityUSD": 2042788113
+    },
+    {
+      "date": 1690416000,
+      "totalLiquidityUSD": 2055526453
+    },
+    {
+      "date": 1690502400,
+      "totalLiquidityUSD": 2042706194
+    },
+    {
+      "date": 1690588800,
+      "totalLiquidityUSD": 2054239547
+    },
+    {
+      "date": 1690675200,
+      "totalLiquidityUSD": 2069931478
+    },
+    {
+      "date": 1690761600,
+      "totalLiquidityUSD": 1952490779
+    },
+    {
+      "date": 1690848000,
+      "totalLiquidityUSD": 1961389839
+    },
+    {
+      "date": 1690934400,
+      "totalLiquidityUSD": 2016941765
+    },
+    {
+      "date": 1691020800,
+      "totalLiquidityUSD": 2004932798
+    },
+    {
+      "date": 1691107200,
+      "totalLiquidityUSD": 2042883499
+    },
+    {
+      "date": 1691193600,
+      "totalLiquidityUSD": 2049302065
+    },
+    {
+      "date": 1691280000,
+      "totalLiquidityUSD": 2062138997
+    },
+    {
+      "date": 1691366400,
+      "totalLiquidityUSD": 2090024789
+    },
+    {
+      "date": 1691452800,
+      "totalLiquidityUSD": 2105702513
+    },
+    {
+      "date": 1691539200,
+      "totalLiquidityUSD": 2150219524
+    },
+    {
+      "date": 1691625600,
+      "totalLiquidityUSD": 2126310332
+    },
+    {
+      "date": 1691712000,
+      "totalLiquidityUSD": 2107396837
+    },
+    {
+      "date": 1691798400,
+      "totalLiquidityUSD": 2123126355
+    },
+    {
+      "date": 1691884800,
+      "totalLiquidityUSD": 2130962542
+    },
+    {
+      "date": 1691971200,
+      "totalLiquidityUSD": 2128816908
+    },
+    {
+      "date": 1692057600,
+      "totalLiquidityUSD": 2148260791
+    },
+    {
+      "date": 1692144000,
+      "totalLiquidityUSD": 2128932170
+    },
+    {
+      "date": 1692230400,
+      "totalLiquidityUSD": 2090553067
+    },
+    {
+      "date": 1692316800,
+      "totalLiquidityUSD": 2021440185
+    },
+    {
+      "date": 1692403200,
+      "totalLiquidityUSD": 2035733013
+    },
+    {
+      "date": 1692489600,
+      "totalLiquidityUSD": 2035755820
+    },
+    {
+      "date": 1692576000,
+      "totalLiquidityUSD": 2079827299
+    },
+    {
+      "date": 1692662400,
+      "totalLiquidityUSD": 2121458107
+    },
+    {
+      "date": 1692748800,
+      "totalLiquidityUSD": 2077658433
+    },
+    {
+      "date": 1692835200,
+      "totalLiquidityUSD": 2140475447
+    },
+    {
+      "date": 1692921600,
+      "totalLiquidityUSD": 2101553447
+    },
+    {
+      "date": 1693008000,
+      "totalLiquidityUSD": 2088588538
+    },
+    {
+      "date": 1693094400,
+      "totalLiquidityUSD": 2087788702
+    },
+    {
+      "date": 1693180800,
+      "totalLiquidityUSD": 2096043050
+    },
+    {
+      "date": 1693267200,
+      "totalLiquidityUSD": 2109546052
+    },
+    {
+      "date": 1693353600,
+      "totalLiquidityUSD": 2198701360
+    },
+    {
+      "date": 1693440000,
+      "totalLiquidityUSD": 2201791054
+    },
+    {
+      "date": 1693526400,
+      "totalLiquidityUSD": 2141034802
+    },
+    {
+      "date": 1693612800,
+      "totalLiquidityUSD": 2135038245
+    },
+    {
+      "date": 1693699200,
+      "totalLiquidityUSD": 2155466021
+    },
+    {
+      "date": 1693785600,
+      "totalLiquidityUSD": 2169462513
+    },
+    {
+      "date": 1693872000,
+      "totalLiquidityUSD": 2183153050
+    },
+    {
+      "date": 1693958400,
+      "totalLiquidityUSD": 2193306375
+    },
+    {
+      "date": 1694044800,
+      "totalLiquidityUSD": 2178406704
+    },
+    {
+      "date": 1694131200,
+      "totalLiquidityUSD": 2235243950
+    },
+    {
+      "date": 1694217600,
+      "totalLiquidityUSD": 2219913345
+    },
+    {
+      "date": 1694304000,
+      "totalLiquidityUSD": 2226020758
+    },
+    {
+      "date": 1694390400,
+      "totalLiquidityUSD": 2224840039
+    },
+    {
+      "date": 1694476800,
+      "totalLiquidityUSD": 2156837017
+    },
+    {
+      "date": 1694563200,
+      "totalLiquidityUSD": 2208675849
+    },
+    {
+      "date": 1694649600,
+      "totalLiquidityUSD": 2238266877
+    },
+    {
+      "date": 1694736000,
+      "totalLiquidityUSD": 2266752728
+    },
+    {
+      "date": 1694822400,
+      "totalLiquidityUSD": 2284434578
+    },
+    {
+      "date": 1694908800,
+      "totalLiquidityUSD": 2268218197
+    },
+    {
+      "date": 1694995200,
+      "totalLiquidityUSD": 2293847548
+    },
+    {
+      "date": 1695081600,
+      "totalLiquidityUSD": 2325829617
+    },
+    {
+      "date": 1695168000,
+      "totalLiquidityUSD": 2352421863
+    },
+    {
+      "date": 1695254400,
+      "totalLiquidityUSD": 2343947123
+    },
+    {
+      "date": 1695340800,
+      "totalLiquidityUSD": 2295804571
+    },
+    {
+      "date": 1695427200,
+      "totalLiquidityUSD": 2315019506
+    },
+    {
+      "date": 1695513600,
+      "totalLiquidityUSD": 2310603439
+    },
+    {
+      "date": 1695600000,
+      "totalLiquidityUSD": 2286848875
+    },
+    {
+      "date": 1695686400,
+      "totalLiquidityUSD": 2378219428
+    },
+    {
+      "date": 1695772800,
+      "totalLiquidityUSD": 2385228930
+    },
+    {
+      "date": 1695859200,
+      "totalLiquidityUSD": 2395404811
+    },
+    {
+      "date": 1695945600,
+      "totalLiquidityUSD": 2475796663
+    },
+    {
+      "date": 1696032000,
+      "totalLiquidityUSD": 2499688119
+    },
+    {
+      "date": 1696118400,
+      "totalLiquidityUSD": 2486568772
+    },
+    {
+      "date": 1696204800,
+      "totalLiquidityUSD": 2591518631
+    },
+    {
+      "date": 1696291200,
+      "totalLiquidityUSD": 2539361731
+    },
+    {
+      "date": 1696377600,
+      "totalLiquidityUSD": 2519085531
+    },
+    {
+      "date": 1696464000,
+      "totalLiquidityUSD": 2540507390
+    },
+    {
+      "date": 1696550400,
+      "totalLiquidityUSD": 2518743814
+    },
+    {
+      "date": 1696636800,
+      "totalLiquidityUSD": 2562717937
+    },
+    {
+      "date": 1696723200,
+      "totalLiquidityUSD": 2590846857
+    },
+    {
+      "date": 1696809600,
+      "totalLiquidityUSD": 2549065941
+    },
+    {
+      "date": 1696896000,
+      "totalLiquidityUSD": 2473218627
+    },
+    {
+      "date": 1696982400,
+      "totalLiquidityUSD": 2462864233
+    },
+    {
+      "date": 1697068800,
+      "totalLiquidityUSD": 2426606711
+    },
+    {
+      "date": 1697155200,
+      "totalLiquidityUSD": 2409744969
+    },
+    {
+      "date": 1697241600,
+      "totalLiquidityUSD": 2457375319
+    },
+    {
+      "date": 1697328000,
+      "totalLiquidityUSD": 2472400657
+    },
+    {
+      "date": 1697414400,
+      "totalLiquidityUSD": 2479991611
+    },
+    {
+      "date": 1697500800,
+      "totalLiquidityUSD": 2568921651
+    },
+    {
+      "date": 1697587200,
+      "totalLiquidityUSD": 2566953111
+    },
+    {
+      "date": 1697673600,
+      "totalLiquidityUSD": 2579182783
+    },
+    {
+      "date": 1697760000,
+      "totalLiquidityUSD": 2618984187
+    },
+    {
+      "date": 1697846400,
+      "totalLiquidityUSD": 2649860744
+    },
+    {
+      "date": 1697932800,
+      "totalLiquidityUSD": 2742186467
+    },
+    {
+      "date": 1698019200,
+      "totalLiquidityUSD": 2809990860
+    },
+    {
+      "date": 1698105600,
+      "totalLiquidityUSD": 2971781441
+    },
+    {
+      "date": 1698192000,
+      "totalLiquidityUSD": 2990248198
+    },
+    {
+      "date": 1698278400,
+      "totalLiquidityUSD": 3006522001
+    },
+    {
+      "date": 1698364800,
+      "totalLiquidityUSD": 3013585457
+    },
+    {
+      "date": 1698451200,
+      "totalLiquidityUSD": 2983349281
+    },
+    {
+      "date": 1698537600,
+      "totalLiquidityUSD": 2974665475
+    },
+    {
+      "date": 1698624000,
+      "totalLiquidityUSD": 3030613579
+    },
+    {
+      "date": 1698710400,
+      "totalLiquidityUSD": 3082180300
+    },
+    {
+      "date": 1698796800,
+      "totalLiquidityUSD": 3024737240
+    },
+    {
+      "date": 1698883200,
+      "totalLiquidityUSD": 3105015366
+    },
+    {
+      "date": 1698969600,
+      "totalLiquidityUSD": 2851603536
+    },
+    {
+      "date": 1699056000,
+      "totalLiquidityUSD": 3184374652
+    },
+    {
+      "date": 1699142400,
+      "totalLiquidityUSD": 3131108287
+    },
+    {
+      "date": 1699228800,
+      "totalLiquidityUSD": 3092385960
+    },
+    {
+      "date": 1699315200,
+      "totalLiquidityUSD": 3070383916
+    },
+    {
+      "date": 1699401600,
+      "totalLiquidityUSD": 3114764471
+    },
+    {
+      "date": 1699488000,
+      "totalLiquidityUSD": 3152292154
+    },
+    {
+      "date": 1699574400,
+      "totalLiquidityUSD": 3368822584
+    },
+    {
+      "date": 1699660800,
+      "totalLiquidityUSD": 3332686580
+    },
+    {
+      "date": 1699747200,
+      "totalLiquidityUSD": 3286108071
+    },
+    {
+      "date": 1699833600,
+      "totalLiquidityUSD": 3364978684
+    },
+    {
+      "date": 1699920000,
+      "totalLiquidityUSD": 3303645268
+    },
+    {
+      "date": 1700006400,
+      "totalLiquidityUSD": 3222436628
+    },
+    {
+      "date": 1700092800,
+      "totalLiquidityUSD": 3424406274
+    },
+    {
+      "date": 1700179200,
+      "totalLiquidityUSD": 3311413964
+    },
+    {
+      "date": 1700265600,
+      "totalLiquidityUSD": 3329432201
+    },
+    {
+      "date": 1700352000,
+      "totalLiquidityUSD": 3342086661
+    },
+    {
+      "date": 1700438400,
+      "totalLiquidityUSD": 3406214823
+    },
+    {
+      "date": 1700524800,
+      "totalLiquidityUSD": 3404345777
+    },
+    {
+      "date": 1700611200,
+      "totalLiquidityUSD": 3264147390
+    },
+    {
+      "date": 1700697600,
+      "totalLiquidityUSD": 3431295299
+    },
+    {
+      "date": 1700784000,
+      "totalLiquidityUSD": 3421888709
+    },
+    {
+      "date": 1700870400,
+      "totalLiquidityUSD": 3450042240
+    },
+    {
+      "date": 1700956800,
+      "totalLiquidityUSD": 3444586102
+    },
+    {
+      "date": 1701043200,
+      "totalLiquidityUSD": 3420097209
+    },
+    {
+      "date": 1701129600,
+      "totalLiquidityUSD": 3351207519
+    },
+    {
+      "date": 1701216000,
+      "totalLiquidityUSD": 3401780690
+    },
+    {
+      "date": 1701302400,
+      "totalLiquidityUSD": 3387286520
+    },
+    {
+      "date": 1701388800,
+      "totalLiquidityUSD": 3424362871
+    },
+    {
+      "date": 1701475200,
+      "totalLiquidityUSD": 3482427629
+    },
+    {
+      "date": 1701561600,
+      "totalLiquidityUSD": 3658743289
+    },
+    {
+      "date": 1701648000,
+      "totalLiquidityUSD": 3695269778
+    },
+    {
+      "date": 1701734400,
+      "totalLiquidityUSD": 3742048687
+    },
+    {
+      "date": 1701820800,
+      "totalLiquidityUSD": 3865777922
+    },
+    {
+      "date": 1701907200,
+      "totalLiquidityUSD": 3802154796
+    },
+    {
+      "date": 1701993600,
+      "totalLiquidityUSD": 4015699566
+    },
+    {
+      "date": 1702080000,
+      "totalLiquidityUSD": 4063608595
+    },
+    {
+      "date": 1702166400,
+      "totalLiquidityUSD": 3958617382
+    },
+    {
+      "date": 1702252800,
+      "totalLiquidityUSD": 3969334520
+    },
+    {
+      "date": 1702339200,
+      "totalLiquidityUSD": 3781266921
+    },
+    {
+      "date": 1702425600,
+      "totalLiquidityUSD": 3733988946
+    },
+    {
+      "date": 1702512000,
+      "totalLiquidityUSD": 3908992309
+    },
+    {
+      "date": 1702598400,
+      "totalLiquidityUSD": 3999835426
+    },
+    {
+      "date": 1702684800,
+      "totalLiquidityUSD": 3866188316
+    },
+    {
+      "date": 1702771200,
+      "totalLiquidityUSD": 3899142543
+    },
+    {
+      "date": 1702857600,
+      "totalLiquidityUSD": 3839615155
+    },
+    {
+      "date": 1702944000,
+      "totalLiquidityUSD": 3918209483
+    },
+    {
+      "date": 1703030400,
+      "totalLiquidityUSD": 3842000449
+    },
+    {
+      "date": 1703116800,
+      "totalLiquidityUSD": 3918293669
+    },
+    {
+      "date": 1703203200,
+      "totalLiquidityUSD": 3988485800
+    },
+    {
+      "date": 1703289600,
+      "totalLiquidityUSD": 4111300418
+    },
+    {
+      "date": 1703376000,
+      "totalLiquidityUSD": 4097173968
+    },
+    {
+      "date": 1703462400,
+      "totalLiquidityUSD": 4045141879
+    },
+    {
+      "date": 1703548800,
+      "totalLiquidityUSD": 4095781815
+    },
+    {
+      "date": 1703635200,
+      "totalLiquidityUSD": 4069945528
+    },
+    {
+      "date": 1703721600,
+      "totalLiquidityUSD": 4364767546
+    },
+    {
+      "date": 1703808000,
+      "totalLiquidityUSD": 4329598906
+    },
+    {
+      "date": 1703894400,
+      "totalLiquidityUSD": 4260744559
+    },
+    {
+      "date": 1703980800,
+      "totalLiquidityUSD": 4255403426
+    },
+    {
+      "date": 1704067200,
+      "totalLiquidityUSD": 4272886710
+    },
+    {
+      "date": 1704153600,
+      "totalLiquidityUSD": 4389346411
+    },
+    {
+      "date": 1704240000,
+      "totalLiquidityUSD": 4422356011
+    },
+    {
+      "date": 1704326400,
+      "totalLiquidityUSD": 4185334724
+    },
+    {
+      "date": 1704412800,
+      "totalLiquidityUSD": 4339486261
+    },
+    {
+      "date": 1704499200,
+      "totalLiquidityUSD": 4492203390
+    },
+    {
+      "date": 1704585600,
+      "totalLiquidityUSD": 4459769207
+    },
+    {
+      "date": 1704672000,
+      "totalLiquidityUSD": 4425796453
+    },
+    {
+      "date": 1704758400,
+      "totalLiquidityUSD": 4627329276
+    },
+    {
+      "date": 1704844800,
+      "totalLiquidityUSD": 4680937742
+    },
+    {
+      "date": 1704931200,
+      "totalLiquidityUSD": 5134068256
+    },
+    {
+      "date": 1705017600,
+      "totalLiquidityUSD": 5240501667
+    },
+    {
+      "date": 1705104000,
+      "totalLiquidityUSD": 5016419035
+    },
+    {
+      "date": 1705190400,
+      "totalLiquidityUSD": 5112570423
+    },
+    {
+      "date": 1705276800,
+      "totalLiquidityUSD": 4993314294
+    },
+    {
+      "date": 1705363200,
+      "totalLiquidityUSD": 5078265599
+    },
+    {
+      "date": 1705449600,
+      "totalLiquidityUSD": 5237922121
+    },
+    {
+      "date": 1705536000,
+      "totalLiquidityUSD": 5114474889
+    },
+    {
+      "date": 1705622400,
+      "totalLiquidityUSD": 5048025145
+    },
+    {
+      "date": 1705708800,
+      "totalLiquidityUSD": 5035827210
+    },
+    {
+      "date": 1705795200,
+      "totalLiquidityUSD": 5067878334
+    },
+    {
+      "date": 1705881600,
+      "totalLiquidityUSD": 5034059817
+    },
+    {
+      "date": 1705968000,
+      "totalLiquidityUSD": 4813626804
+    },
+    {
+      "date": 1706054400,
+      "totalLiquidityUSD": 4737989812
+    },
+    {
+      "date": 1706140800,
+      "totalLiquidityUSD": 4759808705
+    },
+    {
+      "date": 1706227200,
+      "totalLiquidityUSD": 4775006503
+    },
+    {
+      "date": 1706313600,
+      "totalLiquidityUSD": 4911942265
+    },
+    {
+      "date": 1706400000,
+      "totalLiquidityUSD": 4925443209
+    },
+    {
+      "date": 1706486400,
+      "totalLiquidityUSD": 4904059461
+    },
+    {
+      "date": 1706572800,
+      "totalLiquidityUSD": 4938584837
+    },
+    {
+      "date": 1706659200,
+      "totalLiquidityUSD": 4922602783
+    },
+    {
+      "date": 1706745600,
+      "totalLiquidityUSD": 4838536555
+    },
+    {
+      "date": 1706832000,
+      "totalLiquidityUSD": 4910334044
+    },
+    {
+      "date": 1706918400,
+      "totalLiquidityUSD": 4946529940
+    },
+    {
+      "date": 1707004800,
+      "totalLiquidityUSD": 4905510428
+    },
+    {
+      "date": 1707091200,
+      "totalLiquidityUSD": 4931892990
+    },
+    {
+      "date": 1707177600,
+      "totalLiquidityUSD": 4973679643
+    },
+    {
+      "date": 1707264000,
+      "totalLiquidityUSD": 5063284832
+    },
+    {
+      "date": 1707350400,
+      "totalLiquidityUSD": 5126640435
+    },
+    {
+      "date": 1707436800,
+      "totalLiquidityUSD": 5113044200
+    },
+    {
+      "date": 1707523200,
+      "totalLiquidityUSD": 5295314133
+    },
+    {
+      "date": 1707609600,
+      "totalLiquidityUSD": 5332753611
+    },
+    {
+      "date": 1707696000,
+      "totalLiquidityUSD": 5361340601
+    },
+    {
+      "date": 1707782400,
+      "totalLiquidityUSD": 5608530300
+    },
+    {
+      "date": 1707868800,
+      "totalLiquidityUSD": 5564179498
+    },
+    {
+      "date": 1707955200,
+      "totalLiquidityUSD": 5848487219
+    },
+    {
+      "date": 1708041600,
+      "totalLiquidityUSD": 5981324332
+    },
+    {
+      "date": 1708128000,
+      "totalLiquidityUSD": 5933390010
+    },
+    {
+      "date": 1708214400,
+      "totalLiquidityUSD": 5912967419
+    },
+    {
+      "date": 1708300800,
+      "totalLiquidityUSD": 6047032366
+    },
+    {
+      "date": 1708387200,
+      "totalLiquidityUSD": 6150267705
+    },
+    {
+      "date": 1708473600,
+      "totalLiquidityUSD": 6207936626
+    },
+    {
+      "date": 1708560000,
+      "totalLiquidityUSD": 6147832859
+    },
+    {
+      "date": 1708646400,
+      "totalLiquidityUSD": 6154542348
+    },
+    {
+      "date": 1708732800,
+      "totalLiquidityUSD": 6056082608
+    },
+    {
+      "date": 1708819200,
+      "totalLiquidityUSD": 6206307437
+    },
+    {
+      "date": 1708905600,
+      "totalLiquidityUSD": 6386471730
+    },
+    {
+      "date": 1708992000,
+      "totalLiquidityUSD": 6603796171
+    },
+    {
+      "date": 1709078400,
+      "totalLiquidityUSD": 6770673880
+    },
+    {
+      "date": 1709164800,
+      "totalLiquidityUSD": 7134551343
+    },
+    {
+      "date": 1709251200,
+      "totalLiquidityUSD": 7263725332
+    },
+    {
+      "date": 1709337600,
+      "totalLiquidityUSD": 7485667664
+    },
+    {
+      "date": 1709424000,
+      "totalLiquidityUSD": 7503615750
+    },
+    {
+      "date": 1709510400,
+      "totalLiquidityUSD": 7643147141
+    },
+    {
+      "date": 1709596800,
+      "totalLiquidityUSD": 7997819158
+    },
+    {
+      "date": 1709683200,
+      "totalLiquidityUSD": 7777790860
+    },
+    {
+      "date": 1709769600,
+      "totalLiquidityUSD": 8352705075
+    },
+    {
+      "date": 1709856000,
+      "totalLiquidityUSD": 8443937397
+    },
+    {
+      "date": 1709942400,
+      "totalLiquidityUSD": 8582257385
+    },
+    {
+      "date": 1710028800,
+      "totalLiquidityUSD": 8645676360
+    },
+    {
+      "date": 1710115200,
+      "totalLiquidityUSD": 8678193713
+    },
+    {
+      "date": 1710201600,
+      "totalLiquidityUSD": 9157282317
+    },
+    {
+      "date": 1710288000,
+      "totalLiquidityUSD": 9009631154
+    },
+    {
+      "date": 1710374400,
+      "totalLiquidityUSD": 9142554537
+    },
+    {
+      "date": 1710460800,
+      "totalLiquidityUSD": 8952320031
+    },
+    {
+      "date": 1710547200,
+      "totalLiquidityUSD": 8695861476
+    },
+    {
+      "date": 1710633600,
+      "totalLiquidityUSD": 8269268844
+    },
+    {
+      "date": 1710720000,
+      "totalLiquidityUSD": 8543958083
+    },
+    {
+      "date": 1710806400,
+      "totalLiquidityUSD": 8451421613
+    },
+    {
+      "date": 1710892800,
+      "totalLiquidityUSD": 7578068930
+    },
+    {
+      "date": 1710979200,
+      "totalLiquidityUSD": 8493706809
+    },
+    {
+      "date": 1711065600,
+      "totalLiquidityUSD": 8125502812
+    },
+    {
+      "date": 1711152000,
+      "totalLiquidityUSD": 8170873882
+    },
+    {
+      "date": 1711238400,
+      "totalLiquidityUSD": 8270935963
+    },
+    {
+      "date": 1711324800,
+      "totalLiquidityUSD": 8556953200
+    },
+    {
+      "date": 1711411200,
+      "totalLiquidityUSD": 9053195633
+    },
+    {
+      "date": 1711497600,
+      "totalLiquidityUSD": 9058211397
+    },
+    {
+      "date": 1711584000,
+      "totalLiquidityUSD": 8785965181
+    },
+    {
+      "date": 1711670400,
+      "totalLiquidityUSD": 9010717830
+    },
+    {
+      "date": 1711756800,
+      "totalLiquidityUSD": 8811449184
+    },
+    {
+      "date": 1711843200,
+      "totalLiquidityUSD": 8785904235
+    },
+    {
+      "date": 1711929600,
+      "totalLiquidityUSD": 9217535269
+    },
+    {
+      "date": 1712016000,
+      "totalLiquidityUSD": 8905522395
+    },
+    {
+      "date": 1712102400,
+      "totalLiquidityUSD": 8329429995
+    },
+    {
+      "date": 1712188800,
+      "totalLiquidityUSD": 8410023236
+    },
+    {
+      "date": 1712275200,
+      "totalLiquidityUSD": 8492761723
+    },
+    {
+      "date": 1712361600,
+      "totalLiquidityUSD": 8607916408
+    },
+    {
+      "date": 1712448000,
+      "totalLiquidityUSD": 8730181002
+    },
+    {
+      "date": 1712534400,
+      "totalLiquidityUSD": 8800630614
+    },
+    {
+      "date": 1712620800,
+      "totalLiquidityUSD": 9475170980
+    },
+    {
+      "date": 1712707200,
+      "totalLiquidityUSD": 9000104064
+    },
+    {
+      "date": 1712793600,
+      "totalLiquidityUSD": 9196023409
+    },
+    {
+      "date": 1712880000,
+      "totalLiquidityUSD": 9103297527
+    },
+    {
+      "date": 1712966400,
+      "totalLiquidityUSD": 8412892315
+    },
+    {
+      "date": 1713052800,
+      "totalLiquidityUSD": 7609443886
+    },
+    {
+      "date": 1713139200,
+      "totalLiquidityUSD": 8239050473
+    },
+    {
+      "date": 1713225600,
+      "totalLiquidityUSD": 8112363582
+    },
+    {
+      "date": 1713312000,
+      "totalLiquidityUSD": 8200919516
+    },
+    {
+      "date": 1713398400,
+      "totalLiquidityUSD": 8020987559
+    },
+    {
+      "date": 1713484800,
+      "totalLiquidityUSD": 8177409543
+    },
+    {
+      "date": 1713571200,
+      "totalLiquidityUSD": 8431594925
+    },
+    {
+      "date": 1713657600,
+      "totalLiquidityUSD": 8640572292
+    },
+    {
+      "date": 1713744000,
+      "totalLiquidityUSD": 8672770624
+    },
+    {
+      "date": 1713830400,
+      "totalLiquidityUSD": 8849992616
+    },
+    {
+      "date": 1713916800,
+      "totalLiquidityUSD": 8847828785
+    },
+    {
+      "date": 1714003200,
+      "totalLiquidityUSD": 8651100774
+    },
+    {
+      "date": 1714089600,
+      "totalLiquidityUSD": 8706363397
+    },
+    {
+      "date": 1714176000,
+      "totalLiquidityUSD": 8696673271
+    },
+    {
+      "date": 1714262400,
+      "totalLiquidityUSD": 8827240301
+    },
+    {
+      "date": 1714348800,
+      "totalLiquidityUSD": 8943709122
+    },
+    {
+      "date": 1714435200,
+      "totalLiquidityUSD": 8772936755
+    },
+    {
+      "date": 1714521600,
+      "totalLiquidityUSD": 8304282359
+    },
+    {
+      "date": 1714608000,
+      "totalLiquidityUSD": 8209359721
+    },
+    {
+      "date": 1714694400,
+      "totalLiquidityUSD": 8362578736
+    },
+    {
+      "date": 1714780800,
+      "totalLiquidityUSD": 8739912689
+    },
+    {
+      "date": 1714867200,
+      "totalLiquidityUSD": 8791350821
+    },
+    {
+      "date": 1714953600,
+      "totalLiquidityUSD": 8798177946
+    },
+    {
+      "date": 1715040000,
+      "totalLiquidityUSD": 8666146749
+    },
+    {
+      "date": 1715126400,
+      "totalLiquidityUSD": 8641650584
+    },
+    {
+      "date": 1715212800,
+      "totalLiquidityUSD": 8538393290
+    },
+    {
+      "date": 1715299200,
+      "totalLiquidityUSD": 8726218807
+    },
+    {
+      "date": 1715385600,
+      "totalLiquidityUSD": 8515580813
+    },
+    {
+      "date": 1715472000,
+      "totalLiquidityUSD": 8565096773
+    },
+    {
+      "date": 1715558400,
+      "totalLiquidityUSD": 8600203643
+    },
+    {
+      "date": 1715644800,
+      "totalLiquidityUSD": 8677567695
+    },
+    {
+      "date": 1715731200,
+      "totalLiquidityUSD": 8507682832
+    },
+    {
+      "date": 1715817600,
+      "totalLiquidityUSD": 8965253816
+    },
+    {
+      "date": 1715904000,
+      "totalLiquidityUSD": 8856975358
+    },
+    {
+      "date": 1715990400,
+      "totalLiquidityUSD": 9261610304
+    },
+    {
+      "date": 1716076800,
+      "totalLiquidityUSD": 9340827627
+    },
+    {
+      "date": 1716163200,
+      "totalLiquidityUSD": 9215883511
+    },
+    {
+      "date": 1716249600,
+      "totalLiquidityUSD": 10472955402
+    },
+    {
+      "date": 1716336000,
+      "totalLiquidityUSD": 10814453145
+    },
+    {
+      "date": 1716422400,
+      "totalLiquidityUSD": 10851737731
+    },
+    {
+      "date": 1716508800,
+      "totalLiquidityUSD": 11007373616
+    },
+    {
+      "date": 1716595200,
+      "totalLiquidityUSD": 10814499860
+    },
+    {
+      "date": 1716681600,
+      "totalLiquidityUSD": 10875591264
+    },
+    {
+      "date": 1716768000,
+      "totalLiquidityUSD": 11097512791
+    },
+    {
+      "date": 1716854400,
+      "totalLiquidityUSD": 11292401395
+    },
+    {
+      "date": 1716940800,
+      "totalLiquidityUSD": 11136715869
+    },
+    {
+      "date": 1717027200,
+      "totalLiquidityUSD": 10899341318
+    },
+    {
+      "date": 1717113600,
+      "totalLiquidityUSD": 10920216948
+    },
+    {
+      "date": 1717200000,
+      "totalLiquidityUSD": 11037581096
+    },
+    {
+      "date": 1717286400,
+      "totalLiquidityUSD": 11110773313
+    },
+    {
+      "date": 1717372800,
+      "totalLiquidityUSD": 11039794189
+    },
+    {
+      "date": 1717459200,
+      "totalLiquidityUSD": 10963158378
+    },
+    {
+      "date": 1717545600,
+      "totalLiquidityUSD": 11202071825
+    },
+    {
+      "date": 1717632000,
+      "totalLiquidityUSD": 11314609153
+    },
+    {
+      "date": 1717718400,
+      "totalLiquidityUSD": 11176223413
+    },
+    {
+      "date": 1717804800,
+      "totalLiquidityUSD": 10988447884
+    },
+    {
+      "date": 1717891200,
+      "totalLiquidityUSD": 11011843166
+    },
+    {
+      "date": 1717977600,
+      "totalLiquidityUSD": 11099463892
+    },
+    {
+      "date": 1718064000,
+      "totalLiquidityUSD": 10994628023
+    },
+    {
+      "date": 1718150400,
+      "totalLiquidityUSD": 10573769984
+    },
+    {
+      "date": 1718236800,
+      "totalLiquidityUSD": 10773630464
+    },
+    {
+      "date": 1718323200,
+      "totalLiquidityUSD": 10559903383
+    },
+    {
+      "date": 1718409600,
+      "totalLiquidityUSD": 10535701666
+    },
+    {
+      "date": 1718496000,
+      "totalLiquidityUSD": 10705437741
+    },
+    {
+      "date": 1718582400,
+      "totalLiquidityUSD": 10785390427
+    },
+    {
+      "date": 1718668800,
+      "totalLiquidityUSD": 10604190252
+    },
+    {
+      "date": 1718755200,
+      "totalLiquidityUSD": 10466310186
+    },
+    {
+      "date": 1718841600,
+      "totalLiquidityUSD": 10669319664
+    },
+    {
+      "date": 1718928000,
+      "totalLiquidityUSD": 10645165843
+    },
+    {
+      "date": 1719014400,
+      "totalLiquidityUSD": 10900160974
+    },
+    {
+      "date": 1719100800,
+      "totalLiquidityUSD": 10861895217
+    },
+    {
+      "date": 1719187200,
+      "totalLiquidityUSD": 10651641024
+    },
+    {
+      "date": 1719273600,
+      "totalLiquidityUSD": 10399601376
+    },
+    {
+      "date": 1719360000,
+      "totalLiquidityUSD": 10592549114
+    },
+    {
+      "date": 1719446400,
+      "totalLiquidityUSD": 10609883752
+    },
+    {
+      "date": 1719532800,
+      "totalLiquidityUSD": 10774627708
+    },
+    {
+      "date": 1719619200,
+      "totalLiquidityUSD": 10614710780
+    },
+    {
+      "date": 1719705600,
+      "totalLiquidityUSD": 10688383999
+    },
+    {
+      "date": 1719792000,
+      "totalLiquidityUSD": 10791543282
+    },
+    {
+      "date": 1719878400,
+      "totalLiquidityUSD": 11001764707
+    },
+    {
+      "date": 1719964800,
+      "totalLiquidityUSD": 10893306225
+    },
+    {
+      "date": 1720051200,
+      "totalLiquidityUSD": 10569128424
+    },
+    {
+      "date": 1720137600,
+      "totalLiquidityUSD": 10155360067
+    },
+    {
+      "date": 1720224000,
+      "totalLiquidityUSD": 9922362375
+    },
+    {
+      "date": 1720310400,
+      "totalLiquidityUSD": 10139581293
+    },
+    {
+      "date": 1720396800,
+      "totalLiquidityUSD": 9860539436
+    },
+    {
+      "date": 1720483200,
+      "totalLiquidityUSD": 10162998342
+    },
+    {
+      "date": 1720569600,
+      "totalLiquidityUSD": 10324197091
+    },
+    {
+      "date": 1720656000,
+      "totalLiquidityUSD": 10385648248
+    },
+    {
+      "date": 1720742400,
+      "totalLiquidityUSD": 10437335329
+    },
+    {
+      "date": 1720828800,
+      "totalLiquidityUSD": 10493806257
+    },
+    {
+      "date": 1720915200,
+      "totalLiquidityUSD": 10614390276
+    },
+    {
+      "date": 1721001600,
+      "totalLiquidityUSD": 10961539893
+    },
+    {
+      "date": 1721088000,
+      "totalLiquidityUSD": 11484482875
+    },
+    {
+      "date": 1721174400,
+      "totalLiquidityUSD": 11573073780
+    },
+    {
+      "date": 1721260800,
+      "totalLiquidityUSD": 11568978772
+    },
+    {
+      "date": 1721347200,
+      "totalLiquidityUSD": 11549956995
+    },
+    {
+      "date": 1721433600,
+      "totalLiquidityUSD": 11871878590
+    },
+    {
+      "date": 1721520000,
+      "totalLiquidityUSD": 11977258213
+    },
+    {
+      "date": 1721606400,
+      "totalLiquidityUSD": 12050642123
+    },
+    {
+      "date": 1721692800,
+      "totalLiquidityUSD": 11829574765
+    },
+    {
+      "date": 1721779200,
+      "totalLiquidityUSD": 11841397073
+    },
+    {
+      "date": 1721865600,
+      "totalLiquidityUSD": 11494869329
+    },
+    {
+      "date": 1721952000,
+      "totalLiquidityUSD": 11095809652
+    },
+    {
+      "date": 1722038400,
+      "totalLiquidityUSD": 11469104867
+    },
+    {
+      "date": 1722124800,
+      "totalLiquidityUSD": 11465119682
+    },
+    {
+      "date": 1722211200,
+      "totalLiquidityUSD": 11442164879
+    },
+    {
+      "date": 1722297600,
+      "totalLiquidityUSD": 11789204332
+    },
+    {
+      "date": 1722384000,
+      "totalLiquidityUSD": 11653509096
+    },
+    {
+      "date": 1722470400,
+      "totalLiquidityUSD": 11489238636
+    },
+    {
+      "date": 1722556800,
+      "totalLiquidityUSD": 11305895559
+    },
+    {
+      "date": 1722643200,
+      "totalLiquidityUSD": 10806566861
+    },
+    {
+      "date": 1722729600,
+      "totalLiquidityUSD": 10431862077
+    },
+    {
+      "date": 1722816000,
+      "totalLiquidityUSD": 10018511824
+    },
+    {
+      "date": 1722902400,
+      "totalLiquidityUSD": 9427380751
+    },
+    {
+      "date": 1722988800,
+      "totalLiquidityUSD": 9713303381
+    },
+    {
+      "date": 1723075200,
+      "totalLiquidityUSD": 9376624087
+    },
+    {
+      "date": 1723161600,
+      "totalLiquidityUSD": 10256990925
+    },
+    {
+      "date": 1723248000,
+      "totalLiquidityUSD": 10293080620
+    },
+    {
+      "date": 1723334400,
+      "totalLiquidityUSD": 10316398552
+    },
+    {
+      "date": 1723420800,
+      "totalLiquidityUSD": 10128014966
+    },
+    {
+      "date": 1723507200,
+      "totalLiquidityUSD": 10509844638
+    },
+    {
+      "date": 1723593600,
+      "totalLiquidityUSD": 10689833108
+    },
+    {
+      "date": 1723680000,
+      "totalLiquidityUSD": 10383253364
+    },
+    {
+      "date": 1723766400,
+      "totalLiquidityUSD": 10151766660
+    },
+    {
+      "date": 1723852800,
+      "totalLiquidityUSD": 10331623282
+    },
+    {
+      "date": 1723939200,
+      "totalLiquidityUSD": 10284673482
+    },
+    {
+      "date": 1724025600,
+      "totalLiquidityUSD": 10409728565
+    },
+    {
+      "date": 1724112000,
+      "totalLiquidityUSD": 10311291061
+    },
+    {
+      "date": 1724198400,
+      "totalLiquidityUSD": 10323430388
+    },
+    {
+      "date": 1724284800,
+      "totalLiquidityUSD": 10664194391
+    },
+    {
+      "date": 1724371200,
+      "totalLiquidityUSD": 10597409028
+    },
+    {
+      "date": 1724457600,
+      "totalLiquidityUSD": 11120795836
+    },
+    {
+      "date": 1724544000,
+      "totalLiquidityUSD": 11053888815
+    },
+    {
+      "date": 1724630400,
+      "totalLiquidityUSD": 11134187274
+    },
+    {
+      "date": 1724716800,
+      "totalLiquidityUSD": 10819393953
+    },
+    {
+      "date": 1724803200,
+      "totalLiquidityUSD": 10107562851
+    },
+    {
+      "date": 1724889600,
+      "totalLiquidityUSD": 10205748647
+    },
+    {
+      "date": 1724976000,
+      "totalLiquidityUSD": 10223628470
+    },
+    {
+      "date": 1725062400,
+      "totalLiquidityUSD": 10244413384
+    },
+    {
+      "date": 1725148800,
+      "totalLiquidityUSD": 10224893908
+    },
+    {
+      "date": 1725235200,
+      "totalLiquidityUSD": 9972816016
+    },
+    {
+      "date": 1725321600,
+      "totalLiquidityUSD": 10377183722
+    },
+    {
+      "date": 1725408000,
+      "totalLiquidityUSD": 10115575442
+    },
+    {
+      "date": 1725494400,
+      "totalLiquidityUSD": 10141442720
+    },
+    {
+      "date": 1725580800,
+      "totalLiquidityUSD": 9843466817
+    },
+    {
+      "date": 1725667200,
+      "totalLiquidityUSD": 9408987605
+    },
+    {
+      "date": 1725753600,
+      "totalLiquidityUSD": 9520748413
+    },
+    {
+      "date": 1725840000,
+      "totalLiquidityUSD": 9596920326
+    },
+    {
+      "date": 1725926400,
+      "totalLiquidityUSD": 10018820115
+    },
+    {
+      "date": 1726012800,
+      "totalLiquidityUSD": 10080806312
+    },
+    {
+      "date": 1726099200,
+      "totalLiquidityUSD": 10036535101
+    },
+    {
+      "date": 1726185600,
+      "totalLiquidityUSD": 10083813792
+    },
+    {
+      "date": 1726272000,
+      "totalLiquidityUSD": 10539322433
+    },
+    {
+      "date": 1726358400,
+      "totalLiquidityUSD": 10500210250
+    },
+    {
+      "date": 1726444800,
+      "totalLiquidityUSD": 10233905527
+    },
+    {
+      "date": 1726531200,
+      "totalLiquidityUSD": 10090697880
+    },
+    {
+      "date": 1726617600,
+      "totalLiquidityUSD": 10334917316
+    },
+    {
+      "date": 1726704000,
+      "totalLiquidityUSD": 10314890402
+    },
+    {
+      "date": 1726790400,
+      "totalLiquidityUSD": 10781532848
+    },
+    {
+      "date": 1726876800,
+      "totalLiquidityUSD": 11070930475
+    },
+    {
+      "date": 1726963200,
+      "totalLiquidityUSD": 11081159612
+    },
+    {
+      "date": 1727049600,
+      "totalLiquidityUSD": 11043349233
+    },
+    {
+      "date": 1727136000,
+      "totalLiquidityUSD": 11460644084
+    },
+    {
+      "date": 1727222400,
+      "totalLiquidityUSD": 11579654366
+    },
+    {
+      "date": 1727308800,
+      "totalLiquidityUSD": 11414813579
+    },
+    {
+      "date": 1727395200,
+      "totalLiquidityUSD": 11724825545
+    },
+    {
+      "date": 1727481600,
+      "totalLiquidityUSD": 11946581317
+    },
+    {
+      "date": 1727568000,
+      "totalLiquidityUSD": 11860338370
+    },
+    {
+      "date": 1727654400,
+      "totalLiquidityUSD": 11808089546
+    },
+    {
+      "date": 1727740800,
+      "totalLiquidityUSD": 11508453138
+    },
+    {
+      "date": 1727827200,
+      "totalLiquidityUSD": 10968141411
+    },
+    {
+      "date": 1727913600,
+      "totalLiquidityUSD": 10782345056
+    },
+    {
+      "date": 1728000000,
+      "totalLiquidityUSD": 10717166958
+    },
+    {
+      "date": 1728086400,
+      "totalLiquidityUSD": 11044888193
+    },
+    {
+      "date": 1728172800,
+      "totalLiquidityUSD": 11009864323
+    },
+    {
+      "date": 1728259200,
+      "totalLiquidityUSD": 11101035393
+    },
+    {
+      "date": 1728345600,
+      "totalLiquidityUSD": 11005041210
+    },
+    {
+      "date": 1728432000,
+      "totalLiquidityUSD": 10941209308
+    },
+    {
+      "date": 1728518400,
+      "totalLiquidityUSD": 10792725702
+    },
+    {
+      "date": 1728604800,
+      "totalLiquidityUSD": 10826117958
+    },
+    {
+      "date": 1728691200,
+      "totalLiquidityUSD": 11140152920
+    },
+    {
+      "date": 1728777600,
+      "totalLiquidityUSD": 11440752154
+    },
+    {
+      "date": 1728864000,
+      "totalLiquidityUSD": 11403550235
+    },
+    {
+      "date": 1728950400,
+      "totalLiquidityUSD": 12059609858
+    },
+    {
+      "date": 1729036800,
+      "totalLiquidityUSD": 11987700166
+    },
+    {
+      "date": 1729123200,
+      "totalLiquidityUSD": 12027977536
+    },
+    {
+      "date": 1729209600,
+      "totalLiquidityUSD": 12116856128
+    },
+    {
+      "date": 1729296000,
+      "totalLiquidityUSD": 12230786073
+    },
+    {
+      "date": 1729382400,
+      "totalLiquidityUSD": 12297236865
+    },
+    {
+      "date": 1729468800,
+      "totalLiquidityUSD": 12645526102
+    },
+    {
+      "date": 1729555200,
+      "totalLiquidityUSD": 12494811247
+    },
+    {
+      "date": 1729641600,
+      "totalLiquidityUSD": 12434506858
+    },
+    {
+      "date": 1729728000,
+      "totalLiquidityUSD": 12019410321
+    },
+    {
+      "date": 1729814400,
+      "totalLiquidityUSD": 12220457841
+    },
+    {
+      "date": 1729900800,
+      "totalLiquidityUSD": 11959255779
+    },
+    {
+      "date": 1729987200,
+      "totalLiquidityUSD": 12177703388
+    },
+    {
+      "date": 1730073600,
+      "totalLiquidityUSD": 12329164316
+    },
+    {
+      "date": 1730160000,
+      "totalLiquidityUSD": 12558319693
+    },
+    {
+      "date": 1730246400,
+      "totalLiquidityUSD": 12828398163
+    },
+    {
+      "date": 1730332800,
+      "totalLiquidityUSD": 13053268846
+    },
+    {
+      "date": 1730419200,
+      "totalLiquidityUSD": 12503635216
+    },
+    {
+      "date": 1730505600,
+      "totalLiquidityUSD": 12534172035
+    },
+    {
+      "date": 1730592000,
+      "totalLiquidityUSD": 12495095566
+    },
+    {
+      "date": 1730678400,
+      "totalLiquidityUSD": 12551491368
+    },
+    {
+      "date": 1730764800,
+      "totalLiquidityUSD": 12276848884
+    },
+    {
+      "date": 1730851200,
+      "totalLiquidityUSD": 12502538785
+    },
+    {
+      "date": 1730937600,
+      "totalLiquidityUSD": 13831800501
+    },
+    {
+      "date": 1731024000,
+      "totalLiquidityUSD": 14299723936
+    },
+    {
+      "date": 1731110400,
+      "totalLiquidityUSD": 14631701918
+    },
+    {
+      "date": 1731196800,
+      "totalLiquidityUSD": 15185547182
+    },
+    {
+      "date": 1731283200,
+      "totalLiquidityUSD": 15667560606
+    },
+    {
+      "date": 1731369600,
+      "totalLiquidityUSD": 16476352661
+    },
+    {
+      "date": 1731456000,
+      "totalLiquidityUSD": 16270392595
+    },
+    {
+      "date": 1731542400,
+      "totalLiquidityUSD": 16245848262
+    },
+    {
+      "date": 1731628800,
+      "totalLiquidityUSD": 15800834434
+    },
+    {
+      "date": 1731715200,
+      "totalLiquidityUSD": 16046864896
+    },
+    {
+      "date": 1731801600,
+      "totalLiquidityUSD": 16282320781
+    },
+    {
+      "date": 1731888000,
+      "totalLiquidityUSD": 16015261428
+    },
+    {
+      "date": 1731974400,
+      "totalLiquidityUSD": 16487612541
+    },
+    {
+      "date": 1732060800,
+      "totalLiquidityUSD": 16300054576
+    },
+    {
+      "date": 1732147200,
+      "totalLiquidityUSD": 16251206476
+    },
+    {
+      "date": 1732233600,
+      "totalLiquidityUSD": 17665182602
+    },
+    {
+      "date": 1732320000,
+      "totalLiquidityUSD": 17711656525
+    },
+    {
+      "date": 1732406400,
+      "totalLiquidityUSD": 18120234672
+    },
+    {
+      "date": 1732492800,
+      "totalLiquidityUSD": 18059907894
+    },
+    {
+      "date": 1732579200,
+      "totalLiquidityUSD": 17839903087
+    },
+    {
+      "date": 1732665600,
+      "totalLiquidityUSD": 17578888775
+    },
+    {
+      "date": 1732752000,
+      "totalLiquidityUSD": 18926689159
+    },
+    {
+      "date": 1732838400,
+      "totalLiquidityUSD": 18671603791
+    },
+    {
+      "date": 1732924800,
+      "totalLiquidityUSD": 19039837139
+    },
+    {
+      "date": 1733011200,
+      "totalLiquidityUSD": 19428098015
+    },
+    {
+      "date": 1733097600,
+      "totalLiquidityUSD": 19554568873
+    },
+    {
+      "date": 1733184000,
+      "totalLiquidityUSD": 19348443129
+    },
+    {
+      "date": 1733270400,
+      "totalLiquidityUSD": 19407242193
+    },
+    {
+      "date": 1733356800,
+      "totalLiquidityUSD": 20243121895
+    },
+    {
+      "date": 1733443200,
+      "totalLiquidityUSD": 20040300196
+    },
+    {
+      "date": 1733529600,
+      "totalLiquidityUSD": 21180508203
+    },
+    {
+      "date": 1733616000,
+      "totalLiquidityUSD": 21323374090
+    },
+    {
+      "date": 1733702400,
+      "totalLiquidityUSD": 21403026038
+    },
+    {
+      "date": 1733788800,
+      "totalLiquidityUSD": 20178824948
+    },
+    {
+      "date": 1733875200,
+      "totalLiquidityUSD": 19976678727
+    },
+    {
+      "date": 1733961600,
+      "totalLiquidityUSD": 21022218901
+    },
+    {
+      "date": 1734048000,
+      "totalLiquidityUSD": 21099984912
+    },
+    {
+      "date": 1734134400,
+      "totalLiquidityUSD": 21491117741
+    },
+    {
+      "date": 1734220800,
+      "totalLiquidityUSD": 21466501599
+    },
+    {
+      "date": 1734307200,
+      "totalLiquidityUSD": 21539612268
+    },
+    {
+      "date": 1734393600,
+      "totalLiquidityUSD": 22320766558
+    },
+    {
+      "date": 1734480000,
+      "totalLiquidityUSD": 21808510034
+    },
+    {
+      "date": 1734566400,
+      "totalLiquidityUSD": 20316889787
+    },
+    {
+      "date": 1734652800,
+      "totalLiquidityUSD": 19552493707
+    },
+    {
+      "date": 1734739200,
+      "totalLiquidityUSD": 19510610212
+    },
+    {
+      "date": 1734825600,
+      "totalLiquidityUSD": 19116003439
+    },
+    {
+      "date": 1734912000,
+      "totalLiquidityUSD": 18895335766
+    },
+    {
+      "date": 1734998400,
+      "totalLiquidityUSD": 19593697585
+    },
+    {
+      "date": 1735084800,
+      "totalLiquidityUSD": 20334939450
+    },
+    {
+      "date": 1735171200,
+      "totalLiquidityUSD": 20311485717
+    },
+    {
+      "date": 1735257600,
+      "totalLiquidityUSD": 19700316513
+    },
+    {
+      "date": 1735344000,
+      "totalLiquidityUSD": 19593145703
+    },
+    {
+      "date": 1735430400,
+      "totalLiquidityUSD": 20034695425
+    },
+    {
+      "date": 1735516800,
+      "totalLiquidityUSD": 19921560867
+    },
+    {
+      "date": 1735603200,
+      "totalLiquidityUSD": 19721306284
+    },
+    {
+      "date": 1735689600,
+      "totalLiquidityUSD": 19745565564
+    },
+    {
+      "date": 1735776000,
+      "totalLiquidityUSD": 20157032747
+    },
+    {
+      "date": 1735862400,
+      "totalLiquidityUSD": 20450133679
+    },
+    {
+      "date": 1735948800,
+      "totalLiquidityUSD": 20832491159
+    },
+    {
+      "date": 1736035200,
+      "totalLiquidityUSD": 21074289475
+    },
+    {
+      "date": 1736121600,
+      "totalLiquidityUSD": 21139392021
+    },
+    {
+      "date": 1736208000,
+      "totalLiquidityUSD": 21418653999
+    },
+    {
+      "date": 1736294400,
+      "totalLiquidityUSD": 19617777173
+    },
+    {
+      "date": 1736380800,
+      "totalLiquidityUSD": 19471775068
+    },
+    {
+      "date": 1736467200,
+      "totalLiquidityUSD": 19120791808
+    },
+    {
+      "date": 1736553600,
+      "totalLiquidityUSD": 19689394134
+    },
+    {
+      "date": 1736640000,
+      "totalLiquidityUSD": 19912862880
+    },
+    {
+      "date": 1736726400,
+      "totalLiquidityUSD": 20072391888
+    },
+    {
+      "date": 1736812800,
+      "totalLiquidityUSD": 19694040848
+    },
+    {
+      "date": 1736899200,
+      "totalLiquidityUSD": 20272960751
+    },
+    {
+      "date": 1736985600,
+      "totalLiquidityUSD": 21258083861
+    },
+    {
+      "date": 1737072000,
+      "totalLiquidityUSD": 20659655423
+    },
+    {
+      "date": 1737158400,
+      "totalLiquidityUSD": 21492404864
+    },
+    {
+      "date": 1737244800,
+      "totalLiquidityUSD": 20858782421
+    },
+    {
+      "date": 1737331200,
+      "totalLiquidityUSD": 20418995797
+    },
+    {
+      "date": 1737417600,
+      "totalLiquidityUSD": 20741005993
+    },
+    {
+      "date": 1737504000,
+      "totalLiquidityUSD": 21062451715
+    },
+    {
+      "date": 1737590400,
+      "totalLiquidityUSD": 20807425831
+    },
+    {
+      "date": 1737676800,
+      "totalLiquidityUSD": 21029465203
+    },
+    {
+      "date": 1737763200,
+      "totalLiquidityUSD": 21258803632
+    },
+    {
+      "date": 1737849600,
+      "totalLiquidityUSD": 21395916831
+    },
+    {
+      "date": 1737936000,
+      "totalLiquidityUSD": 21183903023
+    },
+    {
+      "date": 1738022400,
+      "totalLiquidityUSD": 20382334642
+    },
+    {
+      "date": 1738108800,
+      "totalLiquidityUSD": 20415248745
+    },
+    {
+      "date": 1738195200,
+      "totalLiquidityUSD": 20700009724
+    },
+    {
+      "date": 1738281600,
+      "totalLiquidityUSD": 21329954389
+    },
+    {
+      "date": 1738368000,
+      "totalLiquidityUSD": 21521987835
+    },
+    {
+      "date": 1738454400,
+      "totalLiquidityUSD": 20686172206
+    },
+    {
+      "date": 1738540800,
+      "totalLiquidityUSD": 19156476573
+    },
+    {
+      "date": 1738627200,
+      "totalLiquidityUSD": 19861633378
+    },
+    {
+      "date": 1738713600,
+      "totalLiquidityUSD": 19244755600
+    },
+    {
+      "date": 1738800000,
+      "totalLiquidityUSD": 19207321263
+    },
+    {
+      "date": 1738886400,
+      "totalLiquidityUSD": 19110161241
+    },
+    {
+      "date": 1738972800,
+      "totalLiquidityUSD": 18877462990
+    },
+    {
+      "date": 1739059200,
+      "totalLiquidityUSD": 19031180188
+    },
+    {
+      "date": 1739145600,
+      "totalLiquidityUSD": 18912989677
+    },
+    {
+      "date": 1739232000,
+      "totalLiquidityUSD": 19280364195
+    },
+    {
+      "date": 1739318400,
+      "totalLiquidityUSD": 18822036106
+    },
+    {
+      "date": 1739404800,
+      "totalLiquidityUSD": 19383815681
+    },
+    {
+      "date": 1739491200,
+      "totalLiquidityUSD": 19272820370
+    },
+    {
+      "date": 1739577600,
+      "totalLiquidityUSD": 19522208872
+    },
+    {
+      "date": 1739664000,
+      "totalLiquidityUSD": 19389260258
+    },
+    {
+      "date": 1739750400,
+      "totalLiquidityUSD": 19121971967
+    },
+    {
+      "date": 1739836800,
+      "totalLiquidityUSD": 19523691215
+    },
+    {
+      "date": 1739923200,
+      "totalLiquidityUSD": 19159547823
+    },
+    {
+      "date": 1740009600,
+      "totalLiquidityUSD": 19467471984
+    },
+    {
+      "date": 1740096000,
+      "totalLiquidityUSD": 19727371412
+    },
+    {
+      "date": 1740182400,
+      "totalLiquidityUSD": 19233632214
+    },
+    {
+      "date": 1740268800,
+      "totalLiquidityUSD": 19247287593
+    },
+    {
+      "date": 1740355200,
+      "totalLiquidityUSD": 20068185218
+    },
+    {
+      "date": 1740441600,
+      "totalLiquidityUSD": 18849281890
+    },
+    {
+      "date": 1740528000,
+      "totalLiquidityUSD": 18744880219
+    },
+    {
+      "date": 1740614400,
+      "totalLiquidityUSD": 17686071848
+    },
+    {
+      "date": 1740700800,
+      "totalLiquidityUSD": 17744980770
+    },
+    {
+      "date": 1740787200,
+      "totalLiquidityUSD": 17709162549
+    },
+    {
+      "date": 1740873600,
+      "totalLiquidityUSD": 17804070521
+    },
+    {
+      "date": 1740960000,
+      "totalLiquidityUSD": 19556913654
+    },
+    {
+      "date": 1741046400,
+      "totalLiquidityUSD": 17688781589
+    },
+    {
+      "date": 1741132800,
+      "totalLiquidityUSD": 17818702849
+    },
+    {
+      "date": 1741219200,
+      "totalLiquidityUSD": 18386180638
+    },
+    {
+      "date": 1741305600,
+      "totalLiquidityUSD": 17748348546
+    },
+    {
+      "date": 1741392000,
+      "totalLiquidityUSD": 17752329340
+    },
+    {
+      "date": 1741478400,
+      "totalLiquidityUSD": 17883016710
+    },
+    {
+      "date": 1741564800,
+      "totalLiquidityUSD": 16863603779
+    },
+    {
+      "date": 1741651200,
+      "totalLiquidityUSD": 16231030721
+    },
+    {
+      "date": 1741737600,
+      "totalLiquidityUSD": 16691381686
+    },
+    {
+      "date": 1741824000,
+      "totalLiquidityUSD": 16816828742
+    },
+    {
+      "date": 1741910400,
+      "totalLiquidityUSD": 16622011630
+    },
+    {
+      "date": 1741996800,
+      "totalLiquidityUSD": 17195150953
+    },
+    {
+      "date": 1742083200,
+      "totalLiquidityUSD": 17368369880
+    },
+    {
+      "date": 1742169600,
+      "totalLiquidityUSD": 17211692809
+    },
+    {
+      "date": 1742256000,
+      "totalLiquidityUSD": 17357676207
+    },
+    {
+      "date": 1742342400,
+      "totalLiquidityUSD": 17377856134
+    },
+    {
+      "date": 1742428800,
+      "totalLiquidityUSD": 17409750439
+    },
+    {
+      "date": 1742515200,
+      "totalLiquidityUSD": 17037939489
+    },
+    {
+      "date": 1742601600,
+      "totalLiquidityUSD": 17232855720
+    },
+    {
+      "date": 1742688000,
+      "totalLiquidityUSD": 17523743196
+    },
+    {
+      "date": 1742774400,
+      "totalLiquidityUSD": 18050163619
+    },
+    {
+      "date": 1742860800,
+      "totalLiquidityUSD": 18685450937
+    },
+    {
+      "date": 1742947200,
+      "totalLiquidityUSD": 18935834445
+    },
+    {
+      "date": 1743033600,
+      "totalLiquidityUSD": 18503185849
+    },
+    {
+      "date": 1743120000,
+      "totalLiquidityUSD": 18681616220
+    },
+    {
+      "date": 1743206400,
+      "totalLiquidityUSD": 17906490552
+    },
+    {
+      "date": 1743292800,
+      "totalLiquidityUSD": 17414485105
+    },
+    {
+      "date": 1743379200,
+      "totalLiquidityUSD": 16448082694
+    },
+    {
+      "date": 1743465600,
+      "totalLiquidityUSD": 16867944067
+    },
+    {
+      "date": 1743552000,
+      "totalLiquidityUSD": 17482302287
+    },
+    {
+      "date": 1743638400,
+      "totalLiquidityUSD": 16852451721
+    },
+    {
+      "date": 1743724800,
+      "totalLiquidityUSD": 17136358373
+    },
+    {
+      "date": 1743811200,
+      "totalLiquidityUSD": 17268153491
+    },
+    {
+      "date": 1743897600,
+      "totalLiquidityUSD": 17359240959
+    },
+    {
+      "date": 1743984000,
+      "totalLiquidityUSD": 16109006923
+    },
+    {
+      "date": 1744070400,
+      "totalLiquidityUSD": 16391269055
+    },
+    {
+      "date": 1744156800,
+      "totalLiquidityUSD": 16086512786
+    },
+    {
+      "date": 1744243200,
+      "totalLiquidityUSD": 17469151901
+    },
+    {
+      "date": 1744329600,
+      "totalLiquidityUSD": 16688233809
+    },
+    {
+      "date": 1744416000,
+      "totalLiquidityUSD": 17091756050
+    },
+    {
+      "date": 1744502400,
+      "totalLiquidityUSD": 17268790834
+    },
+    {
+      "date": 1744588800,
+      "totalLiquidityUSD": 17344439671
+    },
+    {
+      "date": 1744675200,
+      "totalLiquidityUSD": 17610109352
+    },
+    {
+      "date": 1744761600,
+      "totalLiquidityUSD": 17535177178
+    },
+    {
+      "date": 1744848000,
+      "totalLiquidityUSD": 17656930194
+    },
+    {
+      "date": 1744934400,
+      "totalLiquidityUSD": 17644479800
+    },
+    {
+      "date": 1745020800,
+      "totalLiquidityUSD": 17592274838
+    },
+    {
+      "date": 1745107200,
+      "totalLiquidityUSD": 17810930100
+    },
+    {
+      "date": 1745193600,
+      "totalLiquidityUSD": 17611795220
+    },
+    {
+      "date": 1745280000,
+      "totalLiquidityUSD": 16971511347
+    },
+    {
+      "date": 1745366400,
+      "totalLiquidityUSD": 18551530406
+    },
+    {
+      "date": 1745452800,
+      "totalLiquidityUSD": 19103863029
+    },
+    {
+      "date": 1745539200,
+      "totalLiquidityUSD": 19245221495
+    },
+    {
+      "date": 1745625600,
+      "totalLiquidityUSD": 19636307658
+    },
+    {
+      "date": 1745712000,
+      "totalLiquidityUSD": 19434843438
+    },
+    {
+      "date": 1745798400,
+      "totalLiquidityUSD": 19550061304
+    },
+    {
+      "date": 1745884800,
+      "totalLiquidityUSD": 19561176175
+    },
+    {
+      "date": 1745971200,
+      "totalLiquidityUSD": 19417339205
+    },
+    {
+      "date": 1746057600,
+      "totalLiquidityUSD": 19408522188
+    },
+    {
+      "date": 1746144000,
+      "totalLiquidityUSD": 20002880388
+    },
+    {
+      "date": 1746230400,
+      "totalLiquidityUSD": 20357980791
+    },
+    {
+      "date": 1746316800,
+      "totalLiquidityUSD": 20249383335
+    },
+    {
+      "date": 1746403200,
+      "totalLiquidityUSD": 20033077467
+    },
+    {
+      "date": 1746489600,
+      "totalLiquidityUSD": 19886209488
+    },
+    {
+      "date": 1746576000,
+      "totalLiquidityUSD": 20112236409
+    },
+    {
+      "date": 1746662400,
+      "totalLiquidityUSD": 19169335639
+    },
+    {
+      "date": 1746748800,
+      "totalLiquidityUSD": 21861782660
+    },
+    {
+      "date": 1746835200,
+      "totalLiquidityUSD": 23074590296
+    },
+    {
+      "date": 1746921600,
+      "totalLiquidityUSD": 24512598478
+    },
+    {
+      "date": 1747008000,
+      "totalLiquidityUSD": 24085326444
+    },
+    {
+      "date": 1747094400,
+      "totalLiquidityUSD": 23660585211
+    },
+    {
+      "date": 1747180800,
+      "totalLiquidityUSD": 24863562714
+    },
+    {
+      "date": 1747267200,
+      "totalLiquidityUSD": 23573607018
+    },
+    {
+      "date": 1747353600,
+      "totalLiquidityUSD": 23008243969
+    },
+    {
+      "date": 1747440000,
+      "totalLiquidityUSD": 23284168390
+    },
+    {
+      "date": 1747526400,
+      "totalLiquidityUSD": 23068905176
+    },
+    {
+      "date": 1747612800,
+      "totalLiquidityUSD": 23617736389
+    },
+    {
+      "date": 1747699200,
+      "totalLiquidityUSD": 23826878715
+    },
+    {
+      "date": 1747785600,
+      "totalLiquidityUSD": 24023692656
+    },
+    {
+      "date": 1747872000,
+      "totalLiquidityUSD": 24337743707
+    },
+    {
+      "date": 1747958400,
+      "totalLiquidityUSD": 25202538312
+    },
+    {
+      "date": 1748044800,
+      "totalLiquidityUSD": 24317953411
+    },
+    {
+      "date": 1748131200,
+      "totalLiquidityUSD": 24353614598
+    },
+    {
+      "date": 1748217600,
+      "totalLiquidityUSD": 24462733506
+    },
+    {
+      "date": 1748304000,
+      "totalLiquidityUSD": 24663807572
+    },
+    {
+      "date": 1748390400,
+      "totalLiquidityUSD": 25074648311
+    },
+    {
+      "date": 1748476800,
+      "totalLiquidityUSD": 24990337711
+    },
+    {
+      "date": 1748563200,
+      "totalLiquidityUSD": 24547745077
+    },
+    {
+      "date": 1748649600,
+      "totalLiquidityUSD": 23962209295
+    },
+    {
+      "date": 1748736000,
+      "totalLiquidityUSD": 24121589283
+    },
+    {
+      "date": 1748822400,
+      "totalLiquidityUSD": 24396395410
+    },
+    {
+      "date": 1748908800,
+      "totalLiquidityUSD": 24803509706
+    },
+    {
+      "date": 1748995200,
+      "totalLiquidityUSD": 24803953772
+    },
+    {
+      "date": 1749081600,
+      "totalLiquidityUSD": 24861342684
+    },
+    {
+      "date": 1749168000,
+      "totalLiquidityUSD": 23597428559
+    },
+    {
+      "date": 1749254400,
+      "totalLiquidityUSD": 24187072941
+    },
+    {
+      "date": 1749340800,
+      "totalLiquidityUSD": 24582946974
+    },
+    {
+      "date": 1749427200,
+      "totalLiquidityUSD": 24506971791
+    },
+    {
+      "date": 1749513600,
+      "totalLiquidityUSD": 25134471137
+    },
+    {
+      "date": 1749600000,
+      "totalLiquidityUSD": 26088326551
+    },
+    {
+      "date": 1749686400,
+      "totalLiquidityUSD": 25928913729
+    },
+    {
+      "date": 1749772800,
+      "totalLiquidityUSD": 24909250371
+    },
+    {
+      "date": 1749859200,
+      "totalLiquidityUSD": 24762009087
+    },
+    {
+      "date": 1749945600,
+      "totalLiquidityUSD": 24534919213
+    },
+    {
+      "date": 1750032000,
+      "totalLiquidityUSD": 24570909267
+    },
+    {
+      "date": 1750118400,
+      "totalLiquidityUSD": 25854553446
+    },
+    {
+      "date": 1750204800,
+      "totalLiquidityUSD": 25252551264
+    },
+    {
+      "date": 1750291200,
+      "totalLiquidityUSD": 25284659119
+    },
+    {
+      "date": 1750377600,
+      "totalLiquidityUSD": 25222340888
+    },
+    {
+      "date": 1750464000,
+      "totalLiquidityUSD": 24265434803
+    },
+    {
+      "date": 1750550400,
+      "totalLiquidityUSD": 23485312582
+    },
+    {
+      "date": 1750636800,
+      "totalLiquidityUSD": 22517524974
+    },
+    {
+      "date": 1750723200,
+      "totalLiquidityUSD": 24138877391
+    },
+    {
+      "date": 1750809600,
+      "totalLiquidityUSD": 24471322262
+    },
+    {
+      "date": 1750896000,
+      "totalLiquidityUSD": 24675428790
+    },
+    {
+      "date": 1750982400,
+      "totalLiquidityUSD": 24149649040
+    },
+    {
+      "date": 1751068800,
+      "totalLiquidityUSD": 24425584609
+    },
+    {
+      "date": 1751155200,
+      "totalLiquidityUSD": 24603601779
+    },
+    {
+      "date": 1751241600,
+      "totalLiquidityUSD": 25144712857
+    },
+    {
+      "date": 1751328000,
+      "totalLiquidityUSD": 24706446674
+    },
+    {
+      "date": 1751414400,
+      "totalLiquidityUSD": 24163484177
+    },
+    {
+      "date": 1751500800,
+      "totalLiquidityUSD": 25348196037
+    },
+    {
+      "date": 1751587200,
+      "totalLiquidityUSD": 25812437106
+    },
+    {
+      "date": 1751673600,
+      "totalLiquidityUSD": 25239713313
+    },
+    {
+      "date": 1751760000,
+      "totalLiquidityUSD": 25552744940
+    },
+    {
+      "date": 1751846400,
+      "totalLiquidityUSD": 25941377978
+    },
+    {
+      "date": 1751932800,
+      "totalLiquidityUSD": 25686241616
+    },
+    {
+      "date": 1752019200,
+      "totalLiquidityUSD": 26197491390
+    },
+    {
+      "date": 1752105600,
+      "totalLiquidityUSD": 27419357897
+    },
+    {
+      "date": 1752192000,
+      "totalLiquidityUSD": 28406819834
+    },
+    {
+      "date": 1752278400,
+      "totalLiquidityUSD": 28436691422
+    },
+    {
+      "date": 1752364800,
+      "totalLiquidityUSD": 28457113990
+    },
+    {
+      "date": 1752451200,
+      "totalLiquidityUSD": 28956506491
+    },
+    {
+      "date": 1752537600,
+      "totalLiquidityUSD": 29332422701
+    },
+    {
+      "date": 1752624000,
+      "totalLiquidityUSD": 29953960869
+    },
+    {
+      "date": 1752710400,
+      "totalLiquidityUSD": 29961937383
+    },
+    {
+      "date": 1752796800,
+      "totalLiquidityUSD": 30531960608
+    },
+    {
+      "date": 1752883200,
+      "totalLiquidityUSD": 31353193760
+    },
+    {
+      "date": 1752969600,
+      "totalLiquidityUSD": 31821699764
+    },
+    {
+      "date": 1753056000,
+      "totalLiquidityUSD": 33098489744
+    },
+    {
+      "date": 1753142400,
+      "totalLiquidityUSD": 33013067640
+    },
+    {
+      "date": 1753228800,
+      "totalLiquidityUSD": 32915384493
+    },
+    {
+      "date": 1753315200,
+      "totalLiquidityUSD": 32497650373
+    },
+    {
+      "date": 1753401600,
+      "totalLiquidityUSD": 32460981710
+    },
+    {
+      "date": 1753488000,
+      "totalLiquidityUSD": 33023128725
+    },
+    {
+      "date": 1753574400,
+      "totalLiquidityUSD": 33233866748
+    },
+    {
+      "date": 1753660800,
+      "totalLiquidityUSD": 34667799096
+    },
+    {
+      "date": 1753747200,
+      "totalLiquidityUSD": 33716703551
+    },
+    {
+      "date": 1753833600,
+      "totalLiquidityUSD": 33704914212
+    },
+    {
+      "date": 1753920000,
+      "totalLiquidityUSD": 33943431057
+    },
+    {
+      "date": 1754006400,
+      "totalLiquidityUSD": 33568198818
+    },
+    {
+      "date": 1754092800,
+      "totalLiquidityUSD": 32034745552
+    },
+    {
+      "date": 1754179200,
+      "totalLiquidityUSD": 31606099660
+    },
+    {
+      "date": 1754265600,
+      "totalLiquidityUSD": 32488709752
+    },
+    {
+      "date": 1754352000,
+      "totalLiquidityUSD": 34053495936
+    },
+    {
+      "date": 1754438400,
+      "totalLiquidityUSD": 34087007289
+    },
+    {
+      "date": 1754524800,
+      "totalLiquidityUSD": 34605492573
+    },
+    {
+      "date": 1754611200,
+      "totalLiquidityUSD": 36635875815
+    },
+    {
+      "date": 1754697600,
+      "totalLiquidityUSD": 36921982534
+    },
+    {
+      "date": 1754784000,
+      "totalLiquidityUSD": 38159952150
+    },
+    {
+      "date": 1754870400,
+      "totalLiquidityUSD": 38296803889
+    },
+    {
+      "date": 1754956800,
+      "totalLiquidityUSD": 38154607276
+    },
+    {
+      "date": 1755043200,
+      "totalLiquidityUSD": 39795999390
+    },
+    {
+      "date": 1755129600,
+      "totalLiquidityUSD": 39810874244
+    },
+    {
+      "date": 1755216000,
+      "totalLiquidityUSD": 38545303406
+    },
+    {
+      "date": 1755302400,
+      "totalLiquidityUSD": 37381353183
+    },
+    {
+      "date": 1755388800,
+      "totalLiquidityUSD": 37234390344
+    },
+    {
+      "date": 1755475200,
+      "totalLiquidityUSD": 37243568693
+    },
+    {
+      "date": 1755561600,
+      "totalLiquidityUSD": 36686666242
+    },
+    {
+      "date": 1755648000,
+      "totalLiquidityUSD": 35264662713
+    },
+    {
+      "date": 1755734400,
+      "totalLiquidityUSD": 36630468406
+    },
+    {
+      "date": 1755820800,
+      "totalLiquidityUSD": 36415798157
+    },
+    {
+      "date": 1755907200,
+      "totalLiquidityUSD": 39571976310
+    },
+    {
+      "date": 1755993600,
+      "totalLiquidityUSD": 40739958364
+    },
+    {
+      "date": 1756080000,
+      "totalLiquidityUSD": 39491802594
+    },
+    {
+      "date": 1756166400,
+      "totalLiquidityUSD": 38302630261
+    },
+    {
+      "date": 1756252800,
+      "totalLiquidityUSD": 39437983079
+    },
+    {
+      "date": 1756339200,
+      "totalLiquidityUSD": 39202254568
+    },
+    {
+      "date": 1756425600,
+      "totalLiquidityUSD": 39664294930
+    },
+    {
+      "date": 1756512000,
+      "totalLiquidityUSD": 39080623160
+    },
+    {
+      "date": 1756598400,
+      "totalLiquidityUSD": 38944462176
+    },
+    {
+      "date": 1756684800,
+      "totalLiquidityUSD": 38811422793
+    },
+    {
+      "date": 1756771200,
+      "totalLiquidityUSD": 38550189602
+    },
+    {
+      "date": 1756857600,
+      "totalLiquidityUSD": 38241641025
+    },
+    {
+      "date": 1756944000,
+      "totalLiquidityUSD": 39869691553
+    },
+    {
+      "date": 1757030400,
+      "totalLiquidityUSD": 38763188684
+    },
+    {
+      "date": 1757116800,
+      "totalLiquidityUSD": 39101685763
+    },
+    {
+      "date": 1757203200,
+      "totalLiquidityUSD": 38813379134
+    },
+    {
+      "date": 1757289600,
+      "totalLiquidityUSD": 39811182606
+    },
+    {
+      "date": 1757376000,
+      "totalLiquidityUSD": 39570253780
+    },
+    {
+      "date": 1757462400,
+      "totalLiquidityUSD": 39324898341
+    },
+    {
+      "date": 1757548800,
+      "totalLiquidityUSD": 39970449688
+    },
+    {
+      "date": 1757635200,
+      "totalLiquidityUSD": 40537894167
+    },
+    {
+      "date": 1757721600,
+      "totalLiquidityUSD": 42166532929
+    },
+    {
+      "date": 1757808000,
+      "totalLiquidityUSD": 42055961630
+    },
+    {
+      "date": 1757894400,
+      "totalLiquidityUSD": 41709919618
+    },
+    {
+      "date": 1757980800,
+      "totalLiquidityUSD": 41340360634
+    },
+    {
+      "date": 1758067200,
+      "totalLiquidityUSD": 40613286253
+    },
+    {
+      "date": 1758153600,
+      "totalLiquidityUSD": 41465810216
+    },
+    {
+      "date": 1758240000,
+      "totalLiquidityUSD": 42366186712
+    },
+    {
+      "date": 1758326400,
+      "totalLiquidityUSD": 41535296901
+    },
+    {
+      "date": 1758412800,
+      "totalLiquidityUSD": 42723970597
+    },
+    {
+      "date": 1758499200,
+      "totalLiquidityUSD": 42106693629
+    },
+    {
+      "date": 1758585600,
+      "totalLiquidityUSD": 40233002733
+    },
+    {
+      "date": 1758672000,
+      "totalLiquidityUSD": 39602829708
+    },
+    {
+      "date": 1758758400,
+      "totalLiquidityUSD": 39740376931
+    },
+    {
+      "date": 1758844800,
+      "totalLiquidityUSD": 39429076309
+    },
+    {
+      "date": 1758931200,
+      "totalLiquidityUSD": 40368804138
+    },
+    {
+      "date": 1759017600,
+      "totalLiquidityUSD": 41278125784
+    },
+    {
+      "date": 1759104000,
+      "totalLiquidityUSD": 42702847794
+    },
+    {
+      "date": 1759190400,
+      "totalLiquidityUSD": 43294936222
+    },
+    {
+      "date": 1759276800,
+      "totalLiquidityUSD": 42997800781
+    },
+    {
+      "date": 1759363200,
+      "totalLiquidityUSD": 44204753718
+    },
+    {
+      "date": 1759449600,
+      "totalLiquidityUSD": 44654504691
+    },
+    {
+      "date": 1759536000,
+      "totalLiquidityUSD": 44618379529
+    },
+    {
+      "date": 1759622400,
+      "totalLiquidityUSD": 44339143282
+    },
+    {
+      "date": 1759708800,
+      "totalLiquidityUSD": 44223585426
+    },
+    {
+      "date": 1759795200,
+      "totalLiquidityUSD": 45395868383
+    },
+    {
+      "date": 1759881600,
+      "totalLiquidityUSD": 44512366918
+    },
+    {
+      "date": 1759968000,
+      "totalLiquidityUSD": 44993501409
+    },
+    {
+      "date": 1760054400,
+      "totalLiquidityUSD": 42969270266
+    },
+    {
+      "date": 1760140800,
+      "totalLiquidityUSD": 37220891026
+    },
+    {
+      "date": 1760227200,
+      "totalLiquidityUSD": 38770214438
+    },
+    {
+      "date": 1760313600,
+      "totalLiquidityUSD": 41102292635
+    },
+    {
+      "date": 1760400000,
+      "totalLiquidityUSD": 41786308178
+    },
+    {
+      "date": 1760486400,
+      "totalLiquidityUSD": 40895222464
+    },
+    {
+      "date": 1760572800,
+      "totalLiquidityUSD": 39958853318
+    },
+    {
+      "date": 1760659200,
+      "totalLiquidityUSD": 39348477881
+    },
+    {
+      "date": 1760745600,
+      "totalLiquidityUSD": 38479939321
+    },
+    {
+      "date": 1760832000,
+      "totalLiquidityUSD": 38945993174
+    },
+    {
+      "date": 1760918400,
+      "totalLiquidityUSD": 38984742452
+    },
+    {
+      "date": 1761004800,
+      "totalLiquidityUSD": 39269888928
+    },
+    {
+      "date": 1761091200,
+      "totalLiquidityUSD": 38114464291
+    },
+    {
+      "date": 1761177600,
+      "totalLiquidityUSD": 35660585288
+    },
+    {
+      "date": 1761264000,
+      "totalLiquidityUSD": 36964784099
+    },
+    {
+      "date": 1761350400,
+      "totalLiquidityUSD": 37836347463
+    },
+    {
+      "date": 1761436800,
+      "totalLiquidityUSD": 38126650090
+    },
+    {
+      "date": 1761523200,
+      "totalLiquidityUSD": 39887151730
+    },
+    {
+      "date": 1761609600,
+      "totalLiquidityUSD": 39101918832
+    },
+    {
+      "date": 1761696000,
+      "totalLiquidityUSD": 38076998868
+    },
+    {
+      "date": 1761782400,
+      "totalLiquidityUSD": 38339985372
+    },
+    {
+      "date": 1761868800,
+      "totalLiquidityUSD": 36604726580
+    },
+    {
+      "date": 1761955200,
+      "totalLiquidityUSD": 37583181438
+    },
+    {
+      "date": 1762041600,
+      "totalLiquidityUSD": 36653643799
+    },
+    {
+      "date": 1762128000,
+      "totalLiquidityUSD": 36877472043
+    },
+    {
+      "date": 1762214400,
+      "totalLiquidityUSD": 34522227812
+    },
+    {
+      "date": 1762300800,
+      "totalLiquidityUSD": 32243469672
+    },
+    {
+      "date": 1762387200,
+      "totalLiquidityUSD": 31830744425
+    },
+    {
+      "date": 1762473600,
+      "totalLiquidityUSD": 30987216403
+    },
+    {
+      "date": 1762560000,
+      "totalLiquidityUSD": 31523423618
+    },
+    {
+      "date": 1762646400,
+      "totalLiquidityUSD": 31119077389
+    },
+    {
+      "date": 1762732800,
+      "totalLiquidityUSD": 32217336618
+    },
+    {
+      "date": 1762819200,
+      "totalLiquidityUSD": 32308544955
+    },
+    {
+      "date": 1762905600,
+      "totalLiquidityUSD": 32344054093
+    },
+    {
+      "date": 1762992000,
+      "totalLiquidityUSD": 32728900878
+    },
+    {
+      "date": 1763078400,
+      "totalLiquidityUSD": 32237992061
+    },
+    {
+      "date": 1763164800,
+      "totalLiquidityUSD": 32550938594
+    },
+    {
+      "date": 1763251200,
+      "totalLiquidityUSD": 31420051083
+    },
+    {
+      "date": 1763337600,
+      "totalLiquidityUSD": 29785554123
+    },
+    {
+      "date": 1763424000,
+      "totalLiquidityUSD": 29545479078
+    },
+    {
+      "date": 1763510400,
+      "totalLiquidityUSD": 31761873556
+    },
+    {
+      "date": 1763596800,
+      "totalLiquidityUSD": 31044732912
+    },
+    {
+      "date": 1763683200,
+      "totalLiquidityUSD": 30473152202
+    },
+    {
+      "date": 1763769600,
+      "totalLiquidityUSD": 29967522778
+    },
+    {
+      "date": 1763856000,
+      "totalLiquidityUSD": 28608154559
+    },
+    {
+      "date": 1763942400,
+      "totalLiquidityUSD": 29973558265
+    },
+    {
+      "date": 1764028800,
+      "totalLiquidityUSD": 30089488872
+    },
+    {
+      "date": 1764115200,
+      "totalLiquidityUSD": 31192434036
+    },
+    {
+      "date": 1764201600,
+      "totalLiquidityUSD": 31777077126
+    },
+    {
+      "date": 1764288000,
+      "totalLiquidityUSD": 30833339499
+    },
+    {
+      "date": 1764374400,
+      "totalLiquidityUSD": 30908647671
+    },
+    {
+      "date": 1764460800,
+      "totalLiquidityUSD": 31485430502
+    },
+    {
+      "date": 1764547200,
+      "totalLiquidityUSD": 31626755821
+    },
+    {
+      "date": 1764633600,
+      "totalLiquidityUSD": 30552789486
+    },
+    {
+      "date": 1764720000,
+      "totalLiquidityUSD": 29729218949
+    },
+    {
+      "date": 1764806400,
+      "totalLiquidityUSD": 31101329879
+    },
+    {
+      "date": 1764892800,
+      "totalLiquidityUSD": 32293539290
+    },
+    {
+      "date": 1764979200,
+      "totalLiquidityUSD": 31038502906
+    },
+    {
+      "date": 1765065600,
+      "totalLiquidityUSD": 32632032908
+    },
+    {
+      "date": 1765152000,
+      "totalLiquidityUSD": 31192361788
+    },
+    {
+      "date": 1765238400,
+      "totalLiquidityUSD": 32346987021
+    },
+    {
+      "date": 1765324800,
+      "totalLiquidityUSD": 31983147495
+    },
+    {
+      "date": 1765411200,
+      "totalLiquidityUSD": 31564099569
+    },
+    {
+      "date": 1765497600,
+      "totalLiquidityUSD": 32957584677
+    },
+    {
+      "date": 1765584000,
+      "totalLiquidityUSD": 30416035022
+    },
+    {
+      "date": 1765670400,
+      "totalLiquidityUSD": 32349582978
+    },
+    {
+      "date": 1765756800,
+      "totalLiquidityUSD": 31330045485
+    },
+    {
+      "date": 1765843200,
+      "totalLiquidityUSD": 30421536004
+    },
+    {
+      "date": 1765929600,
+      "totalLiquidityUSD": 32703231449
+    },
+    {
+      "date": 1766016000,
+      "totalLiquidityUSD": 31856706531
+    },
+    {
+      "date": 1766102400,
+      "totalLiquidityUSD": 31932817930
+    },
+    {
+      "date": 1766188800,
+      "totalLiquidityUSD": 32884734258
+    },
+    {
+      "date": 1766275200,
+      "totalLiquidityUSD": 31305609334
+    },
+    {
+      "date": 1766361600,
+      "totalLiquidityUSD": 33349297518
+    },
+    {
+      "date": 1766448000,
+      "totalLiquidityUSD": 33023682362
+    },
+    {
+      "date": 1766534400,
+      "totalLiquidityUSD": 32739039122
+    },
+    {
+      "date": 1766620800,
+      "totalLiquidityUSD": 32668957946
+    },
+    {
+      "date": 1766707200,
+      "totalLiquidityUSD": 32368002032
+    },
+    {
+      "date": 1766793600,
+      "totalLiquidityUSD": 32465284979
+    },
+    {
+      "date": 1766880000,
+      "totalLiquidityUSD": 32691020511
+    },
+    {
+      "date": 1766966400,
+      "totalLiquidityUSD": 32805324342
+    },
+    {
+      "date": 1767052800,
+      "totalLiquidityUSD": 30203384632
+    },
+    {
+      "date": 1767139200,
+      "totalLiquidityUSD": 31697521531
+    },
+    {
+      "date": 1767225600,
+      "totalLiquidityUSD": 32275709122
+    },
+    {
+      "date": 1767312000,
+      "totalLiquidityUSD": 32996530835
+    },
+    {
+      "date": 1767398400,
+      "totalLiquidityUSD": 31334971162
+    },
+    {
+      "date": 1767484800,
+      "totalLiquidityUSD": 34312311263
+    },
+    {
+      "date": 1767571200,
+      "totalLiquidityUSD": 34446775362
+    },
+    {
+      "date": 1767657600,
+      "totalLiquidityUSD": 34993550066
+    },
+    {
+      "date": 1767744000,
+      "totalLiquidityUSD": 35279983523
+    },
+    {
+      "date": 1767830400,
+      "totalLiquidityUSD": 34318457119
+    },
+    {
+      "date": 1767916800,
+      "totalLiquidityUSD": 33113000936
+    },
+    {
+      "date": 1768003200,
+      "totalLiquidityUSD": 31136231062
+    },
+    {
+      "date": 1768089600,
+      "totalLiquidityUSD": 33776682382
+    },
+    {
+      "date": 1768176000,
+      "totalLiquidityUSD": 34015413134
+    },
+    {
+      "date": 1768262400,
+      "totalLiquidityUSD": 31099174370
+    },
+    {
+      "date": 1768348800,
+      "totalLiquidityUSD": 35658989633
+    },
+    {
+      "date": 1768435200,
+      "totalLiquidityUSD": 35844239995
+    },
+    {
+      "date": 1768521600,
+      "totalLiquidityUSD": 35454975454
+    },
+    {
+      "date": 1768608000,
+      "totalLiquidityUSD": 35399131387
+    },
+    {
+      "date": 1768694400,
+      "totalLiquidityUSD": 35569845365
+    },
+    {
+      "date": 1768780800,
+      "totalLiquidityUSD": 35019412648
+    },
+    {
+      "date": 1768867200,
+      "totalLiquidityUSD": 35085180286
+    },
+    {
+      "date": 1768953600,
+      "totalLiquidityUSD": 32311588742
+    },
+    {
+      "date": 1769040000,
+      "totalLiquidityUSD": 32862857941
+    },
+    {
+      "date": 1769126400,
+      "totalLiquidityUSD": 32565878234
+    },
+    {
+      "date": 1769212800,
+      "totalLiquidityUSD": 32641052384
+    },
+    {
+      "date": 1769299200,
+      "totalLiquidityUSD": 33405609965
+    },
+    {
+      "date": 1769385600,
+      "totalLiquidityUSD": 32415304013
+    },
+    {
+      "date": 1769472000,
+      "totalLiquidityUSD": 33478724848
+    },
+    {
+      "date": 1769558400,
+      "totalLiquidityUSD": 34084465923
+    },
+    {
+      "date": 1769644800,
+      "totalLiquidityUSD": 34033311247
+    },
+    {
+      "date": 1769731200,
+      "totalLiquidityUSD": 32260368413
+    },
+    {
+      "date": 1769817600,
+      "totalLiquidityUSD": 31479137098
+    },
+    {
+      "date": 1769904000,
+      "totalLiquidityUSD": 29682100363
+    },
+    {
+      "date": 1769990400,
+      "totalLiquidityUSD": 28580554534
+    },
+    {
+      "date": 1770076800,
+      "totalLiquidityUSD": 29484694127
+    },
+    {
+      "date": 1770163200,
+      "totalLiquidityUSD": 28999046214
+    },
+    {
+      "date": 1770249600,
+      "totalLiquidityUSD": 28502400828
+    },
+    {
+      "date": 1770336000,
+      "totalLiquidityUSD": 25968855306
+    },
+    {
+      "date": 1770422400,
+      "totalLiquidityUSD": 27008897993
+    },
+    {
+      "date": 1770508800,
+      "totalLiquidityUSD": 27636852787
+    },
+    {
+      "date": 1770595200,
+      "totalLiquidityUSD": 28029616108
+    },
+    {
+      "date": 1770681600,
+      "totalLiquidityUSD": 27925490649
+    },
+    {
+      "date": 1770768000,
+      "totalLiquidityUSD": 27331989259
+    },
+    {
+      "date": 1770854400,
+      "totalLiquidityUSD": 26738901490
+    },
+    {
+      "date": 1770940800,
+      "totalLiquidityUSD": 26661336533
+    },
+    {
+      "date": 1771027200,
+      "totalLiquidityUSD": 27205815993
+    },
+    {
+      "date": 1771113600,
+      "totalLiquidityUSD": 27170552405
+    },
+    {
+      "date": 1771200000,
+      "totalLiquidityUSD": 26630494422
+    },
+    {
+      "date": 1771286400,
+      "totalLiquidityUSD": 26690134507
+    },
+    {
+      "date": 1771372800,
+      "totalLiquidityUSD": 26567506854
+    },
+    {
+      "date": 1771459200,
+      "totalLiquidityUSD": 24259216928
+    },
+    {
+      "date": 1771545600,
+      "totalLiquidityUSD": 24401882303
+    },
+    {
+      "date": 1771632000,
+      "totalLiquidityUSD": 23962531476
+    },
+    {
+      "date": 1771718400,
+      "totalLiquidityUSD": 23887081649
+    },
+    {
+      "date": 1771804800,
+      "totalLiquidityUSD": 24424606214
+    },
+    {
+      "date": 1771891200,
+      "totalLiquidityUSD": 23494076596
+    },
+    {
+      "date": 1771977600,
+      "totalLiquidityUSD": 23502000538
+    },
+    {
+      "date": 1772064000,
+      "totalLiquidityUSD": 24905398607
+    },
+    {
+      "date": 1772150400,
+      "totalLiquidityUSD": 24583413978
+    },
+    {
+      "date": 1772236800,
+      "totalLiquidityUSD": 23881448779
+    },
+    {
+      "date": 1772323200,
+      "totalLiquidityUSD": 24145628463
+    },
+    {
+      "date": 1772409600,
+      "totalLiquidityUSD": 23966848054
+    },
+    {
+      "date": 1772496000,
+      "totalLiquidityUSD": 24673002645
+    },
+    {
+      "date": 1772582400,
+      "totalLiquidityUSD": 24255711017
+    },
+    {
+      "date": 1772668800,
+      "totalLiquidityUSD": 25406273895
+    },
+    {
+      "date": 1772755200,
+      "totalLiquidityUSD": 24561896071
+    },
+    {
+      "date": 1772841600,
+      "totalLiquidityUSD": 23759110915
+    },
+    {
+      "date": 1772928000,
+      "totalLiquidityUSD": 23959836992
+    },
+    {
+      "date": 1773014400,
+      "totalLiquidityUSD": 23678520194
+    },
+    {
+      "date": 1773100800,
+      "totalLiquidityUSD": 24173019967
+    },
+    {
+      "date": 1773187200,
+      "totalLiquidityUSD": 24591218736
+    },
+    {
+      "date": 1773273600,
+      "totalLiquidityUSD": 24743617862
+    },
+    {
+      "date": 1773298763,
+      "totalLiquidityUSD": 24546486763
+    }
+  ],
+  "tvl_prev_day": null,
+  "change_1d": null,
+  "change_7d": null,
+  "change_30d": null,
+  "fees_24h": 1414888,
+  "fees_7d": 11595296,
+  "fees_30d": 49891434,
+  "revenue_24h": null,
+  "revenue_7d": null,
+  "fetched_at": "2026-03-12T07:24:26.293257+00:00Z",
+  "source": "defillama"
+}

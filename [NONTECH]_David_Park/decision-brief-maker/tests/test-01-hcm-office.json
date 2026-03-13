@@ -1,0 +1,31 @@
+{
+  "decision_title": "HCM Office Location",
+  "decision_maker": "Board of Directors",
+  "author": "CEO",
+  "date": "2026-03-10",
+  "deadline": "15/04/2026",
+  "criteria": ["Cost fit", "Speed", "Flexibility", "Team impact"],
+  "options": [
+    {"name": "A — Private Office", "scores": [1, 2, 1, 4], "composite": 2.0},
+    {"name": "B — WeWork",         "scores": [4, 5, 5, 4], "composite": 4.5},
+    {"name": "C — Remote",         "scores": [5, 5, 5, 2], "composite": 4.0}
+  ],
+  "recommendation": "B — WeWork",
+  "recommendation_rationale": "Lowest burn within Q3 budget, operational in 2 weeks, preserves capital for headcount growth.",
+  "key_arguments": [
+    "Speed-to-operate: WeWork is live in 2 weeks vs. 3-month setup for private office — avoids missing Q3 hiring window.",
+    "Budget headroom: At 450tr/month, Q3 spend ~1.35 tỷ, leaving 650tr buffer vs. 2 tỷ ceiling. Private office burns 2.4 tỷ — exceeds budget outright.",
+    "Reversibility: Co-working contracts are monthly; exit cost is near-zero if HCM strategy pivots. Private office locks 12–24 months.",
+    "Remote option risk: 120tr/month is cheapest but sacrifices team cohesion during a critical growth phase."
+  ],
+  "risks": [
+    {"risk": "WeWork capacity unavailable in target district", "mitigation": "Check 3 locations: Vinhomes, Bitexco, E.Town"},
+    {"risk": "Remote team underperforms vs co-located", "mitigation": "Hybrid policy: 3 days/week in-office minimum"},
+    {"risk": "Over-budget if team grows beyond desk count", "mitigation": "Upgrade plan mid-quarter if headcount +5"}
+  ],
+  "next_action": {
+    "owner": "CEO / Board",
+    "action": "Approve Option B and direct Ops team to book WeWork walk-through",
+    "deadline": "15/04/2026"
+  }
+}

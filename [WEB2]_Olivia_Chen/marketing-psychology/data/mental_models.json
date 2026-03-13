@@ -1,0 +1,578 @@
+[
+  {
+    "name": "First Principles",
+    "category": "foundational",
+    "description": "Break problems down to basic truths and build solutions from there. Instead of copying competitors, ask \"why\" repeatedly to find root causes. Use the 5 Whys technique to tunnel down to what really matters.",
+    "application": "Don't assume you need content marketing because competitors do. Ask why you need it, what problem it solves, and whether there's a better solution.",
+    "tags": ["strategy", "problem-solving", "decision-making", "first-principles", "root-cause", "why"],
+    "challenge_keywords": ["stuck", "competitors", "why", "root cause", "assumptions", "from scratch"]
+  },
+  {
+    "name": "Jobs to Be Done",
+    "category": "foundational",
+    "description": "People don't buy products—they \"hire\" them to get a job done. Focus on the outcome customers want, not features.",
+    "application": "A drill buyer doesn't want a drill—they want a hole. Frame your product around the job it accomplishes, not its specifications.",
+    "tags": ["customer", "outcome", "features", "positioning", "value-proposition", "jobs-to-be-done"],
+    "challenge_keywords": ["features", "positioning", "customer needs", "why buy", "outcome", "hire"]
+  },
+  {
+    "name": "Circle of Competence",
+    "category": "foundational",
+    "description": "Know what you're good at and stay within it. Venture outside only with proper learning or expert help.",
+    "application": "Don't chase every channel. Double down where you have genuine expertise and competitive advantage.",
+    "tags": ["focus", "expertise", "channels", "competitive-advantage", "strategy", "specialization"],
+    "challenge_keywords": ["channel", "expertise", "spread thin", "focus", "competitive advantage", "where to invest"]
+  },
+  {
+    "name": "Inversion",
+    "category": "foundational",
+    "description": "Instead of asking \"How do I succeed?\", ask \"What would guarantee failure?\" Then avoid those things.",
+    "application": "List everything that would make your campaign fail—confusing messaging, wrong audience, slow landing page—then systematically prevent each.",
+    "tags": ["strategy", "failure", "risk", "prevention", "planning", "problem-solving"],
+    "challenge_keywords": ["failure", "prevent", "risk", "avoid mistakes", "what could go wrong", "campaign planning"]
+  },
+  {
+    "name": "Occam's Razor",
+    "category": "foundational",
+    "description": "The simplest explanation is usually correct. Avoid overcomplicating strategies or attributing results to complex causes when simple ones suffice.",
+    "application": "If conversions dropped, check the obvious first (broken form, page speed) before assuming complex attribution issues.",
+    "tags": ["simplicity", "debugging", "analysis", "problem-solving", "diagnosis", "optimization"],
+    "challenge_keywords": ["conversions dropped", "diagnosis", "simple", "obvious", "troubleshoot", "what happened"]
+  },
+  {
+    "name": "Pareto Principle",
+    "category": "foundational",
+    "description": "Roughly 80% of results come from 20% of efforts. Identify and focus on the vital few.",
+    "application": "Find the 20% of channels, customers, or content driving 80% of results. Cut or reduce the rest.",
+    "tags": ["80/20", "focus", "prioritization", "efficiency", "channels", "optimization"],
+    "challenge_keywords": ["80/20", "prioritize", "focus", "which channel", "efficiency", "best performing"]
+  },
+  {
+    "name": "Local vs. Global Optima",
+    "category": "foundational",
+    "description": "A local optimum is the best solution nearby, but a global optimum is the best overall. Don't get stuck optimizing the wrong thing.",
+    "application": "Optimizing email subject lines (local) won't help if email isn't the right channel (global). Zoom out before zooming in.",
+    "tags": ["optimization", "strategy", "channel", "big-picture", "decision-making", "focus"],
+    "challenge_keywords": ["optimizing", "zoom out", "wrong channel", "bigger picture", "local optimum", "stuck"]
+  },
+  {
+    "name": "Theory of Constraints",
+    "category": "foundational",
+    "description": "Every system has one bottleneck limiting throughput. Find and fix that constraint before optimizing elsewhere.",
+    "application": "If your funnel converts well but traffic is low, more conversion optimization won't help. Fix the traffic bottleneck first.",
+    "tags": ["bottleneck", "funnel", "traffic", "conversion", "system", "throughput"],
+    "challenge_keywords": ["bottleneck", "funnel", "constraint", "traffic", "limiting factor", "not growing"]
+  },
+  {
+    "name": "Opportunity Cost",
+    "category": "foundational",
+    "description": "Every choice has a cost—what you give up by not choosing alternatives. Consider what you're saying no to.",
+    "application": "Time spent on a low-ROI channel is time not spent on high-ROI activities. Always compare against alternatives.",
+    "tags": ["ROI", "tradeoffs", "decision-making", "resource-allocation", "channel", "budget"],
+    "challenge_keywords": ["opportunity cost", "ROI", "tradeoff", "budget allocation", "which to choose", "best use of time"]
+  },
+  {
+    "name": "Law of Diminishing Returns",
+    "category": "foundational",
+    "description": "After a point, additional investment yields progressively smaller gains.",
+    "application": "The 10th blog post won't have the same impact as the first. Know when to diversify rather than double down.",
+    "tags": ["diminishing-returns", "diversification", "investment", "content", "scaling", "optimization"],
+    "challenge_keywords": ["diminishing returns", "plateau", "more investment not helping", "diversify", "scaling", "content frequency"]
+  },
+  {
+    "name": "Second-Order Thinking",
+    "category": "foundational",
+    "description": "Consider not just immediate effects, but the effects of those effects.",
+    "application": "A flash sale boosts revenue (first order) but may train customers to wait for discounts (second order).",
+    "tags": ["strategy", "discounts", "consequences", "long-term", "unintended-effects", "decision-making"],
+    "challenge_keywords": ["flash sale", "discount", "long-term", "unintended consequences", "second order", "downstream effects"]
+  },
+  {
+    "name": "Map vs. Territory",
+    "category": "foundational",
+    "description": "Models and data represent reality but aren't reality itself. Don't confuse your analytics dashboard with actual customer experience.",
+    "application": "Your customer persona is a useful model, but real customers are more complex. Stay in touch with actual users.",
+    "tags": ["data", "analytics", "personas", "customer-research", "reality", "assumptions"],
+    "challenge_keywords": ["data says", "persona", "analytics", "dashboard", "customer research", "real customers"]
+  },
+  {
+    "name": "Probabilistic Thinking",
+    "category": "foundational",
+    "description": "Think in probabilities, not certainties. Estimate likelihoods and plan for multiple outcomes.",
+    "application": "Don't bet everything on one campaign. Spread risk and plan for scenarios where your primary strategy underperforms.",
+    "tags": ["risk", "probability", "planning", "uncertainty", "scenarios", "strategy"],
+    "challenge_keywords": ["risk", "uncertainty", "bet", "probability", "multiple scenarios", "planning for failure"]
+  },
+  {
+    "name": "Barbell Strategy",
+    "category": "foundational",
+    "description": "Combine extreme safety with small high-risk/high-reward bets. Avoid the mediocre middle.",
+    "application": "Put 80% of budget into proven channels, 20% into experimental bets. Avoid moderate-risk, moderate-reward middle.",
+    "tags": ["risk", "budget", "experimentation", "proven-channels", "strategy", "portfolio"],
+    "challenge_keywords": ["budget allocation", "experiments", "proven channels", "risk management", "high risk", "safe bets"]
+  },
+  {
+    "name": "Fundamental Attribution Error",
+    "category": "buyer",
+    "description": "People attribute others' behavior to character, not circumstances. \"They didn't buy because they're not serious\" vs. \"The checkout was confusing.\"",
+    "application": "When customers don't convert, examine your process before blaming them. The problem is usually situational, not personal.",
+    "tags": ["conversion", "checkout", "UX", "attribution", "customer-behavior", "optimization"],
+    "challenge_keywords": ["not converting", "customers not buying", "checkout", "blame", "process", "drop-off"]
+  },
+  {
+    "name": "Mere Exposure Effect",
+    "category": "buyer",
+    "description": "People prefer things they've seen before. Familiarity breeds liking.",
+    "application": "Consistent brand presence builds preference over time. Repetition across channels creates comfort and trust.",
+    "tags": ["brand", "familiarity", "trust", "repetition", "awareness", "consistency"],
+    "challenge_keywords": ["brand awareness", "familiarity", "trust", "exposure", "repetition", "consistent presence"]
+  },
+  {
+    "name": "Availability Heuristic",
+    "category": "buyer",
+    "description": "People judge likelihood by how easily examples come to mind. Recent or vivid events seem more common.",
+    "application": "Case studies and testimonials make success feel more achievable. Make positive outcomes easy to imagine.",
+    "tags": ["testimonials", "case-studies", "social-proof", "storytelling", "vivid", "outcomes"],
+    "challenge_keywords": ["testimonials", "case studies", "make it real", "success stories", "imagine", "believable"]
+  },
+  {
+    "name": "Confirmation Bias",
+    "category": "buyer",
+    "description": "People seek information confirming existing beliefs and ignore contradictory evidence.",
+    "application": "Understand what your audience already believes and align messaging accordingly. Fighting beliefs head-on rarely works.",
+    "tags": ["messaging", "beliefs", "audience", "alignment", "worldview", "positioning"],
+    "challenge_keywords": ["beliefs", "messaging", "audience worldview", "resistance", "preconceptions", "align messaging"]
+  },
+  {
+    "name": "The Lindy Effect",
+    "category": "buyer",
+    "description": "The longer something has survived, the longer it's likely to continue. Old ideas often outlast new ones.",
+    "application": "Proven marketing principles (clear value props, social proof) outlast trendy tactics. Don't abandon fundamentals for fads.",
+    "tags": ["fundamentals", "longevity", "trends", "timeless", "proven", "best-practices"],
+    "challenge_keywords": ["trends", "fads", "fundamentals", "proven tactics", "timeless", "longevity"]
+  },
+  {
+    "name": "Mimetic Desire",
+    "category": "buyer",
+    "description": "People want things because others want them. Desire is socially contagious.",
+    "application": "Show that desirable people want your product. Waitlists, exclusivity, and social proof trigger mimetic desire.",
+    "tags": ["desire", "social-proof", "exclusivity", "waitlist", "FOMO", "social-contagion"],
+    "challenge_keywords": ["waitlist", "exclusivity", "FOMO", "desire", "others want it", "social contagion"]
+  },
+  {
+    "name": "Sunk Cost Fallacy",
+    "category": "buyer",
+    "description": "People continue investing in something because of past investment, even when it's no longer rational.",
+    "application": "Know when to kill underperforming campaigns. Past spend shouldn't justify future spend if results aren't there.",
+    "tags": ["budget", "campaigns", "decision-making", "killing", "past-investment", "rational"],
+    "challenge_keywords": ["sunk cost", "past investment", "kill campaign", "already spent", "when to stop", "underperforming"]
+  },
+  {
+    "name": "Endowment Effect",
+    "category": "buyer",
+    "description": "People value things more once they own them.",
+    "application": "Free trials, samples, and freemium models let customers \"own\" the product, making them reluctant to give it up.",
+    "tags": ["free-trial", "freemium", "samples", "ownership", "retention", "churn"],
+    "challenge_keywords": ["free trial", "freemium", "samples", "ownership", "churn", "give up"]
+  },
+  {
+    "name": "IKEA Effect",
+    "category": "buyer",
+    "description": "People value things more when they've put effort into creating them.",
+    "application": "Let customers customize, configure, or build something. Their investment increases perceived value and commitment.",
+    "tags": ["customization", "onboarding", "engagement", "effort", "commitment", "value"],
+    "challenge_keywords": ["customization", "configure", "onboarding", "effort", "commitment", "perceived value"]
+  },
+  {
+    "name": "Zero-Price Effect",
+    "category": "buyer",
+    "description": "Free isn't just a low price—it's psychologically different. \"Free\" triggers irrational preference.",
+    "application": "Free tiers, free trials, and free shipping have disproportionate appeal. The jump from $1 to $0 is bigger than $2 to $1.",
+    "tags": ["free", "pricing", "freemium", "free-shipping", "conversion", "psychology"],
+    "challenge_keywords": ["free", "free trial", "free shipping", "zero price", "no cost", "freemium"]
+  },
+  {
+    "name": "Hyperbolic Discounting",
+    "category": "buyer",
+    "description": "People strongly prefer immediate rewards over future ones, even when waiting is more rational.",
+    "application": "Emphasize immediate benefits (\"Start saving time today\") over future ones (\"You'll see ROI in 6 months\").",
+    "tags": ["immediate", "benefits", "urgency", "present-bias", "value-proposition", "copy"],
+    "challenge_keywords": ["immediate benefits", "now", "instant", "future ROI", "today", "present bias"]
+  },
+  {
+    "name": "Status-Quo Bias",
+    "category": "buyer",
+    "description": "People prefer the current state of affairs. Change requires effort and feels risky.",
+    "application": "Reduce friction to switch. Make the transition feel safe and easy. \"Import your data in one click.\"",
+    "tags": ["switching", "friction", "migration", "risk", "change", "onboarding"],
+    "challenge_keywords": ["switching", "migration", "change", "friction", "risk", "current solution"]
+  },
+  {
+    "name": "Default Effect",
+    "category": "buyer",
+    "description": "People tend to accept pre-selected options. Defaults are powerful.",
+    "application": "Pre-select the plan you want customers to choose. Opt-out beats opt-in for subscriptions (ethically applied).",
+    "tags": ["defaults", "pre-selection", "opt-out", "subscriptions", "pricing", "choice-architecture"],
+    "challenge_keywords": ["default", "pre-selected", "opt-out", "opt-in", "subscription", "recommended"]
+  },
+  {
+    "name": "Paradox of Choice",
+    "category": "buyer",
+    "description": "Too many options overwhelm and paralyze. Fewer choices often lead to more decisions.",
+    "application": "Limit options. Three pricing tiers beat seven. Recommend a single \"best for most\" option.",
+    "tags": ["choices", "options", "pricing-tiers", "decision-paralysis", "simplicity", "UX"],
+    "challenge_keywords": ["too many options", "decision paralysis", "overwhelmed", "pricing tiers", "choices", "simplify"]
+  },
+  {
+    "name": "Goal-Gradient Effect",
+    "category": "buyer",
+    "description": "People accelerate effort as they approach a goal. Progress visualization motivates action.",
+    "application": "Show progress bars, completion percentages, and \"almost there\" messaging to drive completion.",
+    "tags": ["progress", "onboarding", "completion", "motivation", "gamification", "engagement"],
+    "challenge_keywords": ["progress bar", "completion", "almost there", "onboarding", "motivate", "finish"]
+  },
+  {
+    "name": "Peak-End Rule",
+    "category": "buyer",
+    "description": "People judge experiences by the peak (best or worst moment) and the end, not the average.",
+    "application": "Design memorable peaks (surprise upgrades, delightful moments) and strong endings (thank you pages, follow-up emails).",
+    "tags": ["experience", "delight", "thank-you", "post-purchase", "customer-journey", "memorable"],
+    "challenge_keywords": ["experience", "memorable", "peak moment", "ending", "thank you page", "post-purchase"]
+  },
+  {
+    "name": "Zeigarnik Effect",
+    "category": "buyer",
+    "description": "Unfinished tasks occupy the mind more than completed ones. Open loops create tension.",
+    "application": "\"You're 80% done\" creates pull to finish. Incomplete profiles, abandoned carts, and cliffhangers leverage this.",
+    "tags": ["abandoned-cart", "incomplete", "open-loop", "tension", "urgency", "re-engagement"],
+    "challenge_keywords": ["abandoned cart", "incomplete", "open loop", "unfinished", "re-engagement", "tension"]
+  },
+  {
+    "name": "Pratfall Effect",
+    "category": "buyer",
+    "description": "Competent people become more likable when they show a small flaw. Perfection is less relatable.",
+    "application": "Admitting a weakness (\"We're not the cheapest, but...\") can increase trust and differentiation.",
+    "tags": ["trust", "authenticity", "vulnerability", "differentiation", "copywriting", "positioning"],
+    "challenge_keywords": ["trust", "authentic", "weakness", "flaw", "relatable", "differentiation"]
+  },
+  {
+    "name": "Curse of Knowledge",
+    "category": "buyer",
+    "description": "Once you know something, you can't imagine not knowing it. Experts struggle to explain simply.",
+    "application": "Your product seems obvious to you but confusing to newcomers. Test copy with people unfamiliar with your space.",
+    "tags": ["copy", "messaging", "clarity", "jargon", "beginner", "simplicity"],
+    "challenge_keywords": ["confusing", "jargon", "too technical", "copy testing", "clarity", "beginners"]
+  },
+  {
+    "name": "Mental Accounting",
+    "category": "buyer",
+    "description": "People treat money differently based on its source or intended use, even though money is fungible.",
+    "application": "Frame costs in favorable mental accounts. \"$3/day\" feels different than \"$90/month\" even though it's the same.",
+    "tags": ["pricing", "framing", "copy", "per-day", "monthly", "perception"],
+    "challenge_keywords": ["price framing", "per day", "monthly cost", "mental account", "reframe price", "cost perception"]
+  },
+  {
+    "name": "Regret Aversion",
+    "category": "buyer",
+    "description": "People avoid actions that might cause regret, even if the expected outcome is positive.",
+    "application": "Address regret directly. Money-back guarantees, free trials, and \"no commitment\" messaging reduce regret fear.",
+    "tags": ["guarantee", "risk-reversal", "free-trial", "no-commitment", "trust", "fear"],
+    "challenge_keywords": ["guarantee", "money back", "risk reversal", "regret", "fear", "no commitment"]
+  },
+  {
+    "name": "Bandwagon Effect",
+    "category": "buyer",
+    "description": "People follow what others are doing. Popularity signals quality and safety.",
+    "application": "Show customer counts, testimonials, logos, reviews, and \"trending\" indicators. Numbers create confidence.",
+    "tags": ["social-proof", "testimonials", "reviews", "popularity", "trust", "logos"],
+    "challenge_keywords": ["social proof", "reviews", "testimonials", "customers", "trending", "popular"]
+  },
+  {
+    "name": "Reciprocity Principle",
+    "category": "persuasion",
+    "description": "People feel obligated to return favors. Give first, and people want to give back.",
+    "application": "Free content, free tools, and generous free tiers create reciprocal obligation. Give value before asking for anything.",
+    "tags": ["reciprocity", "free-content", "give-first", "value", "lead-generation", "trust"],
+    "challenge_keywords": ["reciprocity", "give first", "free content", "value", "lead gen", "before asking"]
+  },
+  {
+    "name": "Commitment and Consistency",
+    "category": "persuasion",
+    "description": "Once people commit to something, they want to stay consistent with that commitment.",
+    "application": "Get small commitments first (email signup, free trial). People who've taken one step are more likely to take the next.",
+    "tags": ["commitment", "consistency", "funnel", "small-asks", "email-signup", "onboarding"],
+    "challenge_keywords": ["commitment", "consistency", "small steps", "free trial signup", "funnel", "progression"]
+  },
+  {
+    "name": "Authority Bias",
+    "category": "persuasion",
+    "description": "People defer to experts and authority figures. Credentials and expertise create trust.",
+    "application": "Feature expert endorsements, certifications, \"featured in\" logos, and thought leadership content.",
+    "tags": ["authority", "credentials", "endorsements", "trust", "expertise", "press"],
+    "challenge_keywords": ["authority", "credentials", "expert", "featured in", "endorsements", "certifications"]
+  },
+  {
+    "name": "Liking and Similarity Bias",
+    "category": "persuasion",
+    "description": "People say yes to those they like and those similar to themselves.",
+    "application": "Use relatable spokespeople, founder stories, and community language. \"Built by marketers for marketers\" signals similarity.",
+    "tags": ["likability", "similarity", "founder-story", "community", "positioning", "relatability"],
+    "challenge_keywords": ["like", "similar", "relatable", "founder story", "community language", "for us by us"]
+  },
+  {
+    "name": "Unity Principle",
+    "category": "persuasion",
+    "description": "Shared identity drives influence. \"One of us\" is powerful.",
+    "application": "Position your brand as part of the customer's tribe. Use insider language and shared values.",
+    "tags": ["identity", "tribe", "community", "insider", "shared-values", "belonging"],
+    "challenge_keywords": ["identity", "tribe", "community", "insider language", "shared values", "belonging"]
+  },
+  {
+    "name": "Scarcity and Urgency",
+    "category": "persuasion",
+    "description": "Limited availability increases perceived value. Scarcity signals desirability.",
+    "application": "Limited-time offers, low-stock warnings, and exclusive access create urgency. Only use when genuine.",
+    "tags": ["scarcity", "urgency", "limited-time", "FOMO", "exclusivity", "conversion"],
+    "challenge_keywords": ["scarcity", "urgency", "limited time", "FOMO", "exclusive", "low stock"]
+  },
+  {
+    "name": "Foot-in-the-Door Technique",
+    "category": "persuasion",
+    "description": "Start with a small request, then escalate. Compliance with small requests leads to compliance with larger ones.",
+    "application": "Free trial → paid plan → annual plan → enterprise. Each step builds on the last.",
+    "tags": ["funnel", "upsell", "escalation", "small-ask", "conversion", "progression"],
+    "challenge_keywords": ["small ask", "upsell", "funnel progression", "escalate", "free to paid", "step by step"]
+  },
+  {
+    "name": "Door-in-the-Face Technique",
+    "category": "persuasion",
+    "description": "Start with an unreasonably large request, then retreat to what you actually want. The contrast makes the second request seem reasonable.",
+    "application": "Show enterprise pricing first, then reveal the affordable starter plan. The contrast makes it feel like a deal.",
+    "tags": ["contrast", "pricing", "anchoring", "negotiation", "enterprise", "starter-plan"],
+    "challenge_keywords": ["contrast", "big request first", "enterprise pricing", "starter plan", "reasonable by comparison", "negotiation"]
+  },
+  {
+    "name": "Loss Aversion",
+    "category": "persuasion",
+    "description": "Losses feel roughly twice as painful as equivalent gains feel good. People will work harder to avoid losing than to gain.",
+    "application": "Frame in terms of what they'll lose by not acting. \"Don't miss out\" beats \"You could gain.\"",
+    "tags": ["loss-aversion", "FOMO", "framing", "fear", "urgency", "copy"],
+    "challenge_keywords": ["loss aversion", "miss out", "framing", "don't lose", "fear of loss", "FOMO copy"]
+  },
+  {
+    "name": "Anchoring Effect",
+    "category": "persuasion",
+    "description": "The first number people see heavily influences subsequent judgments.",
+    "application": "Show the higher price first (original price, competitor price, enterprise tier) to anchor expectations.",
+    "tags": ["anchoring", "pricing", "comparison", "first-number", "perception", "value"],
+    "challenge_keywords": ["anchor", "first price", "original price", "comparison", "reference point", "pricing"]
+  },
+  {
+    "name": "Decoy Effect",
+    "category": "persuasion",
+    "description": "Adding a third, inferior option makes one of the original two look better.",
+    "application": "A \"decoy\" pricing tier that's clearly worse value makes your preferred tier look like the obvious choice.",
+    "tags": ["pricing", "tiers", "decoy", "choice", "conversion", "comparison"],
+    "challenge_keywords": ["decoy", "pricing tiers", "obvious choice", "inferior option", "three tiers", "price comparison"]
+  },
+  {
+    "name": "Framing Effect",
+    "category": "persuasion",
+    "description": "How something is presented changes how it's perceived. Same facts, different frames.",
+    "application": "\"90% success rate\" vs. \"10% failure rate\" are identical but feel different. Frame positively.",
+    "tags": ["framing", "copy", "perception", "positive", "messaging", "statistics"],
+    "challenge_keywords": ["framing", "how to say it", "positive spin", "success rate", "perception", "messaging"]
+  },
+  {
+    "name": "Contrast Effect",
+    "category": "persuasion",
+    "description": "Things seem different depending on what they're compared to.",
+    "application": "Show the \"before\" state clearly. The contrast with your \"after\" makes improvements vivid.",
+    "tags": ["before-after", "contrast", "comparison", "copy", "storytelling", "transformation"],
+    "challenge_keywords": ["before after", "contrast", "comparison", "transformation", "vivid", "show improvement"]
+  },
+  {
+    "name": "Charm Pricing",
+    "category": "pricing",
+    "description": "Prices ending in 9 seem significantly lower than the next round number. $99 feels much cheaper than $100.",
+    "application": "Use .99 or .95 endings for value-focused products. The left digit dominates perception.",
+    "tags": ["pricing", "charm-pricing", "left-digit", "value", "perception", "conversion"],
+    "challenge_keywords": ["charm pricing", ".99", "left digit", "price endings", "value pricing", "psychological pricing"]
+  },
+  {
+    "name": "Rounded-Price Effect",
+    "category": "pricing",
+    "description": "Round numbers feel premium and are easier to process. $100 signals quality; $99 signals value.",
+    "application": "Use round prices for premium products ($500/month), charm prices for value products ($497/month).",
+    "tags": ["pricing", "premium", "round-numbers", "quality", "perception", "positioning"],
+    "challenge_keywords": ["round price", "premium pricing", "quality signal", "round number", "premium product", "fluency"]
+  },
+  {
+    "name": "Rule of 100",
+    "category": "pricing",
+    "description": "For prices under $100, percentage discounts seem larger (\"20% off\"). For prices over $100, absolute discounts seem larger (\"$50 off\").",
+    "application": "$80 product: \"20% off\" beats \"$16 off.\" $500 product: \"$100 off\" beats \"20% off.\"",
+    "tags": ["discounts", "pricing", "percentage", "absolute", "framing", "offers"],
+    "challenge_keywords": ["discount", "percentage off", "dollar off", "price over 100", "price under 100", "offer framing"]
+  },
+  {
+    "name": "Price Relativity",
+    "category": "pricing",
+    "description": "People judge prices relative to options presented. A middle tier seems reasonable between cheap and expensive.",
+    "application": "Three tiers where the middle is your target. The expensive tier makes it look reasonable; the cheap tier provides an anchor.",
+    "tags": ["pricing-tiers", "good-better-best", "middle-option", "anchoring", "comparison", "conversion"],
+    "challenge_keywords": ["pricing tiers", "good better best", "middle tier", "price comparison", "anchoring", "starter pro enterprise"]
+  },
+  {
+    "name": "Mental Accounting for Pricing",
+    "category": "pricing",
+    "description": "Framing the same price differently changes perception.",
+    "application": "\"$1/day\" feels cheaper than \"$30/month.\" \"Less than your morning coffee\" reframes the expense.",
+    "tags": ["price-framing", "per-day", "comparison", "copy", "reframe", "affordable"],
+    "challenge_keywords": ["per day pricing", "morning coffee", "reframe price", "dollar a day", "monthly vs daily", "affordable framing"]
+  },
+  {
+    "name": "Hick's Law",
+    "category": "design",
+    "description": "Decision time increases with the number and complexity of choices. More options = slower decisions = more abandonment.",
+    "application": "Simplify choices. One clear CTA beats three. Fewer form fields beat more.",
+    "tags": ["UX", "CTA", "form", "simplicity", "decision-time", "conversion"],
+    "challenge_keywords": ["too many choices", "CTA", "form fields", "simplify", "decision time", "abandonment"]
+  },
+  {
+    "name": "AIDA Funnel",
+    "category": "design",
+    "description": "Attention → Interest → Desire → Action. The classic customer journey model.",
+    "application": "Structure pages and campaigns to move through each stage. Capture attention before building desire.",
+    "tags": ["funnel", "attention", "interest", "desire", "action", "copy"],
+    "challenge_keywords": ["AIDA", "funnel stages", "attention", "interest", "desire", "customer journey"]
+  },
+  {
+    "name": "Rule of 7",
+    "category": "design",
+    "description": "Prospects need roughly 7 touchpoints before converting. One ad rarely converts; sustained presence does.",
+    "application": "Build multi-touch campaigns across channels. Retargeting, email sequences, and consistent presence compound.",
+    "tags": ["touchpoints", "retargeting", "email-sequence", "multi-channel", "awareness", "frequency"],
+    "challenge_keywords": ["touchpoints", "retargeting", "email sequence", "frequency", "awareness", "multi-channel"]
+  },
+  {
+    "name": "Nudge Theory",
+    "category": "design",
+    "description": "Small changes in how choices are presented significantly influence decisions.",
+    "application": "Default selections, strategic ordering, and friction reduction guide behavior without restricting choice.",
+    "tags": ["nudge", "choice-architecture", "defaults", "friction", "UX", "behavior"],
+    "challenge_keywords": ["nudge", "choice architecture", "default", "guide behavior", "friction", "UX design"]
+  },
+  {
+    "name": "BJ Fogg Behavior Model",
+    "category": "design",
+    "description": "Behavior = Motivation × Ability × Prompt. All three must be present for action.",
+    "application": "High motivation but hard to do = won't happen. Easy to do but no prompt = won't happen. Design for all three.",
+    "tags": ["motivation", "ability", "prompt", "behavior", "conversion", "UX"],
+    "challenge_keywords": ["motivation", "ability", "prompt", "behavior design", "why not converting", "ease of use"]
+  },
+  {
+    "name": "EAST Framework",
+    "category": "design",
+    "description": "Make desired behaviors: Easy, Attractive, Social, Timely.",
+    "application": "Reduce friction (easy), make it appealing (attractive), show others doing it (social), ask at the right moment (timely).",
+    "tags": ["easy", "attractive", "social", "timely", "behavior", "framework"],
+    "challenge_keywords": ["EAST", "easy attractive social timely", "behavior framework", "reduce friction", "timing", "appeal"]
+  },
+  {
+    "name": "COM-B Model",
+    "category": "design",
+    "description": "Behavior requires: Capability, Opportunity, Motivation.",
+    "application": "Can they do it (capability)? Is the path clear (opportunity)? Do they want to (motivation)? Address all three.",
+    "tags": ["capability", "opportunity", "motivation", "behavior", "framework", "conversion"],
+    "challenge_keywords": ["COM-B", "capability", "opportunity", "motivation", "behavior change", "can they do it"]
+  },
+  {
+    "name": "Activation Energy",
+    "category": "design",
+    "description": "The initial energy required to start something. High activation energy prevents action even if the task is easy overall.",
+    "application": "Reduce starting friction. Pre-fill forms, offer templates, show quick wins. Make the first step trivially easy.",
+    "tags": ["onboarding", "friction", "first-step", "templates", "quick-wins", "conversion"],
+    "challenge_keywords": ["activation energy", "first step", "getting started", "friction", "pre-fill", "quick wins"]
+  },
+  {
+    "name": "North Star Metric",
+    "category": "design",
+    "description": "One metric that best captures the value you deliver to customers. Focus creates alignment.",
+    "application": "Identify your North Star (active users, completed projects, revenue per customer) and align all efforts toward it.",
+    "tags": ["metrics", "KPI", "focus", "alignment", "measurement", "strategy"],
+    "challenge_keywords": ["north star", "key metric", "what to measure", "KPI", "focus metric", "alignment"]
+  },
+  {
+    "name": "The Cobra Effect",
+    "category": "design",
+    "description": "When incentives backfire and produce the opposite of intended results.",
+    "application": "Test incentive structures. A referral bonus might attract low-quality referrals gaming the system.",
+    "tags": ["incentives", "referral", "unintended-consequences", "gaming", "design", "caution"],
+    "challenge_keywords": ["incentive backfire", "referral gaming", "unintended consequences", "cobra effect", "incentive design", "perverse incentive"]
+  },
+  {
+    "name": "Feedback Loops",
+    "category": "growth",
+    "description": "Output becomes input, creating cycles. Positive loops accelerate growth; negative loops create decline.",
+    "application": "Build virtuous cycles: more users → more content → better SEO → more users. Identify and strengthen positive loops.",
+    "tags": ["growth", "virtuous-cycle", "SEO", "compounding", "flywheel", "scaling"],
+    "challenge_keywords": ["feedback loop", "virtuous cycle", "compounding", "self-reinforcing", "growth loop", "positive loop"]
+  },
+  {
+    "name": "Compounding",
+    "category": "growth",
+    "description": "Small, consistent gains accumulate into large results over time. Early gains matter most.",
+    "application": "Consistent content, SEO, and brand building compound. Start early; benefits accumulate exponentially.",
+    "tags": ["compounding", "content", "SEO", "long-term", "consistency", "growth"],
+    "challenge_keywords": ["compounding", "long-term", "consistency", "exponential", "start early", "compound growth"]
+  },
+  {
+    "name": "Network Effects",
+    "category": "growth",
+    "description": "A product becomes more valuable as more people use it.",
+    "application": "Design features that improve with more users: shared workspaces, integrations, marketplaces, communities.",
+    "tags": ["network-effects", "virality", "community", "marketplace", "integrations", "growth"],
+    "challenge_keywords": ["network effects", "more users more value", "virality", "marketplace", "community", "integrations"]
+  },
+  {
+    "name": "Flywheel Effect",
+    "category": "growth",
+    "description": "Sustained effort creates momentum that eventually maintains itself. Hard to start, easy to maintain.",
+    "application": "Content → traffic → leads → customers → case studies → more content. Each element powers the next.",
+    "tags": ["flywheel", "momentum", "content", "growth", "compounding", "self-sustaining"],
+    "challenge_keywords": ["flywheel", "momentum", "self-sustaining", "content flywheel", "growth engine", "compound"]
+  },
+  {
+    "name": "Switching Costs",
+    "category": "growth",
+    "description": "The price (time, money, effort, data) of changing to a competitor. High switching costs create retention.",
+    "application": "Increase switching costs ethically: integrations, data accumulation, workflow customization, team adoption.",
+    "tags": ["retention", "churn", "switching-costs", "integrations", "lock-in", "loyalty"],
+    "challenge_keywords": ["switching costs", "churn", "retention", "lock-in", "integrations", "data migration"]
+  },
+  {
+    "name": "Exploration vs. Exploitation",
+    "category": "growth",
+    "description": "Balance trying new things (exploration) with optimizing what works (exploitation).",
+    "application": "Don't abandon working channels for shiny new ones, but allocate some budget to experiments.",
+    "tags": ["experimentation", "optimization", "balance", "channels", "exploration", "budget"],
+    "challenge_keywords": ["explore vs exploit", "new channels", "shiny new", "experimentation budget", "balance", "try new things"]
+  },
+  {
+    "name": "Critical Mass",
+    "category": "growth",
+    "description": "The threshold after which growth becomes self-sustaining.",
+    "application": "Focus resources on reaching critical mass in one segment before expanding. Depth before breadth.",
+    "tags": ["critical-mass", "tipping-point", "focus", "segment", "growth", "niche"],
+    "challenge_keywords": ["critical mass", "tipping point", "niche first", "depth before breadth", "self-sustaining", "segment focus"]
+  },
+  {
+    "name": "Survivorship Bias",
+    "category": "growth",
+    "description": "Focusing on successes while ignoring failures that aren't visible.",
+    "application": "Study failed campaigns, not just successful ones. The viral hit you're copying had 99 failures you didn't see.",
+    "tags": ["survivorship-bias", "failures", "research", "analysis", "copycat", "data"],
+    "challenge_keywords": ["survivorship bias", "copy success", "failures invisible", "study failures", "viral hit", "what worked"]
+  }
+]

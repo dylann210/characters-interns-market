@@ -1,0 +1,238 @@
+{
+  "chain": "Arbitrum",
+  "generated_at": "2026-03-12T08:55:06.978652Z",
+  "tvl": {
+    "current_usd": 2005713927.578705,
+    "current_formatted": "$2.01B",
+    "global_rank": 7,
+    "change_7d_pct": -4.13,
+    "change_30d_pct": -8.39,
+    "trend_signal": "Moderate decline",
+    "chart_points": [
+      {
+        "date": 1770768000,
+        "tvl": 2159212434
+      },
+      {
+        "date": 1770854400,
+        "tvl": 2105099032
+      },
+      {
+        "date": 1770940800,
+        "tvl": 2079373343
+      },
+      {
+        "date": 1771027200,
+        "tvl": 2116185358
+      },
+      {
+        "date": 1771113600,
+        "tvl": 2139877279
+      },
+      {
+        "date": 1771200000,
+        "tvl": 2087999403
+      },
+      {
+        "date": 1771286400,
+        "tvl": 2099393489
+      },
+      {
+        "date": 1771372800,
+        "tvl": 2081381724
+      },
+      {
+        "date": 1771459200,
+        "tvl": 2052864954
+      },
+      {
+        "date": 1771545600,
+        "tvl": 2029058678
+      },
+      {
+        "date": 1771632000,
+        "tvl": 2036066971
+      },
+      {
+        "date": 1771718400,
+        "tvl": 2038533940
+      },
+      {
+        "date": 1771804800,
+        "tvl": 2027712726
+      },
+      {
+        "date": 1771891200,
+        "tvl": 1943281416
+      },
+      {
+        "date": 1771977600,
+        "tvl": 1938042672
+      },
+      {
+        "date": 1772064000,
+        "tvl": 2046333635
+      },
+      {
+        "date": 1772150400,
+        "tvl": 2017308138
+      },
+      {
+        "date": 1772236800,
+        "tvl": 1981063606
+      },
+      {
+        "date": 1772323200,
+        "tvl": 1991718775
+      },
+      {
+        "date": 1772409600,
+        "tvl": 1971874288
+      },
+      {
+        "date": 1772496000,
+        "tvl": 2029518203
+      },
+      {
+        "date": 1772582400,
+        "tvl": 2004381695
+      },
+      {
+        "date": 1772668800,
+        "tvl": 2092249753
+      },
+      {
+        "date": 1772755200,
+        "tvl": 2095175906
+      },
+      {
+        "date": 1772841600,
+        "tvl": 2034445366
+      },
+      {
+        "date": 1772928000,
+        "tvl": 1975291030
+      },
+      {
+        "date": 1773014400,
+        "tvl": 1956618842
+      },
+      {
+        "date": 1773100800,
+        "tvl": 1984913816
+      },
+      {
+        "date": 1773187200,
+        "tvl": 2019056899
+      },
+      {
+        "date": 1773273600,
+        "tvl": 2005886992
+      }
+    ]
+  },
+  "protocols": {
+    "total_count": 950,
+    "top_10": [
+      {
+        "name": "Hyperliquid Bridge",
+        "tvl_usd": 3960326196.137755,
+        "tvl_formatted": "$3.96B",
+        "dominance_pct": 197.5,
+        "category": "Bridge"
+      },
+      {
+        "name": "Aave V3",
+        "tvl_usd": 742577887.5862299,
+        "tvl_formatted": "$742.58M",
+        "dominance_pct": 37.0,
+        "category": "Lending"
+      },
+      {
+        "name": "Binance CEX",
+        "tvl_usd": 732626534.9441593,
+        "tvl_formatted": "$732.63M",
+        "dominance_pct": 36.5,
+        "category": "Other"
+      },
+      {
+        "name": "Spiko",
+        "tvl_usd": 380554064.3929635,
+        "tvl_formatted": "$380.55M",
+        "dominance_pct": 19.0,
+        "category": "Other"
+      },
+      {
+        "name": "USD AI",
+        "tvl_usd": 322966183.3649746,
+        "tvl_formatted": "$322.97M",
+        "dominance_pct": 16.1,
+        "category": "Other"
+      },
+      {
+        "name": "GMX V2 Perps",
+        "tvl_usd": 248022699.46029118,
+        "tvl_formatted": "$248.02M",
+        "dominance_pct": 12.4,
+        "category": "Derivatives"
+      },
+      {
+        "name": "Uniswap V3",
+        "tvl_usd": 219062883.34705776,
+        "tvl_formatted": "$219.06M",
+        "dominance_pct": 10.9,
+        "category": "Other"
+      },
+      {
+        "name": "Exod",
+        "tvl_usd": 205764965.51,
+        "tvl_formatted": "$205.76M",
+        "dominance_pct": 10.3,
+        "category": "Other"
+      },
+      {
+        "name": "Bitget",
+        "tvl_usd": 171711249.92067233,
+        "tvl_formatted": "$171.71M",
+        "dominance_pct": 8.6,
+        "category": "Other"
+      },
+      {
+        "name": "Fluid Lending",
+        "tvl_usd": 156498646.19803768,
+        "tvl_formatted": "$156.50M",
+        "dominance_pct": 7.8,
+        "category": "Lending"
+      }
+    ],
+    "top_protocol_dominance_pct": 197.5,
+    "concentration_signal": "HIGH concentration risk \u2014 single protocol dominates",
+    "category_distribution": {
+      "Bridge": 37,
+      "Lending": 124,
+      "Other": 496,
+      "Derivatives": 135,
+      "Yield": 150,
+      "Staking": 8
+    },
+    "diversification_signal": "Developing ecosystem"
+  },
+  "dex": {
+    "volume_24h_usd": 327200202,
+    "volume_24h_formatted": "$327.20M",
+    "volume_7d_usd": 2666671770,
+    "volume_7d_formatted": "$2.67B",
+    "volume_tvl_ratio": 0.1631,
+    "activity_signal": "High trading activity \u2014 deep liquidity utilization",
+    "top_dex": null,
+    "top_dex_dominance_pct": 0,
+    "active_dex_count": 0,
+    "top_5_dexes": []
+  },
+  "health_signals": [
+    "Moderate decline",
+    "HIGH concentration risk \u2014 single protocol dominates",
+    "High trading activity \u2014 deep liquidity utilization",
+    "Developing ecosystem"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "token_mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "token_symbol": "Bonk",
+  "checked_at": "2026-03-12T16:30:10Z",
+  "current_price_usd": 5.975e-06,
+  "health_score": 68,
+  "signal": "CAUTION",
+  "dimensions": {
+    "holder_trend": {
+      "score": 8,
+      "detail": "buy/sell ratio 0.73"
+    },
+    "whale_behavior": {
+      "score": 10,
+      "detail": "no data"
+    },
+    "liquidity_depth": {
+      "score": 25,
+      "detail": "$858,678 liquidity"
+    },
+    "volume_momentum": {
+      "score": 25,
+      "detail": "h1=$398 vs avg=$227/h"
+    }
+  },
+  "red_flags": [],
+  "exit_levels": null,
+  "raw_data": {
+    "liquidity_usd": 858677.85,
+    "volume_24h": 5453.12,
+    "volume_1h": 397.78,
+    "holders_top10_pct": 0.0,
+    "txns_buys_24h": 171,
+    "txns_sells_24h": 234,
+    "price_change_h24": -0.01,
+    "price_change_h1": 1.19
+  }
+}

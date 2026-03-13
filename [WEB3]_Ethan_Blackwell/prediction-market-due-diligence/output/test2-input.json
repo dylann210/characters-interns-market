@@ -1,0 +1,21 @@
+{
+  "market": "Will Bitcoin reach $150,000 by end of 2025?",
+  "resolution_date": "2025-12-31",
+  "resolution_criteria": "BTC/USD price on Coinbase reaches $150,000 or above at any point before resolution date",
+  "current_market_price": 0.32,
+  "base_rate": "Bitcoin has 10xd from cycle low 3 of last 3 bull cycles (100%), but only 1 of 3 times from ATH within 12 months (33%)",
+  "bull_case": [
+    {"argument": "ETF inflows accelerating", "evidence": "Spot BTC ETFs saw $3.5B inflow week of Jan 2025", "source": "Bloomberg", "strength": "strong"},
+    {"argument": "Halving supply shock", "evidence": "Block reward cut to 3.125 BTC in April 2024", "source": "Bitcoin.org", "strength": "moderate"},
+    {"argument": "Institutional adoption", "evidence": "MicroStrategy holds 190k BTC as of Q1 2025", "source": "MSTR filings", "strength": "moderate"}
+  ],
+  "bear_case": [
+    {"argument": "Macro rates still restrictive", "evidence": "Fed funds rate at 4.25-4.5%, reducing risk appetite", "source": "Federal Reserve", "strength": "strong"},
+    {"argument": "Regulatory overhang", "evidence": "SEC still litigating multiple crypto cases", "source": "SEC.gov", "strength": "moderate"},
+    {"argument": "Technical resistance at $100k", "evidence": "BTC rejected 3 times at $100k psychological level", "source": "TradingView", "strength": "weak"}
+  ],
+  "key_uncertainties": ["Fed rate path in H2 2025", "Global macro recession risk", "BTC ETF flow sustainability"],
+  "probability_estimate": 0.28,
+  "edge": -0.04,
+  "verdict": "SKIP — Edge: -4c below threshold, Confidence: Low-Moderate"
+}

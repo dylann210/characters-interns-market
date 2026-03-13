@@ -1,0 +1,268 @@
+{
+  "chain": "Ethereum",
+  "generated_at": "2026-03-12T09:02:56.940437+00:00",
+  "tvl": {
+    "current_usd": 55685405211.08379,
+    "current_formatted": "$55.69B",
+    "global_rank": 1,
+    "change_7d_pct": 0.94,
+    "change_30d_pct": -2.0,
+    "trend_signal": "Stable",
+    "chart_points": [
+      {
+        "date": 1770768000,
+        "tvl": 55612734971
+      },
+      {
+        "date": 1770854400,
+        "tvl": 54834501402
+      },
+      {
+        "date": 1770940800,
+        "tvl": 54313094428
+      },
+      {
+        "date": 1771027200,
+        "tvl": 55788007195
+      },
+      {
+        "date": 1771113600,
+        "tvl": 55999399240
+      },
+      {
+        "date": 1771200000,
+        "tvl": 54661073585
+      },
+      {
+        "date": 1771286400,
+        "tvl": 54797943944
+      },
+      {
+        "date": 1771372800,
+        "tvl": 54833012698
+      },
+      {
+        "date": 1771459200,
+        "tvl": 53326277220
+      },
+      {
+        "date": 1771545600,
+        "tvl": 53458928736
+      },
+      {
+        "date": 1771632000,
+        "tvl": 53050831112
+      },
+      {
+        "date": 1771718400,
+        "tvl": 53298615389
+      },
+      {
+        "date": 1771804800,
+        "tvl": 53319120845
+      },
+      {
+        "date": 1771891200,
+        "tvl": 51560455303
+      },
+      {
+        "date": 1771977600,
+        "tvl": 51395316832
+      },
+      {
+        "date": 1772064000,
+        "tvl": 54238375910
+      },
+      {
+        "date": 1772150400,
+        "tvl": 53951594295
+      },
+      {
+        "date": 1772236800,
+        "tvl": 52481196217
+      },
+      {
+        "date": 1772323200,
+        "tvl": 52719265089
+      },
+      {
+        "date": 1772409600,
+        "tvl": 52198825201
+      },
+      {
+        "date": 1772496000,
+        "tvl": 53717709731
+      },
+      {
+        "date": 1772582400,
+        "tvl": 52608027925
+      },
+      {
+        "date": 1772668800,
+        "tvl": 55128103621
+      },
+      {
+        "date": 1772755200,
+        "tvl": 55330709083
+      },
+      {
+        "date": 1772841600,
+        "tvl": 53750665493
+      },
+      {
+        "date": 1772928000,
+        "tvl": 54042715476
+      },
+      {
+        "date": 1773014400,
+        "tvl": 53751219537
+      },
+      {
+        "date": 1773100800,
+        "tvl": 54776766323
+      },
+      {
+        "date": 1773187200,
+        "tvl": 54753372564
+      },
+      {
+        "date": 1773273600,
+        "tvl": 55646529037
+      }
+    ]
+  },
+  "protocols": {
+    "total_count": 1526,
+    "top_10": [
+      {
+        "name": "Aave V3",
+        "tvl_usd": 20978445232.806717,
+        "tvl_formatted": "$20.98B",
+        "dominance_pct": 37.7,
+        "category": "Lending"
+      },
+      {
+        "name": "Lido",
+        "tvl_usd": 18896410804.494324,
+        "tvl_formatted": "$18.90B",
+        "dominance_pct": 33.9,
+        "category": "Staking"
+      },
+      {
+        "name": "SSV Network",
+        "tvl_usd": 13769996522.652405,
+        "tvl_formatted": "$13.77B",
+        "dominance_pct": 24.7,
+        "category": "Other"
+      },
+      {
+        "name": "EigenCloud",
+        "tvl_usd": 8769669467.623701,
+        "tvl_formatted": "$8.77B",
+        "dominance_pct": 15.7,
+        "category": "Staking"
+      },
+      {
+        "name": "Sky Lending",
+        "tvl_usd": 7366496423.019862,
+        "tvl_formatted": "$7.37B",
+        "dominance_pct": 13.2,
+        "category": "Lending"
+      },
+      {
+        "name": "Binance staked ETH",
+        "tvl_usd": 7070627182.236145,
+        "tvl_formatted": "$7.07B",
+        "dominance_pct": 12.7,
+        "category": "Staking"
+      },
+      {
+        "name": "Ethena USDe",
+        "tvl_usd": 5915087355.761812,
+        "tvl_formatted": "$5.92B",
+        "dominance_pct": 10.6,
+        "category": "Other"
+      },
+      {
+        "name": "ether.fi Stake",
+        "tvl_usd": 5500169441.7798195,
+        "tvl_formatted": "$5.50B",
+        "dominance_pct": 9.9,
+        "category": "Other"
+      },
+      {
+        "name": "Morpho V1",
+        "tvl_usd": 3724466593.6805716,
+        "tvl_formatted": "$3.72B",
+        "dominance_pct": 6.7,
+        "category": "Lending"
+      },
+      {
+        "name": "Tether Gold",
+        "tvl_usd": 3657209621.463738,
+        "tvl_formatted": "$3.66B",
+        "dominance_pct": 6.6,
+        "category": "Other"
+      }
+    ],
+    "top_protocol_dominance_pct": 37.7,
+    "concentration_signal": "Moderate concentration \u2014 monitor for protocol risk",
+    "category_distribution": {
+      "Lending": 214,
+      "Staking": 52,
+      "Other": 927,
+      "Yield": 263,
+      "Derivatives": 70
+    },
+    "diversification_signal": "Developing ecosystem"
+  },
+  "dex": {
+    "volume_24h_usd": 981623529,
+    "volume_24h_formatted": "$981.62M",
+    "volume_7d_usd": 9702135981,
+    "volume_7d_formatted": "$9.70B",
+    "volume_tvl_ratio": 0.0176,
+    "activity_signal": "Low trading activity",
+    "top_dex": "Uniswap V4",
+    "top_dex_dominance_pct": 0,
+    "active_dex_count": 65,
+    "top_5_dexes": [
+      {
+        "name": "Uniswap V4",
+        "volume_24h": 288836659,
+        "volume_24h_formatted": "$288.84M",
+        "dominance_pct": 0
+      },
+      {
+        "name": "Fluid DEX",
+        "volume_24h": 128730505,
+        "volume_24h_formatted": "$128.73M",
+        "dominance_pct": 0
+      },
+      {
+        "name": "Curve DEX",
+        "volume_24h": 105761503,
+        "volume_24h_formatted": "$105.76M",
+        "dominance_pct": 0
+      },
+      {
+        "name": "Uniswap V3",
+        "volume_24h": 94790062,
+        "volume_24h_formatted": "$94.79M",
+        "dominance_pct": 0
+      },
+      {
+        "name": "Ekubo",
+        "volume_24h": 71352709,
+        "volume_24h_formatted": "$71.35M",
+        "dominance_pct": 0
+      }
+    ]
+  },
+  "health_signals": [
+    "Stable",
+    "Moderate concentration \u2014 monitor for protocol risk",
+    "Low trading activity",
+    "Developing ecosystem"
+  ]
+}

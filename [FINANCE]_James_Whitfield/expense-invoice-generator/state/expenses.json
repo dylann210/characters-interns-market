@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Singapore Conference Trip",
+    "date": "2026-03-11",
+    "total": 958.0,
+    "currency": "USD",
+    "categories": [
+      "Transport",
+      "Accommodation",
+      "Meals",
+      "Business"
+    ],
+    "file": "output/expense-report-singapore-conference-trip-2026-03-11.docx"
+  },
+  {
+    "title": "Monthly Personal Spending \u2014 March 2026",
+    "date": "2026-03-11",
+    "total": 2315.0,
+    "currency": "USD",
+    "categories": [
+      "Housing",
+      "Food",
+      "Subscriptions",
+      "Health & Fitness",
+      "Shopping",
+      "Transport",
+      "Gifts"
+    ],
+    "file": "output/expense-report-monthly-personal-spending-march-2026-2026-03-11.docx"
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "chain": "Base",
+  "generated_at": "2026-03-12T08:55:47.077195Z",
+  "tvl": {
+    "current_usd": 4070105816.0074706,
+    "current_formatted": "$4.07B",
+    "global_rank": 5,
+    "change_7d_pct": -2.76,
+    "change_30d_pct": 0.35,
+    "trend_signal": "Moderate decline",
+    "chart_points": [
+      {
+        "date": 1770768000,
+        "tvl": 3988599864
+      },
+      {
+        "date": 1770854400,
+        "tvl": 3917269621
+      },
+      {
+        "date": 1770940800,
+        "tvl": 3914548964
+      },
+      {
+        "date": 1771027200,
+        "tvl": 3901143963
+      },
+      {
+        "date": 1771113600,
+        "tvl": 3951846627
+      },
+      {
+        "date": 1771200000,
+        "tvl": 3882332422
+      },
+      {
+        "date": 1771286400,
+        "tvl": 3916638644
+      },
+      {
+        "date": 1771372800,
+        "tvl": 3857997007
+      },
+      {
+        "date": 1771459200,
+        "tvl": 3797190698
+      },
+      {
+        "date": 1771545600,
+        "tvl": 3838255325
+      },
+      {
+        "date": 1771632000,
+        "tvl": 3871931046
+      },
+      {
+        "date": 1771718400,
+        "tvl": 3899413559
+      },
+      {
+        "date": 1771804800,
+        "tvl": 3838620213
+      },
+      {
+        "date": 1771891200,
+        "tvl": 3752197769
+      },
+      {
+        "date": 1771977600,
+        "tvl": 3728791096
+      },
+      {
+        "date": 1772064000,
+        "tvl": 3938160522
+      },
+      {
+        "date": 1772150400,
+        "tvl": 3882570798
+      },
+      {
+        "date": 1772236800,
+        "tvl": 3827821354
+      },
+      {
+        "date": 1772323200,
+        "tvl": 3874148368
+      },
+      {
+        "date": 1772409600,
+        "tvl": 3828238220
+      },
+      {
+        "date": 1772496000,
+        "tvl": 3965331821
+      },
+      {
+        "date": 1772582400,
+        "tvl": 3920580476
+      },
+      {
+        "date": 1772668800,
+        "tvl": 4193211038
+      },
+      {
+        "date": 1772755200,
+        "tvl": 4123292131
+      },
+      {
+        "date": 1772841600,
+        "tvl": 3991087718
+      },
+      {
+        "date": 1772928000,
+        "tvl": 3977286170
+      },
+      {
+        "date": 1773014400,
+        "tvl": 3931585113
+      },
+      {
+        "date": 1773100800,
+        "tvl": 4007656009
+      },
+      {
+        "date": 1773187200,
+        "tvl": 4083686054
+      },
+      {
+        "date": 1773273600,
+        "tvl": 4077450808
+      }
+    ]
+  },
+  "protocols": {
+    "total_count": 720,
+    "top_10": [
+      {
+        "name": "Morpho V1",
+        "tvl_usd": 2131512038.2958927,
+        "tvl_formatted": "$2.13B",
+        "dominance_pct": 52.4,
+        "category": "Lending"
+      },
+      {
+        "name": "Binance CEX",
+        "tvl_usd": 784056629.0665606,
+        "tvl_formatted": "$784.06M",
+        "dominance_pct": 19.3,
+        "category": "Other"
+      },
+      {
+        "name": "Aave V3",
+        "tvl_usd": 734661836.5232698,
+        "tvl_formatted": "$734.66M",
+        "dominance_pct": 18.1,
+        "category": "Lending"
+      },
+      {
+        "name": "Steakhouse Financial",
+        "tvl_usd": 712907995.7686843,
+        "tvl_formatted": "$712.91M",
+        "dominance_pct": 17.5,
+        "category": "Other"
+      },
+      {
+        "name": "Gauntlet",
+        "tvl_usd": 383367716.87576187,
+        "tvl_formatted": "$383.37M",
+        "dominance_pct": 9.4,
+        "category": "Other"
+      },
+      {
+        "name": "Uniswap V3",
+        "tvl_usd": 223575838.59106272,
+        "tvl_formatted": "$223.58M",
+        "dominance_pct": 5.5,
+        "category": "Other"
+      },
+      {
+        "name": "Aerodrome Slipstream",
+        "tvl_usd": 198714275.05026308,
+        "tvl_formatted": "$198.71M",
+        "dominance_pct": 4.9,
+        "category": "Other"
+      },
+      {
+        "name": "Aerodrome V1",
+        "tvl_usd": 117068485.80643927,
+        "tvl_formatted": "$117.07M",
+        "dominance_pct": 2.9,
+        "category": "Other"
+      },
+      {
+        "name": "Multipli.fi",
+        "tvl_usd": 110002213.52503157,
+        "tvl_formatted": "$110.00M",
+        "dominance_pct": 2.7,
+        "category": "Yield"
+      },
+      {
+        "name": "Uniswap V2",
+        "tvl_usd": 92864219.46389094,
+        "tvl_formatted": "$92.86M",
+        "dominance_pct": 2.3,
+        "category": "Other"
+      }
+    ],
+    "top_protocol_dominance_pct": 52.4,
+    "concentration_signal": "HIGH concentration risk \u2014 single protocol dominates",
+    "category_distribution": {
+      "Lending": 83,
+      "Other": 461,
+      "Yield": 76,
+      "Derivatives": 74,
+      "Bridge": 21,
+      "Staking": 5
+    },
+    "diversification_signal": "Developing ecosystem"
+  },
+  "dex": {
+    "volume_24h_usd": 721433842,
+    "volume_24h_formatted": "$721.43M",
+    "volume_7d_usd": 5254315404,
+    "volume_7d_formatted": "$5.25B",
+    "volume_tvl_ratio": 0.1773,
+    "activity_signal": "High trading activity \u2014 deep liquidity utilization",
+    "top_dex": null,
+    "top_dex_dominance_pct": 0,
+    "active_dex_count": 0,
+    "top_5_dexes": []
+  },
+  "health_signals": [
+    "Moderate decline",
+    "HIGH concentration risk \u2014 single protocol dominates",
+    "High trading activity \u2014 deep liquidity utilization",
+    "Developing ecosystem"
+  ]
+}

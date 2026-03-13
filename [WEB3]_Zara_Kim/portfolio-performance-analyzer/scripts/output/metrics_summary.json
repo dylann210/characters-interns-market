@@ -1,0 +1,123 @@
+{
+  "total_pnl": 739.15,
+  "roi_pct": 4.22,
+  "win_rate_pct": 57.1,
+  "profit_factor": 3.74,
+  "sharpe_ratio": 8.77,
+  "max_drawdown_pct": 0.83,
+  "avg_hold_time": "7.4d",
+  "total_closed_trades": 7,
+  "winning_trades": 4,
+  "losing_trades": 3,
+  "gross_profit": 1009.39,
+  "gross_loss": 270.24,
+  "equity_curve": {
+    "dates": [
+      "2024-01-15",
+      "2024-01-18",
+      "2024-02-02",
+      "2024-02-10",
+      "2024-02-20",
+      "2024-03-10",
+      "2024-03-12"
+    ],
+    "values": [
+      60.69,
+      -13.75,
+      327.7,
+      463.76,
+      421.4,
+      892.61,
+      739.15
+    ]
+  },
+  "monthly_pnl": {
+    "2024-01": -13.75,
+    "2024-02": 435.15,
+    "2024-03": 317.75
+  },
+  "best_trades": [
+    {
+      "pair": "BTC/USDT",
+      "entry": "2024-03-01",
+      "exit": "2024-03-10",
+      "pnl": 471.2,
+      "roi_pct": 11.33,
+      "hold": "9.2d"
+    },
+    {
+      "pair": "BTC/USDT",
+      "entry": "2024-01-20",
+      "exit": "2024-02-02",
+      "pnl": 341.45,
+      "roi_pct": 8.33,
+      "hold": "13.0d"
+    },
+    {
+      "pair": "SOL/USDT",
+      "entry": "2024-02-05",
+      "exit": "2024-02-10",
+      "pnl": 136.06,
+      "roi_pct": 7.16,
+      "hold": "5.3d"
+    },
+    {
+      "pair": "BTC/USDT",
+      "entry": "2024-01-10",
+      "exit": "2024-01-15",
+      "pnl": 60.69,
+      "roi_pct": 2.86,
+      "hold": "5.3d"
+    },
+    {
+      "pair": "ETH/USDT",
+      "entry": "2024-02-15",
+      "exit": "2024-02-20",
+      "pnl": -42.36,
+      "roi_pct": -3.53,
+      "hold": "5.3d"
+    }
+  ],
+  "worst_trades": [
+    {
+      "pair": "SOL/USDT",
+      "entry": "2024-03-05",
+      "exit": "2024-03-12",
+      "pnl": -153.45,
+      "roi_pct": -8.53,
+      "hold": "7.1d"
+    },
+    {
+      "pair": "ETH/USDT",
+      "entry": "2024-01-12",
+      "exit": "2024-01-18",
+      "pnl": -74.43,
+      "roi_pct": -3.31,
+      "hold": "6.3d"
+    },
+    {
+      "pair": "ETH/USDT",
+      "entry": "2024-02-15",
+      "exit": "2024-02-20",
+      "pnl": -42.36,
+      "roi_pct": -3.53,
+      "hold": "5.3d"
+    },
+    {
+      "pair": "BTC/USDT",
+      "entry": "2024-01-10",
+      "exit": "2024-01-15",
+      "pnl": 60.69,
+      "roi_pct": 2.86,
+      "hold": "5.3d"
+    },
+    {
+      "pair": "SOL/USDT",
+      "entry": "2024-02-05",
+      "exit": "2024-02-10",
+      "pnl": 136.06,
+      "roi_pct": 7.16,
+      "hold": "5.3d"
+    }
+  ]
+}

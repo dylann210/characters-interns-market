@@ -1,0 +1,59 @@
+{
+  "coin_id": "dogecoin",
+  "name": "Dogecoin",
+  "symbol": "DOGE",
+  "market_cap_rank": 10,
+  "current_price_usd": 0.092194,
+  "market_cap_usd": 14132106110,
+  "total_volume_usd": 1124253353,
+  "ath_usd": 0.731578,
+  "atl_usd": 8.69e-05,
+  "price_change_24h_pct": -0.02058,
+  "price_change_7d_pct": -4.41146,
+  "price_change_30d_pct": -1.21325,
+  "exchange_count": 67,
+  "top_exchanges": [
+    {
+      "name": "CoinUp.io",
+      "volume": 9524243069.4
+    },
+    {
+      "name": "FameEX",
+      "volume": 2093579297.9
+    },
+    {
+      "name": "Pionex",
+      "volume": 1367105461.59
+    },
+    {
+      "name": "Binance",
+      "volume": 1098824891.0
+    },
+    {
+      "name": "OKX",
+      "volume": 656469049.6569259
+    },
+    {
+      "name": "BTCC",
+      "volume": 488076632.0
+    },
+    {
+      "name": "Coinstore",
+      "volume": 383321208.03
+    },
+    {
+      "name": "MEXC",
+      "volume": 373215184.94
+    },
+    {
+      "name": "CoinW",
+      "volume": 352930781.928
+    },
+    {
+      "name": "WhiteBIT",
+      "volume": 352012043.7
+    }
+  ],
+  "fetched_at": "2026-03-12T07:26:29.718426+00:00Z",
+  "source": "coingecko"
+}

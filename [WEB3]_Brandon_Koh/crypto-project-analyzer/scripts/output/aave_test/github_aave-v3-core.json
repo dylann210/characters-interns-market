@@ -1,0 +1,36 @@
+{
+  "full_name": "aave/aave-v3-core",
+  "description": "This repository contains the core smart contracts of the Aave V3 protocol.",
+  "stars": 1077,
+  "forks": 727,
+  "open_issues": 48,
+  "updated_at": "2026-03-09T15:00:19Z",
+  "language": "TypeScript",
+  "commit_count_30d": 0,
+  "last_commit_date": null,
+  "contributor_count": 24,
+  "top_contributors": [
+    {
+      "login": "miguelmtzinf",
+      "contributions": 607
+    },
+    {
+      "login": "LHerskind",
+      "contributions": 602
+    },
+    {
+      "login": "The-3D",
+      "contributions": 505
+    },
+    {
+      "login": "kartojal",
+      "contributions": 130
+    },
+    {
+      "login": "github-actions[bot]",
+      "contributions": 38
+    }
+  ],
+  "fetched_at": "2026-03-12T07:25:30.186963+00:00Z",
+  "source": "github"
+}

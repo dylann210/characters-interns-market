@@ -1,0 +1,237 @@
+{
+  "chain": "Canto",
+  "generated_at": "2026-03-12T08:56:20.660247Z",
+  "tvl": {
+    "current_usd": 3555045.8971960135,
+    "current_formatted": "$3.56M",
+    "global_rank": 113,
+    "change_7d_pct": -0.29,
+    "change_30d_pct": 0.08,
+    "trend_signal": "Stable",
+    "chart_points": [
+      {
+        "date": 1770768000,
+        "tvl": 3548953
+      },
+      {
+        "date": 1770854400,
+        "tvl": 3563688
+      },
+      {
+        "date": 1770940800,
+        "tvl": 3547996
+      },
+      {
+        "date": 1771027200,
+        "tvl": 3554181
+      },
+      {
+        "date": 1771113600,
+        "tvl": 3557854
+      },
+      {
+        "date": 1771200000,
+        "tvl": 3554773
+      },
+      {
+        "date": 1771286400,
+        "tvl": 3557504
+      },
+      {
+        "date": 1771372800,
+        "tvl": 3555945
+      },
+      {
+        "date": 1771459200,
+        "tvl": 3550894
+      },
+      {
+        "date": 1771545600,
+        "tvl": 3552892
+      },
+      {
+        "date": 1771632000,
+        "tvl": 3550798
+      },
+      {
+        "date": 1771718400,
+        "tvl": 3551941
+      },
+      {
+        "date": 1771804800,
+        "tvl": 3459967
+      },
+      {
+        "date": 1771891200,
+        "tvl": 3543700
+      },
+      {
+        "date": 1771977600,
+        "tvl": 3550878
+      },
+      {
+        "date": 1772064000,
+        "tvl": 3566797
+      },
+      {
+        "date": 1772150400,
+        "tvl": 3559069
+      },
+      {
+        "date": 1772236800,
+        "tvl": 3552917
+      },
+      {
+        "date": 1772323200,
+        "tvl": 3543683
+      },
+      {
+        "date": 1772409600,
+        "tvl": 3551285
+      },
+      {
+        "date": 1772496000,
+        "tvl": 3552972
+      },
+      {
+        "date": 1772582400,
+        "tvl": 3550905
+      },
+      {
+        "date": 1772668800,
+        "tvl": 3565401
+      },
+      {
+        "date": 1772755200,
+        "tvl": 3561975
+      },
+      {
+        "date": 1772841600,
+        "tvl": 3557832
+      },
+      {
+        "date": 1772928000,
+        "tvl": 3462408
+      },
+      {
+        "date": 1773014400,
+        "tvl": 3461146
+      },
+      {
+        "date": 1773100800,
+        "tvl": 3462943
+      },
+      {
+        "date": 1773187200,
+        "tvl": 3551551
+      },
+      {
+        "date": 1773273600,
+        "tvl": 3555046
+      }
+    ]
+  },
+  "protocols": {
+    "total_count": 25,
+    "top_10": [
+      {
+        "name": "Synapse",
+        "tvl_usd": 1887759.6195452514,
+        "tvl_formatted": "$1.89M",
+        "dominance_pct": 53.1,
+        "category": "Other"
+      },
+      {
+        "name": "Canto Lending",
+        "tvl_usd": 1453021.267629427,
+        "tvl_formatted": "$1.45M",
+        "dominance_pct": 40.9,
+        "category": "Lending"
+      },
+      {
+        "name": "HiYield",
+        "tvl_usd": 1024580.556525193,
+        "tvl_formatted": "$1.02M",
+        "dominance_pct": 28.8,
+        "category": "Other"
+      },
+      {
+        "name": "Canto Dex",
+        "tvl_usd": 178332.2565537759,
+        "tvl_formatted": "$178.33K",
+        "dominance_pct": 5.0,
+        "category": "Other"
+      },
+      {
+        "name": "Fortunafi",
+        "tvl_usd": 77499.52633603869,
+        "tvl_formatted": "$77.50K",
+        "dominance_pct": 2.2,
+        "category": "Other"
+      },
+      {
+        "name": "Beefy",
+        "tvl_usd": 22319.18474639198,
+        "tvl_formatted": "$22.32K",
+        "dominance_pct": 0.6,
+        "category": "Yield"
+      },
+      {
+        "name": "Forteswap",
+        "tvl_usd": 21071.901904557068,
+        "tvl_formatted": "$21.07K",
+        "dominance_pct": 0.6,
+        "category": "Other"
+      },
+      {
+        "name": "Vivacity Finance",
+        "tvl_usd": 16041.312550191766,
+        "tvl_formatted": "$16.04K",
+        "dominance_pct": 0.5,
+        "category": "Other"
+      },
+      {
+        "name": "Ambient",
+        "tvl_usd": 10214.198209403212,
+        "tvl_formatted": "$10.21K",
+        "dominance_pct": 0.3,
+        "category": "Other"
+      },
+      {
+        "name": "Velocimeter V2",
+        "tvl_usd": 2597.2782223862628,
+        "tvl_formatted": "$2.60K",
+        "dominance_pct": 0.1,
+        "category": "Other"
+      }
+    ],
+    "top_protocol_dominance_pct": 53.1,
+    "concentration_signal": "HIGH concentration risk \u2014 single protocol dominates",
+    "category_distribution": {
+      "Other": 17,
+      "Lending": 3,
+      "Yield": 3,
+      "Staking": 1,
+      "Derivatives": 1
+    },
+    "diversification_signal": "Developing ecosystem"
+  },
+  "dex": {
+    "volume_24h_usd": 200,
+    "volume_24h_formatted": "$200.00",
+    "volume_7d_usd": 2079,
+    "volume_7d_formatted": "$2.08K",
+    "volume_tvl_ratio": 0.0001,
+    "activity_signal": "Very low DEX activity \u2014 possible low user engagement",
+    "top_dex": null,
+    "top_dex_dominance_pct": 0,
+    "active_dex_count": 0,
+    "top_5_dexes": []
+  },
+  "health_signals": [
+    "Stable",
+    "HIGH concentration risk \u2014 single protocol dominates",
+    "Very low DEX activity \u2014 possible low user engagement",
+    "Developing ecosystem"
+  ]
+}

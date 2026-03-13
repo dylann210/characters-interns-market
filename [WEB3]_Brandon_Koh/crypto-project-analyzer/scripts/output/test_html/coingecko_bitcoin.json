@@ -1,0 +1,59 @@
+{
+  "coin_id": "bitcoin",
+  "name": "Bitcoin",
+  "symbol": "BTC",
+  "market_cap_rank": 1,
+  "current_price_usd": 69530,
+  "market_cap_usd": 1390761892966,
+  "total_volume_usd": 44864035923,
+  "ath_usd": 126080,
+  "atl_usd": 67.81,
+  "price_change_24h_pct": -0.40804,
+  "price_change_7d_pct": -3.96172,
+  "price_change_30d_pct": 0.21256,
+  "exchange_count": 58,
+  "top_exchanges": [
+    {
+      "name": "OKX",
+      "volume": 63057.036663110004
+    },
+    {
+      "name": "Binance",
+      "volume": 54241.344769999996
+    },
+    {
+      "name": "Biconomy.com",
+      "volume": 30463.32838
+    },
+    {
+      "name": "Crypto.com Exchange",
+      "volume": 17396.7876
+    },
+    {
+      "name": "Bybit",
+      "volume": 17315.207397000002
+    },
+    {
+      "name": "Pionex",
+      "volume": 15808.1523
+    },
+    {
+      "name": "LBank",
+      "volume": 15491.8457
+    },
+    {
+      "name": "MEXC",
+      "volume": 15252.45547913
+    },
+    {
+      "name": "Bullish",
+      "volume": 13293.2041526
+    },
+    {
+      "name": "Gate",
+      "volume": 12879.688763
+    }
+  ],
+  "fetched_at": "2026-03-12T07:22:39.313516+00:00Z",
+  "source": "coingecko"
+}

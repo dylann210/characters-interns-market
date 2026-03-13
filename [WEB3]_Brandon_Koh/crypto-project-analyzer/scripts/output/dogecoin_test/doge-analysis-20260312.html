@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dogecoin (DOGE) - Due Diligence Report</title>
+<style>
+:root {
+  --bg-primary: #1a1a2e;
+  --bg-card: #16213e;
+  --bg-elevated: #0f3460;
+  --accent: #e94560;
+  --text-primary: #eaeaea;
+  --text-muted: #8892a4;
+  --bullish: #00b894;
+  --bearish: #e17055;
+  --neutral: #fdcb6e;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+.header h1 { font-size: 28px; }
+.header .symbol {
+  background: var(--accent);
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-left: 8px;
+}
+.header .date { color: var(--text-muted); font-size: 13px; }
+.risk-hero {
+  text-align: center;
+  padding: 32px 0;
+  margin-bottom: 24px;
+}
+.score-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  font-size: 42px;
+  font-weight: 700;
+  border: 4px solid;
+}
+.band-label {
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-top: 12px;
+}
+.verdict {
+  font-size: 15px;
+  max-width: 600px;
+  margin: 16px auto 0;
+  color: var(--text-muted);
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+@media (max-width: 767px) {
+  .card-grid { display: block; }
+  .card { margin-bottom: 12px; }
+}
+.card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+}
+.card h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: var(--accent);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+.dim-score {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 14px;
+}
+.metric-label { color: var(--text-muted); }
+.metric-value { font-weight: 500; }
+.bar-track {
+  background: var(--bg-elevated);
+  border-radius: 4px;
+  height: 8px;
+  width: 100%;
+  margin: 4px 0 8px;
+}
+.bar-fill {
+  height: 8px;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+.bar-bullish { background: var(--bullish); }
+.bar-bearish { background: var(--bearish); }
+.bar-neutral { background: var(--neutral); }
+.bullish { color: var(--bullish); }
+.bearish { color: var(--bearish); }
+.neutral { color: var(--neutral); }
+.muted { color: var(--text-muted); }
+.sf-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+@media (max-width: 767px) {
+  .sf-grid { grid-template-columns: 1fr; }
+}
+.sf-card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 20px;
+}
+.sf-card h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+.sf-card ul {
+  list-style: none;
+  padding: 0;
+}
+.sf-card li {
+  padding: 6px 0;
+  font-size: 14px;
+}
+.bullet { margin-right: 8px; }
+footer {
+  text-align: center;
+  padding: 24px 0;
+  color: var(--text-muted);
+  font-size: 12px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>Dogecoin <span class="symbol">DOGE</span></h1>
+  </div>
+  <div class="date">2026-03-12 07:26 UTC</div>
+</div>
+
+<div class="risk-hero">
+  <div class="score-badge" style="border-color: #00b894; color: #00b894;">92</div>
+  <div class="band-label" style="color: #00b894;">LOW RISK</div>
+  <p class="verdict">Market cap rank #10. price down 4.4% (7d). Overall risk assessment: low risk (score 92/100).</p>
+</div>
+
+<div class="card-grid">
+  <div class="card">
+    <h2>Market Overview</h2>
+    <span class="dim-score">23/25 pts</span>
+    <div class="metric-row"><span class="metric-label">Price</span><span class="metric-value">$0.09</span></div><div class="metric-row"><span class="metric-label">Market Cap</span><span class="metric-value">$14.13B</span></div><div class="metric-row"><span class="metric-label">24h Volume</span><span class="metric-value">$1.12B</span></div><div class="metric-row"><span class="metric-label">MC Rank</span><span class="metric-value">#10</span></div><div class="metric-row"><span class="metric-label">ATH</span><span class="metric-value">$0.73</span></div><div class="metric-row"><span class="metric-label">ATL</span><span class="metric-value">$0.00</span></div><div class="metric-row"><span class="metric-label">24h Change</span><span class="metric-value"><span class="bearish">-0.02%</span></span></div><div class="metric-row"><span class="metric-label">7d Change</span><span class="metric-value"><span class="bearish">-4.41%</span></span></div><div class="metric-row"><span class="metric-label">30d Change</span><span class="metric-value"><span class="bearish">-1.21%</span></span></div><div class="metric-row"><span class="metric-label">Exchanges</span><span class="metric-value">67</span></div>
+  </div>
+  <div class="card">
+    <h2>On-chain Health</h2>
+    
+    <p class="muted">Data unavailable</p>
+  </div>
+  <div class="card">
+    <h2>DeFi Metrics</h2>
+    
+    <p class="muted">Data unavailable</p>
+  </div>
+  <div class="card">
+    <h2>Development Activity</h2>
+    
+    <p class="muted">Data unavailable</p>
+  </div>
+</div>
+
+<div class="sf-grid">
+  <div class="sf-card">
+    <h3 class="bullish">Strengths</h3>
+    <ul><li><span class="bullet bullish">●</span> Strong market position (rank #10)</li><li><span class="bullet bullish">●</span> Listed on 67 exchanges</li></ul>
+  </div>
+  <div class="sf-card">
+    <h3 class="bearish">Red Flags</h3>
+    <ul><li class="muted">No major red flags identified</li></ul>
+  </div>
+</div>
+
+<footer>
+  Generated by crypto-project-analyzer | Sources: CoinGecko, DeFi Llama, Etherscan, GitHub | 2026-03-12 07:26 UTC
+</footer>
+
+</body>
+</html>

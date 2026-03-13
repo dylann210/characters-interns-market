@@ -1,0 +1,71 @@
+{
+  "month": "2026-03",
+  "entries": [
+    {
+      "date": "2026-03-01",
+      "description": "Grocery at Trader Joes",
+      "amount": 85.5,
+      "category": "Food & Dining"
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Uber to airport",
+      "amount": 42.0,
+      "category": "Transport"
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Netflix subscription",
+      "amount": 15.99,
+      "category": "Entertainment"
+    },
+    {
+      "date": "2026-03-04",
+      "description": "Coffee at Blue Bottle",
+      "amount": 5.5,
+      "category": "Food & Dining"
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Gym membership",
+      "amount": 49.99,
+      "category": "Health"
+    },
+    {
+      "date": "2026-03-07",
+      "description": "Lunch with team",
+      "amount": 32.0,
+      "category": "Food & Dining"
+    },
+    {
+      "date": "2026-03-08",
+      "description": "Amazon electronics",
+      "amount": 299.99,
+      "category": "Shopping"
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Gas station fill-up",
+      "amount": 55.0,
+      "category": "Transport"
+    },
+    {
+      "date": "2026-03-10",
+      "description": "Dinner at Italian place",
+      "amount": 78.5,
+      "category": "Food & Dining"
+    },
+    {
+      "date": "2026-03-10",
+      "description": "Movie tickets",
+      "amount": 24.0,
+      "category": "Entertainment"
+    },
+    {
+      "date": "2026-03-11",
+      "description": "Lunch sandwich",
+      "amount": 12.5,
+      "category": "Food & Dining"
+    }
+  ]
+}

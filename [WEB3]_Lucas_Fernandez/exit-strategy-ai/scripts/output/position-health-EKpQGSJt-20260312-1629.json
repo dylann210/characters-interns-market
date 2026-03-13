@@ -1,0 +1,45 @@
+{
+  "token_mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "token_symbol": "$WIF",
+  "checked_at": "2026-03-12T16:29:42Z",
+  "current_price_usd": 0.1645,
+  "health_score": 65,
+  "signal": "CAUTION",
+  "dimensions": {
+    "holder_trend": {
+      "score": 15,
+      "detail": "buy/sell ratio 1.02"
+    },
+    "whale_behavior": {
+      "score": 10,
+      "detail": "no data"
+    },
+    "liquidity_depth": {
+      "score": 25,
+      "detail": "$4,552,908 liquidity"
+    },
+    "volume_momentum": {
+      "score": 15,
+      "detail": "h1=$13,020 vs avg=$11,088/h"
+    }
+  },
+  "red_flags": [],
+  "exit_levels": {
+    "entry_price": 1.5,
+    "current_roi_pct": -89.03,
+    "tp1": 3.0,
+    "tp2": 7.5,
+    "tp3": 15.0,
+    "sl": 0.75
+  },
+  "raw_data": {
+    "liquidity_usd": 4552908.22,
+    "volume_24h": 266117.81,
+    "volume_1h": 13019.68,
+    "holders_top10_pct": 0.0,
+    "txns_buys_24h": 825,
+    "txns_sells_24h": 812,
+    "price_change_h24": -2.14,
+    "price_change_h1": -0.89
+  }
+}

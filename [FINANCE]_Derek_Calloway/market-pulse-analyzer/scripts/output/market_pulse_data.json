@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-03-13T11:34:22",
+  "period": "6mo",
+  "assets": {
+    "^GSPC": {
+      "name": "S&P 500",
+      "group": "indices",
+      "price": 6672.62,
+      "daily_change_pct": -1.52,
+      "weekly_change_pct": -2.31,
+      "ma_20": 6839.55,
+      "ma_50": 6889.42,
+      "rsi_14": 35.4,
+      "volume": 6292170000,
+      "signal": "bearish (MA20 < MA50)"
+    },
+    "^IXIC": {
+      "name": "Nasdaq",
+      "group": "indices",
+      "price": 22311.98,
+      "daily_change_pct": -1.78,
+      "weekly_change_pct": -1.92,
+      "ma_20": 22693.26,
+      "ma_50": 23113.44,
+      "rsi_14": 40.4,
+      "volume": 8490850000,
+      "signal": "bearish (MA20 < MA50)"
+    },
+    "^DJI": {
+      "name": "Dow Jones",
+      "group": "indices",
+      "price": 46677.85,
+      "daily_change_pct": -1.56,
+      "weekly_change_pct": -2.66,
+      "ma_20": 48712.6,
+      "ma_50": 49021.35,
+      "rsi_14": 28.7,
+      "volume": 535900000,
+      "signal": "bearish (MA20 < MA50)"
+    },
+    "GC=F": {
+      "name": "Gold",
+      "group": "commodities",
+      "price": 5110.1,
+      "daily_change_pct": -0.11,
+      "weekly_change_pct": -0.7,
+      "ma_20": 5117.42,
+      "ma_50": 4912.01,
+      "rsi_14": 52.5,
+      "volume": 22742,
+      "signal": "bullish (MA20 > MA50)"
+    },
+    "SI=F": {
+      "name": "Silver",
+      "group": "commodities",
+      "price": 84.45,
+      "daily_change_pct": -0.26,
+      "weekly_change_pct": 0.76,
+      "ma_20": 83.99,
+      "ma_50": 85.55,
+      "rsi_14": 50.0,
+      "volume": 4342,
+      "signal": "bearish (MA20 < MA50)"
+    },
+    "CL=F": {
+      "name": "Crude Oil",
+      "group": "commodities",
+      "price": 95.72,
+      "daily_change_pct": -0.01,
+      "weekly_change_pct": 5.3,
+      "ma_20": 75.1,
+      "ma_50": 66.76,
+      "rsi_14": 74.3,
+      "volume": 46597,
+      "signal": "bullish (MA20 > MA50)"
+    },
+    "EURUSD=X": {
+      "name": "EUR/USD",
+      "group": "forex",
+      "price": 1.15,
+      "daily_change_pct": -0.32,
+      "weekly_change_pct": -0.88,
+      "ma_20": 1.17,
+      "ma_50": 1.17,
+      "rsi_14": 32.9,
+      "volume": 0,
+      "signal": "bearish (MA20 < MA50)"
+    },
+    "GBPUSD=X": {
+      "name": "GBP/USD",
+      "group": "forex",
+      "price": 1.33,
+      "daily_change_pct": -0.35,
+      "weekly_change_pct": -0.17,
+      "ma_20": 1.35,
+      "ma_50": 1.35,
+      "rsi_14": 39.5,
+      "volume": 0,
+      "signal": "bearish (MA20 < MA50)"
+    },
+    "USDJPY=X": {
+      "name": "USD/JPY",
+      "group": "forex",
+      "price": 159.46,
+      "daily_change_pct": 0.24,
+      "weekly_change_pct": 1.22,
+      "ma_20": 156.27,
+      "ma_50": 156.3,
+      "rsi_14": 65.9,
+      "volume": 0,
+      "signal": "bearish (MA20 < MA50)"
+    }
+  },
+  "summary": {
+    "risk_sentiment": "mixed",
+    "strongest": {
+      "ticker": "USDJPY=X",
+      "name": "USD/JPY",
+      "change": 0.24
+    },
+    "weakest": {
+      "ticker": "^IXIC",
+      "name": "Nasdaq",
+      "change": -1.78
+    }
+  }
+}
